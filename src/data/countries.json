@@ -1,0 +1,17 @@
+{
+  "_hinweis": "BIP pro Kopf in Tsd. USD, gerundete Näherungswerte (Größenordnung 2024/25), von Hand gepflegt. Später durch Weltbank-Daten ersetzen.",
+  "gdpPerCapita": {
+    "DE": 54, "AT": 56, "CH": 99, "TR": 13, "GB": 52, "IE": 105, "FR": 47, "NL": 64, "BE": 54, "LU": 130,
+    "ES": 35, "PT": 28, "IT": 39, "GR": 23, "CY": 35, "MT": 38, "DK": 68, "SE": 56, "NO": 87, "FI": 53,
+    "IS": 80, "PL": 23, "CZ": 31, "HU": 23, "RO": 19, "BG": 16, "RS": 12, "HR": 23, "SI": 33, "AL": 9,
+    "MK": 8, "XK": 6, "LV": 23, "LT": 28, "EE": 31, "MD": 7, "GE": 9, "AM": 8, "AZ": 7, "RU": 14,
+    "AE": 50, "QA": 77, "BH": 30, "KW": 33, "OM": 20, "SA": 33, "JO": 4.5, "LB": 4, "IL": 54, "IQ": 5.5,
+    "IR": 4.5, "EG": 3.5, "ZA": 6, "NG": 1.6, "GH": 2.3, "ET": 1.3, "KE": 2, "TZ": 1.2, "UG": 1, "RW": 1,
+    "MA": 4, "TN": 4, "DZ": 5.3, "SN": 1.7, "CI": 2.7, "AO": 2, "MU": 11.5, "SC": 17, "MG": 0.5, "ZM": 1.3,
+    "ZW": 2, "IN": 2.7, "PK": 1.5, "BD": 2.6, "LK": 3.8, "NP": 1.4, "MV": 13, "JP": 34, "KR": 35, "CN": 13,
+    "HK": 52, "MO": 70, "TW": 34, "SG": 85, "TH": 7.5, "MY": 12, "ID": 5, "PH": 4, "VN": 4.5, "KH": 2.6,
+    "MM": 1.2, "AU": 65, "NZ": 48, "FJ": 6, "PF": 22, "US": 85, "CA": 54, "MX": 14, "CU": 9, "DO": 11,
+    "JM": 6.5, "PR": 37, "BS": 36, "PA": 19, "CR": 17, "GT": 6, "SV": 5.5, "BB": 23, "AW": 34, "CW": 22,
+    "BR": 10, "AR": 13, "CL": 17, "PE": 8, "CO": 7, "EC": 6.5, "VE": 4, "UY": 23, "PY": 6.5, "BO": 4
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "_hinweis": "Grobe Startwerte zum Kalibrieren (Stand 13.12.2026), keine Marktdaten: Kerosinpreis, Gehälter, Gebühren und Mieten sind Näherungen aus allgemeinem Wissen. Alle Beträge in Euro. Die Kostenarten folgen der Tabelle im Design-Dokument (Treibstoff, Flughafengebühren, Flugsicherung, Crew, Wartung, Passagierservice, Leasing, Versicherung und Overhead).",
+  "fuel": {
+    "priceEurPerKg": 0.75,
+    "takeoffEquivalentHours": 0.35,
+    "_hinweis": "Verbrauch = Verbrauch pro Stunde × (Reiseflugzeit + takeoffEquivalentHours). Der Zuschlag steht für Rollen, Start und Steigflug und macht Kurzstrecken pro Kilometer teurer."
+  },
+  "airportFees": {
+    "referenceMtowT": 73.5,
+    "landingEurByClass": [800, 1200, 1800, 2800, 5400, 7000],
+    "perPassengerEurByClass": [5, 7, 9, 11, 14, 18],
+    "sizeClassMaxPopulationMio": [1, 2.5, 5, 9, 15],
+    "priceLevel": { "referenceGdpPerCapita": 35, "exponent": 0.25, "min": 0.7, "max": 1.4 },
+    "_hinweis": "Flughafen-Größenklasse 1–6 nach Einwohnern im Einzugsgebiet (Ersatz, solange keine Passagierzahlen je Flughafen vorliegen). Landegebühr = Basis der Klasse × MTOW / Referenz-MTOW × Preisniveau des Landes (aus dem BIP pro Kopf). Die Passagiergebühr fällt je abfliegendem Passagier an."
+  },
+  "atc": { "eurPerKm": 0.55, "referenceMtowT": 50, "_hinweis": "Flugsicherung = Distanz × Satz × Wurzel aus (MTOW / Referenz-MTOW)." },
+  "crew": { "cockpitEurPerBlockHour": 190, "cabinEurPerBlockHour": 62, "_hinweis": "Je Cockpit- bzw. Kabinen-Crewmitglied und Blockstunde (Gehälter, Spesen, Zuschläge)." },
+  "maintenance": { "eurPerBlockHourBase": 250, "eurPerBlockHourPerListPriceMio": 5.5, "eurPerFlightBase": 40, "eurPerFlightPerListPriceMio": 1.2 },
+  "passengerService": { "eurPerPassenger": 14, "_hinweis": "Catering und Bodenabfertigung." },
+  "aircraftFixed": {
+    "leaseMonthlyFractionOfListPrice": 0.0035,
+    "insuranceMonthlyFractionOfListPrice": 0.0006,
+    "overheadEurPerAircraftMonth": 20000,
+    "weeksPerMonth": 4.345
+  },
+  "operations": {
+    "maxBlockHoursPerDay": 11,
+    "turnaroundMinutesBySeats": [
+      { "maxSeats": 100, "minutes": 30 },
+      { "maxSeats": 230, "minutes": 40 },
+      { "maxSeats": 400, "minutes": 90 }
+    ],
+    "_hinweis": "Mindestbodenzeit je Flugzeuggröße (Design-Dokument: A320 ca. 35 Min., Langstrecke 90 Min.). maxBlockHoursPerDay = Obergrenze der Auslastung pro Flugzeug und Tag."
+  },
+  "pricing": {
+    "baseFareEur": 45,
+    "perKmEur": 0.1,
+    "longHaulFromKm": 1500,
+    "perKmEurLongHaul": 0.06,
+    "elasticity": 1.3,
+    "priceFactorRange": [0.5, 3],
+    "_hinweis": "Referenzpreis = Basis + Satz × Distanz (flacher ab longHaulFromKm). Bei diesem Preis entspricht die Nachfrage dem Gravitationsmodell. Darüber oder darunter skaliert sie mit (Preis / Referenzpreis)^(−Elastizität). Ersatz für das Logit-Modell aus der Alpha-Phase."
+  },
+  "playerMarket": {
+    "share": 0.2,
+    "frequencyHalfSaturationRotationsPerWeek": 2,
+    "_hinweis": "Ersatz für die KI-Konkurrenz (kommt erst in der Alpha-Phase): Der Spieler bekommt nur den Anteil share der Marktnachfrage, gewichtet mit rotationen / (rotationen + Halbsättigung), damit mehr Frequenz mehr Passagiere bringt."
+  }
+}

@@ -1,0 +1,422 @@
+# Manuelle Auswahl der Flughäfen nach ungefährer Größe (OurAirports hat keine Passagierzahlen).
+# population = Einwohner im Einzugsgebiet in Mio., Näherungswert. Bei Städten mit mehreren
+# Flughäfen ist die Metropolregion aufgeteilt (z. B. London, New York, Tokio, Paris).
+# season = standard | sommer | winter
+iata,name,population,season
+# Deutschland
+FRA,Frankfurt,5.8,standard
+MUC,München,4.5,standard
+BER,Berlin,4.5,standard
+HAM,Hamburg,3.5,standard
+DUS,Düsseldorf,6.0,standard
+CGN,Köln/Bonn,3.0,standard
+STR,Stuttgart,2.8,standard
+HHN,Frankfurt-Hahn,0.5,standard
+PAD,Paderborn/Lippstadt,0.8,standard
+NUE,Nürnberg,2.0,standard
+HAJ,Hannover,2.2,standard
+LEJ,Leipzig/Halle,2.0,standard
+DRS,Dresden,1.5,standard
+BRE,Bremen,1.5,standard
+DTM,Dortmund,2.5,standard
+FMM,Memmingen,1.0,standard
+FDH,Friedrichshafen,0.8,standard
+# Österreich, Schweiz
+VIE,Wien,2.9,standard
+SZG,Salzburg,1.0,winter
+INN,Innsbruck,0.7,winter
+GRZ,Graz,1.0,standard
+ZRH,Zürich,2.0,standard
+GVA,Genf,1.2,standard
+BSL,Basel-Mülhausen,1.5,standard
+# Türkei
+IST,Istanbul,12.0,standard
+SAW,Istanbul Sabiha Gökçen,6.0,standard
+ESB,Ankara,5.8,standard
+ADB,Izmir,4.4,sommer
+AYT,Antalya,2.7,sommer
+COV,Adana-Mersin (Çukurova),4.0,standard
+DLM,Dalaman,0.8,sommer
+BJV,Bodrum,0.8,sommer
+TZX,Trabzon,1.5,standard
+GZT,Gaziantep,2.5,standard
+KYA,Konya,2.3,standard
+ASR,Kayseri,1.4,standard
+DIY,Diyarbakır,1.8,standard
+SZF,Samsun,1.4,standard
+# Großbritannien, Irland
+LHR,London Heathrow,8.0,standard
+LGW,London Gatwick,3.0,standard
+STN,London Stansted,2.0,standard
+LTN,London Luton,2.0,standard
+MAN,Manchester,5.0,standard
+BHX,Birmingham,3.5,standard
+EDI,Edinburgh,1.5,standard
+GLA,Glasgow,2.0,standard
+BRS,Bristol,1.5,standard
+DUB,Dublin,2.5,standard
+# Frankreich
+CDG,Paris Charles de Gaulle,8.0,standard
+ORY,Paris Orly,4.0,standard
+NCE,Nizza,1.5,sommer
+LYS,Lyon,2.3,standard
+MRS,Marseille,2.0,standard
+TLS,Toulouse,1.4,standard
+BOD,Bordeaux,1.3,standard
+NTE,Nantes,1.2,standard
+# Benelux
+AMS,Amsterdam,5.0,standard
+EIN,Eindhoven,1.5,standard
+BRU,Brüssel,4.0,standard
+CRL,Brüssel-Charleroi,1.5,standard
+LUX,Luxemburg,1.2,standard
+# Spanien, Portugal
+MAD,Madrid,6.8,standard
+BCN,Barcelona,5.6,sommer
+PMI,Palma de Mallorca,1.0,sommer
+AGP,Málaga,2.0,sommer
+ALC,Alicante,1.8,sommer
+VLC,Valencia,2.5,standard
+SVQ,Sevilla,1.9,standard
+BIO,Bilbao,1.1,standard
+IBZ,Ibiza,0.2,sommer
+LPA,Gran Canaria,0.9,standard
+TFS,Teneriffa Süd,0.9,standard
+ACE,Lanzarote,0.2,standard
+FUE,Fuerteventura,0.12,standard
+LIS,Lissabon,3.0,standard
+OPO,Porto,1.8,standard
+FAO,Faro,0.5,sommer
+FNC,Madeira,0.25,standard
+# Italien
+FCO,Rom Fiumicino,4.3,standard
+MXP,Mailand Malpensa,4.0,standard
+LIN,Mailand Linate,2.0,standard
+BGY,Bergamo,2.0,standard
+VCE,Venedig,2.6,standard
+NAP,Neapel,3.5,standard
+BLQ,Bologna,1.5,standard
+TRN,Turin,2.2,standard
+PSA,Pisa,1.0,standard
+FLR,Florenz,1.0,standard
+BRI,Bari,1.5,standard
+CTA,Catania,1.6,sommer
+PMO,Palermo,1.3,sommer
+CAG,Cagliari,0.8,sommer
+OLB,Olbia,0.3,sommer
+# Griechenland, Zypern, Malta
+ATH,Athen,4.0,standard
+SKG,Thessaloniki,1.5,standard
+HER,Heraklion,0.6,sommer
+RHO,Rhodos,0.2,sommer
+CFU,Korfu,0.1,sommer
+CHQ,Chania,0.2,sommer
+KGS,Kos,0.1,sommer
+JTR,Santorini,0.02,sommer
+JMK,Mykonos,0.02,sommer
+LCA,Larnaka,0.8,sommer
+PFO,Paphos,0.3,sommer
+MLA,Malta,0.5,sommer
+# Nordeuropa
+CPH,Kopenhagen,3.0,standard
+ARN,Stockholm,3.0,standard
+GOT,Göteborg,1.2,standard
+OSL,Oslo,2.0,standard
+BGO,Bergen,0.6,standard
+HEL,Helsinki,1.6,standard
+KEF,Reykjavík,0.4,standard
+# Osteuropa, Balkan, Kaukasus
+WAW,Warschau,3.2,standard
+KRK,Krakau,1.5,standard
+GDN,Danzig,1.2,standard
+WRO,Breslau,1.2,standard
+KTW,Kattowitz,2.5,standard
+PRG,Prag,2.7,standard
+BUD,Budapest,3.0,standard
+OTP,Bukarest,2.3,standard
+CLJ,Cluj-Napoca,0.7,standard
+SOF,Sofia,1.7,standard
+VAR,Warna,0.5,sommer
+BOJ,Burgas,0.4,sommer
+BEG,Belgrad,1.7,standard
+ZAG,Zagreb,1.1,standard
+SPU,Split,0.4,sommer
+DBV,Dubrovnik,0.1,sommer
+LJU,Ljubljana,0.6,standard
+TIA,Tirana,1.0,standard
+SKP,Skopje,0.7,standard
+PRN,Pristina,1.8,standard
+RIX,Riga,1.0,standard
+VNO,Vilnius,0.8,standard
+TLL,Tallinn,0.6,standard
+RMO,Chișinău,0.8,standard
+TBS,Tiflis,1.5,standard
+EVN,Jerewan,1.4,standard
+GYD,Baku,2.5,standard
+# Russland
+SVO,Moskau Scheremetjewo,7.0,standard
+DME,Moskau Domodedowo,5.0,standard
+VKO,Moskau Wnukowo,4.0,standard
+LED,Sankt Petersburg,5.5,standard
+AER,Sotschi,0.5,sommer
+KZN,Kasan,1.3,standard
+SVX,Jekaterinburg,1.6,standard
+OVB,Nowosibirsk,1.6,standard
+# Naher Osten
+DXB,Dubai,3.6,standard
+AUH,Abu Dhabi,1.5,standard
+SHJ,Schardscha,1.8,standard
+DOH,Doha,2.5,standard
+BAH,Bahrain,1.5,standard
+KWI,Kuwait,3.0,standard
+MCT,Maskat,1.5,standard
+RUH,Riad,7.0,standard
+JED,Dschidda,4.5,standard
+DMM,Dammam,2.5,standard
+MED,Medina,1.5,standard
+AMM,Amman,3.5,standard
+BEY,Beirut,2.5,standard
+TLV,Tel Aviv,4.0,standard
+BGW,Bagdad,7.0,standard
+EBL,Erbil,1.5,standard
+IKA,Teheran,9.0,standard
+MHD,Maschhad,3.0,standard
+# Afrika
+CAI,Kairo,20.0,standard
+HRG,Hurghada,0.3,standard
+SSH,Scharm el-Scheich,0.1,standard
+JNB,Johannesburg,8.0,standard
+CPT,Kapstadt,4.5,standard
+DUR,Durban,3.5,standard
+LOS,Lagos,15.0,standard
+ABV,Abuja,3.5,standard
+ACC,Accra,4.0,standard
+ADD,Addis Abeba,5.0,standard
+NBO,Nairobi,5.0,standard
+MBA,Mombasa,1.2,standard
+DAR,Daressalam,6.0,standard
+ZNZ,Sansibar,0.9,standard
+EBB,Entebbe,3.5,standard
+KGL,Kigali,1.5,standard
+CMN,Casablanca,4.0,standard
+RAK,Marrakesch,1.3,standard
+AGA,Agadir,1.0,standard
+TUN,Tunis,2.5,standard
+DJE,Djerba,0.2,sommer
+ALG,Algier,4.0,standard
+DSS,Dakar,3.5,standard
+ABJ,Abidjan,5.0,standard
+NBJ,Luanda,8.0,standard
+MRU,Mauritius,1.2,standard
+SEZ,Seychellen,0.1,standard
+TNR,Antananarivo,3.0,standard
+LUN,Lusaka,3.0,standard
+HRE,Harare,2.5,standard
+# Südasien
+DEL,Delhi,30.0,standard
+BOM,Mumbai,25.0,standard
+BLR,Bengaluru,13.0,standard
+MAA,Chennai,11.0,standard
+HYD,Hyderabad,10.0,standard
+CCU,Kolkata,15.0,standard
+AMD,Ahmedabad,8.0,standard
+COK,Kochi,3.5,standard
+GOI,Goa,1.5,standard
+PNQ,Pune,7.0,standard
+KHI,Karatschi,17.0,standard
+LHE,Lahore,13.0,standard
+ISB,Islamabad,4.0,standard
+DAC,Dhaka,22.0,standard
+CMB,Colombo,5.0,standard
+KTM,Kathmandu,3.0,standard
+MLE,Malé,0.5,standard
+# Ostasien
+HND,Tokio Haneda,22.0,standard
+NRT,Tokio Narita,15.0,standard
+KIX,Osaka Kansai,10.0,standard
+NGO,Nagoya,6.0,standard
+FUK,Fukuoka,5.0,standard
+CTS,Sapporo,3.0,standard
+OKA,Okinawa,1.4,standard
+ICN,Seoul Incheon,18.0,standard
+GMP,Seoul Gimpo,8.0,standard
+PUS,Busan,4.0,standard
+CJU,Jeju,0.7,standard
+PEK,Peking Hauptstadt,13.0,standard
+PKX,Peking Daxing,9.0,standard
+PVG,Shanghai Pudong,15.0,standard
+SHA,Shanghai Hongqiao,10.0,standard
+CAN,Guangzhou,16.0,standard
+SZX,Shenzhen,13.0,standard
+CTU,Chengdu Shuangliu,9.0,standard
+TFU,Chengdu Tianfu,7.0,standard
+CKG,Chongqing,15.0,standard
+XIY,Xi'an,10.0,standard
+KMG,Kunming,7.0,standard
+HGH,Hangzhou,10.0,standard
+NKG,Nanjing,9.0,standard
+WUH,Wuhan,11.0,standard
+CSX,Changsha,8.0,standard
+XMN,Xiamen,5.0,standard
+TAO,Qingdao,7.0,standard
+SYX,Sanya,1.0,standard
+HAK,Haikou,3.0,standard
+TSN,Tianjin,11.0,standard
+SHE,Shenyang,8.0,standard
+DLC,Dalian,6.0,standard
+HRB,Harbin,7.0,standard
+URC,Ürümqi,4.0,standard
+CGO,Zhengzhou,10.0,standard
+HKG,Hongkong,7.5,standard
+MFM,Macau,0.7,standard
+TPE,Taipeh,7.0,standard
+KHH,Kaohsiung,3.0,standard
+# Südostasien
+SIN,Singapur,6.0,standard
+BKK,Bangkok Suvarnabhumi,8.0,standard
+DMK,Bangkok Don Mueang,4.0,standard
+HKT,Phuket,0.4,standard
+CNX,Chiang Mai,1.2,standard
+KUL,Kuala Lumpur,8.0,standard
+PEN,Penang,1.8,standard
+BKI,Kota Kinabalu,1.0,standard
+CGK,Jakarta,30.0,standard
+DPS,Bali,4.0,standard
+SUB,Surabaya,10.0,standard
+KNO,Medan,4.0,standard
+MNL,Manila,14.0,standard
+CEB,Cebu,3.0,standard
+SGN,Ho-Chi-Minh-Stadt,13.0,standard
+HAN,Hanoi,9.0,standard
+DAD,Da Nang,2.0,standard
+KTI,Phnom Penh,2.3,standard
+RGN,Rangun,6.0,standard
+# Ozeanien
+SYD,Sydney,5.3,standard
+MEL,Melbourne,5.0,standard
+BNE,Brisbane,2.6,standard
+PER,Perth,2.2,standard
+ADL,Adelaide,1.4,standard
+OOL,Gold Coast,0.7,standard
+CNS,Cairns,0.3,standard
+AKL,Auckland,1.7,standard
+CHC,Christchurch,0.5,standard
+WLG,Wellington,0.4,standard
+NAN,Nadi (Fidschi),0.5,standard
+PPT,Tahiti,0.2,standard
+# Nordamerika
+JFK,New York JFK,9.0,standard
+EWR,New York Newark,6.0,standard
+LGA,New York LaGuardia,5.0,standard
+ORD,Chicago O'Hare,9.5,standard
+LAX,Los Angeles,13.0,standard
+SFO,San Francisco,4.5,standard
+SJC,San José (Kalifornien),2.0,standard
+OAK,Oakland,2.0,standard
+SEA,Seattle,4.0,standard
+PDX,Portland,2.5,standard
+SAN,San Diego,3.3,standard
+LAS,Las Vegas,2.3,standard
+PHX,Phoenix,5.0,standard
+DEN,Denver,3.0,standard
+DFW,Dallas/Fort Worth,6.0,standard
+DAL,Dallas Love Field,2.0,standard
+IAH,Houston,5.0,standard
+HOU,Houston Hobby,2.0,standard
+AUS,Austin,2.4,standard
+SAT,San Antonio,2.6,standard
+MSY,New Orleans,1.3,standard
+ATL,Atlanta,6.2,standard
+MIA,Miami,4.0,standard
+FLL,Fort Lauderdale,2.5,standard
+MCO,Orlando,2.7,standard
+TPA,Tampa,3.2,standard
+RSW,Fort Myers,0.8,standard
+JAX,Jacksonville,1.6,standard
+CLT,Charlotte,2.7,standard
+BOS,Boston,4.9,standard
+PHL,Philadelphia,6.2,standard
+IAD,Washington Dulles,3.0,standard
+DCA,Washington Reagan,2.5,standard
+BWI,Baltimore,2.8,standard
+DTW,Detroit,4.3,standard
+MSP,Minneapolis,3.7,standard
+STL,St. Louis,2.8,standard
+MCI,Kansas City,2.2,standard
+BNA,Nashville,2.0,standard
+RDU,Raleigh-Durham,2.0,standard
+CLE,Cleveland,2.0,standard
+PIT,Pittsburgh,2.4,standard
+CVG,Cincinnati,2.2,standard
+IND,Indianapolis,2.1,standard
+CMH,Columbus,2.1,standard
+MKE,Milwaukee,1.6,standard
+SLC,Salt Lake City,2.6,standard
+SMF,Sacramento,2.4,standard
+BDL,Hartford,1.2,standard
+HNL,Honolulu,1.0,standard
+OGG,Maui,0.17,standard
+ANC,Anchorage,0.4,standard
+YYZ,Toronto,7.0,standard
+YUL,Montreal,4.3,standard
+YVR,Vancouver,2.7,standard
+YYC,Calgary,1.6,standard
+YEG,Edmonton,1.5,standard
+YOW,Ottawa,1.5,standard
+YHZ,Halifax,0.5,standard
+# Mittelamerika, Karibik
+MEX,Mexiko-Stadt,22.0,standard
+CUN,Cancún,1.0,standard
+GDL,Guadalajara,5.3,standard
+MTY,Monterrey,5.3,standard
+TIJ,Tijuana,2.0,standard
+PVR,Puerto Vallarta,0.5,standard
+SJD,Los Cabos,0.4,standard
+HAV,Havanna,2.1,standard
+VRA,Varadero,0.1,standard
+PUJ,Punta Cana,0.3,standard
+SDQ,Santo Domingo,3.5,standard
+MBJ,Montego Bay,0.3,standard
+KIN,Kingston,1.2,standard
+SJU,San Juan,2.3,standard
+NAS,Nassau,0.4,standard
+PTY,Panama-Stadt,2.0,standard
+SJO,San José (Costa Rica),2.3,standard
+LIR,Liberia (Costa Rica),0.4,standard
+GUA,Guatemala-Stadt,3.0,standard
+SAL,San Salvador,2.0,standard
+BGI,Barbados,0.3,standard
+AUA,Aruba,0.1,standard
+CUR,Curaçao,0.15,standard
+# Südamerika
+GRU,São Paulo Guarulhos,14.0,standard
+CGH,São Paulo Congonhas,8.0,standard
+GIG,Rio de Janeiro Galeão,7.0,standard
+SDU,Rio de Janeiro Santos Dumont,5.0,standard
+BSB,Brasília,4.5,standard
+CNF,Belo Horizonte,5.5,standard
+SSA,Salvador,4.0,standard
+REC,Recife,4.0,standard
+FOR,Fortaleza,4.0,standard
+POA,Porto Alegre,4.0,standard
+CWB,Curitiba,3.5,standard
+BEL,Belém,2.5,standard
+MAO,Manaus,2.2,standard
+FLN,Florianópolis,1.2,standard
+EZE,Buenos Aires Ezeiza,9.0,standard
+AEP,Buenos Aires Aeroparque,6.0,standard
+COR,Córdoba,1.6,standard
+MDZ,Mendoza,1.0,standard
+SCL,Santiago de Chile,7.0,standard
+LIM,Lima,11.0,standard
+BOG,Bogotá,11.0,standard
+MDE,Medellín,4.0,standard
+CLO,Cali,2.8,standard
+CTG,Cartagena,1.1,standard
+UIO,Quito,2.8,standard
+GYE,Guayaquil,3.0,standard
+CCS,Caracas,5.0,standard
+MVD,Montevideo,1.8,standard
+ASU,Asunción,2.5,standard
+VVI,Santa Cruz de la Sierra,2.5,standard
+LPB,La Paz,2.0,standard

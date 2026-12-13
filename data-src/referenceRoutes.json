@@ -1,0 +1,13757 @@
+{
+ "_hinweis": "Erzeugt von scripts/build-reference-routes.mjs aus Eurostat avia_par_de/fr/es/it/nl (2024, Passagiere befördert, beide Richtungen). Nur Paare, bei denen beide Flughäfen im Spiel vorkommen. Umsteiger sind enthalten; Eurostat zählt je Flug, nicht je Reise.",
+ "routes": [
+  {
+   "a": "BCN",
+   "b": "PMI",
+   "paxPerYear": 2323085,
+   "sources": 2
+  },
+  {
+   "a": "MAD",
+   "b": "PMI",
+   "paxPerYear": 2206891,
+   "sources": 2
+  },
+  {
+   "a": "BCN",
+   "b": "MAD",
+   "paxPerYear": 2036488,
+   "sources": 2
+  },
+  {
+   "a": "FCO",
+   "b": "MAD",
+   "paxPerYear": 1978692,
+   "sources": 2
+  },
+  {
+   "a": "LPA",
+   "b": "MAD",
+   "paxPerYear": 1970045,
+   "sources": 2
+  },
+  {
+   "a": "CTA",
+   "b": "FCO",
+   "paxPerYear": 1939963,
+   "sources": 2
+  },
+  {
+   "a": "LIS",
+   "b": "MAD",
+   "paxPerYear": 1905986,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "JFK",
+   "paxPerYear": 1852909,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "FCO",
+   "paxPerYear": 1704556,
+   "sources": 2
+  },
+  {
+   "a": "FCO",
+   "b": "PMO",
+   "paxPerYear": 1673972,
+   "sources": 2
+  },
+  {
+   "a": "NCE",
+   "b": "ORY",
+   "paxPerYear": 1597603,
+   "sources": 2
+  },
+  {
+   "a": "MAD",
+   "b": "ORY",
+   "paxPerYear": 1580143,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "BCN",
+   "paxPerYear": 1560280,
+   "sources": 2
+  },
+  {
+   "a": "LHR",
+   "b": "MAD",
+   "paxPerYear": 1550044,
+   "sources": 1
+  },
+  {
+   "a": "BOG",
+   "b": "MAD",
+   "paxPerYear": 1546093,
+   "sources": 1
+  },
+  {
+   "a": "LIS",
+   "b": "ORY",
+   "paxPerYear": 1527513,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "LHR",
+   "paxPerYear": 1460366,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "LHR",
+   "paxPerYear": 1410787,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "PMI",
+   "paxPerYear": 1366991,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "YUL",
+   "paxPerYear": 1361014,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "LGW",
+   "paxPerYear": 1353516,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "LIS",
+   "paxPerYear": 1305408,
+   "sources": 1
+  },
+  {
+   "a": "LHR",
+   "b": "MUC",
+   "paxPerYear": 1304262,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "DUB",
+   "paxPerYear": 1297434,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "CDG",
+   "paxPerYear": 1288959,
+   "sources": 2
+  },
+  {
+   "a": "BCN",
+   "b": "MXP",
+   "paxPerYear": 1283670,
+   "sources": 2
+  },
+  {
+   "a": "HAM",
+   "b": "MUC",
+   "paxPerYear": 1281301,
+   "sources": 2
+  },
+  {
+   "a": "ORY",
+   "b": "TLS",
+   "paxPerYear": 1275085,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "DXB",
+   "paxPerYear": 1268474,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "IBZ",
+   "paxPerYear": 1259182,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "MAD",
+   "paxPerYear": 1229083,
+   "sources": 2
+  },
+  {
+   "a": "MAD",
+   "b": "MEX",
+   "paxPerYear": 1208106,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "LGW",
+   "paxPerYear": 1198732,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "ORY",
+   "paxPerYear": 1181971,
+   "sources": 2
+  },
+  {
+   "a": "BER",
+   "b": "FRA",
+   "paxPerYear": 1167015,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "CPH",
+   "paxPerYear": 1159300,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "JFK",
+   "paxPerYear": 1141515,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "ORY",
+   "paxPerYear": 1129008,
+   "sources": 1
+  },
+  {
+   "a": "OPO",
+   "b": "ORY",
+   "paxPerYear": 1127711,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "CDG",
+   "paxPerYear": 1122866,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "LHR",
+   "paxPerYear": 1121802,
+   "sources": 1
+  },
+  {
+   "a": "AYT",
+   "b": "DUS",
+   "paxPerYear": 1119151,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "SVQ",
+   "paxPerYear": 1113832,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "NCE",
+   "paxPerYear": 1105668,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "HAM",
+   "paxPerYear": 1083435,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "MAN",
+   "paxPerYear": 1083040,
+   "sources": 1
+  },
+  {
+   "a": "EZE",
+   "b": "MAD",
+   "paxPerYear": 1077881,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "MAD",
+   "paxPerYear": 1055318,
+   "sources": 2
+  },
+  {
+   "a": "FCO",
+   "b": "LIN",
+   "paxPerYear": 1054325,
+   "sources": 2
+  },
+  {
+   "a": "ALG",
+   "b": "CDG",
+   "paxPerYear": 1047213,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "LIS",
+   "paxPerYear": 1044889,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "OPO",
+   "paxPerYear": 1042503,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "VIE",
+   "paxPerYear": 1031037,
+   "sources": 1
+  },
+  {
+   "a": "AYT",
+   "b": "CGN",
+   "paxPerYear": 1022489,
+   "sources": 1
+  },
+  {
+   "a": "BRU",
+   "b": "MAD",
+   "paxPerYear": 1014125,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "BCN",
+   "paxPerYear": 1012387,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "MUC",
+   "paxPerYear": 1012273,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "IST",
+   "paxPerYear": 1010453,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "DXB",
+   "paxPerYear": 991087,
+   "sources": 1
+  },
+  {
+   "a": "LIM",
+   "b": "MAD",
+   "paxPerYear": 985526,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "LHR",
+   "paxPerYear": 981945,
+   "sources": 1
+  },
+  {
+   "a": "MAN",
+   "b": "TFS",
+   "paxPerYear": 975825,
+   "sources": 1
+  },
+  {
+   "a": "HAM",
+   "b": "PMI",
+   "paxPerYear": 974294,
+   "sources": 2
+  },
+  {
+   "a": "CGN",
+   "b": "PMI",
+   "paxPerYear": 974278,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "FCO",
+   "paxPerYear": 966679,
+   "sources": 2
+  },
+  {
+   "a": "IBZ",
+   "b": "MAD",
+   "paxPerYear": 961479,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "PMI",
+   "paxPerYear": 957995,
+   "sources": 2
+  },
+  {
+   "a": "MAD",
+   "b": "MXP",
+   "paxPerYear": 956259,
+   "sources": 2
+  },
+  {
+   "a": "CTA",
+   "b": "MXP",
+   "paxPerYear": 946734,
+   "sources": 2
+  },
+  {
+   "a": "DXB",
+   "b": "FRA",
+   "paxPerYear": 940081,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "LGW",
+   "paxPerYear": 923766,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "MUC",
+   "paxPerYear": 918421,
+   "sources": 2
+  },
+  {
+   "a": "CTA",
+   "b": "LIN",
+   "paxPerYear": 915465,
+   "sources": 2
+  },
+  {
+   "a": "AGP",
+   "b": "AMS",
+   "paxPerYear": 912495,
+   "sources": 2
+  },
+  {
+   "a": "DUS",
+   "b": "MUC",
+   "paxPerYear": 912361,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "MAD",
+   "paxPerYear": 906863,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "JFK",
+   "paxPerYear": 905043,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "MAN",
+   "paxPerYear": 902041,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "MXP",
+   "paxPerYear": 897891,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "ARN",
+   "paxPerYear": 893987,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "MUC",
+   "paxPerYear": 890064,
+   "sources": 2
+  },
+  {
+   "a": "BCN",
+   "b": "BRU",
+   "paxPerYear": 881225,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "IST",
+   "paxPerYear": 866371,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "PMI",
+   "paxPerYear": 864826,
+   "sources": 2
+  },
+  {
+   "a": "BER",
+   "b": "ZRH",
+   "paxPerYear": 861501,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "LPA",
+   "paxPerYear": 851589,
+   "sources": 2
+  },
+  {
+   "a": "ATH",
+   "b": "FCO",
+   "paxPerYear": 845822,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "IST",
+   "paxPerYear": 842741,
+   "sources": 1
+  },
+  {
+   "a": "JFK",
+   "b": "MAD",
+   "paxPerYear": 839449,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "CPH",
+   "paxPerYear": 835847,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "DUB",
+   "paxPerYear": 831629,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "MUC",
+   "paxPerYear": 830104,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "BER",
+   "paxPerYear": 826419,
+   "sources": 2
+  },
+  {
+   "a": "BCN",
+   "b": "MUC",
+   "paxPerYear": 818370,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "ZRH",
+   "paxPerYear": 816734,
+   "sources": 1
+  },
+  {
+   "a": "BIO",
+   "b": "MAD",
+   "paxPerYear": 808113,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "MUC",
+   "paxPerYear": 807479,
+   "sources": 2
+  },
+  {
+   "a": "BCN",
+   "b": "FRA",
+   "paxPerYear": 806777,
+   "sources": 2
+  },
+  {
+   "a": "ALG",
+   "b": "ORY",
+   "paxPerYear": 796133,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "DOH",
+   "paxPerYear": 795653,
+   "sources": 1
+  },
+  {
+   "a": "CAG",
+   "b": "FCO",
+   "paxPerYear": 789892,
+   "sources": 2
+  },
+  {
+   "a": "ALC",
+   "b": "LGW",
+   "paxPerYear": 789014,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "MIA",
+   "paxPerYear": 787571,
+   "sources": 1
+  },
+  {
+   "a": "AYT",
+   "b": "HAJ",
+   "paxPerYear": 786898,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "TLS",
+   "paxPerYear": 786607,
+   "sources": 2
+  },
+  {
+   "a": "GRU",
+   "b": "MAD",
+   "paxPerYear": 786006,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "VIE",
+   "paxPerYear": 779610,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "ATL",
+   "paxPerYear": 777968,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "SCL",
+   "paxPerYear": 777760,
+   "sources": 1
+  },
+  {
+   "a": "LGW",
+   "b": "MXP",
+   "paxPerYear": 776880,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "LAX",
+   "paxPerYear": 776127,
+   "sources": 1
+  },
+  {
+   "a": "IST",
+   "b": "MXP",
+   "paxPerYear": 774884,
+   "sources": 1
+  },
+  {
+   "a": "ORY",
+   "b": "RAK",
+   "paxPerYear": 773029,
+   "sources": 1
+  },
+  {
+   "a": "MAN",
+   "b": "PMI",
+   "paxPerYear": 771790,
+   "sources": 1
+  },
+  {
+   "a": "ATH",
+   "b": "CDG",
+   "paxPerYear": 762076,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "PMI",
+   "paxPerYear": 760868,
+   "sources": 2
+  },
+  {
+   "a": "MAD",
+   "b": "ZRH",
+   "paxPerYear": 760806,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "LIN",
+   "paxPerYear": 760306,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "FCO",
+   "paxPerYear": 759028,
+   "sources": 2
+  },
+  {
+   "a": "JFK",
+   "b": "MXP",
+   "paxPerYear": 758726,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "JFK",
+   "paxPerYear": 749554,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "YYZ",
+   "paxPerYear": 748951,
+   "sources": 1
+  },
+  {
+   "a": "AYT",
+   "b": "BER",
+   "paxPerYear": 747904,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "PMO",
+   "paxPerYear": 745964,
+   "sources": 2
+  },
+  {
+   "a": "BCN",
+   "b": "VIE",
+   "paxPerYear": 745546,
+   "sources": 1
+  },
+  {
+   "a": "ORY",
+   "b": "TUN",
+   "paxPerYear": 743975,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "OSL",
+   "paxPerYear": 742457,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "MRS",
+   "paxPerYear": 738874,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "FRA",
+   "paxPerYear": 731105,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "LIS",
+   "paxPerYear": 730466,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "LGW",
+   "paxPerYear": 729604,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "ZRH",
+   "paxPerYear": 729601,
+   "sources": 1
+  },
+  {
+   "a": "LGW",
+   "b": "TFS",
+   "paxPerYear": 728806,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "LHR",
+   "paxPerYear": 728767,
+   "sources": 1
+  },
+  {
+   "a": "PMI",
+   "b": "ZRH",
+   "paxPerYear": 725871,
+   "sources": 1
+  },
+  {
+   "a": "LGW",
+   "b": "PMI",
+   "paxPerYear": 725184,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "CUR",
+   "paxPerYear": 720627,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "VIE",
+   "paxPerYear": 719563,
+   "sources": 1
+  },
+  {
+   "a": "PMI",
+   "b": "VLC",
+   "paxPerYear": 718467,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "MAN",
+   "paxPerYear": 713143,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "DUB",
+   "paxPerYear": 713060,
+   "sources": 1
+  },
+  {
+   "a": "ATH",
+   "b": "MUC",
+   "paxPerYear": 705510,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "OPO",
+   "paxPerYear": 703710,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "TIA",
+   "paxPerYear": 697715,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "MAD",
+   "paxPerYear": 696645,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "VCE",
+   "paxPerYear": 695411,
+   "sources": 2
+  },
+  {
+   "a": "BER",
+   "b": "CDG",
+   "paxPerYear": 694895,
+   "sources": 2
+  },
+  {
+   "a": "BCN",
+   "b": "BIO",
+   "paxPerYear": 694463,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "ORD",
+   "paxPerYear": 694397,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "VIE",
+   "paxPerYear": 694265,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "DUB",
+   "paxPerYear": 691892,
+   "sources": 1
+  },
+  {
+   "a": "FUE",
+   "b": "LPA",
+   "paxPerYear": 691346,
+   "sources": 2
+  },
+  {
+   "a": "BRI",
+   "b": "FCO",
+   "paxPerYear": 689216,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "EDI",
+   "paxPerYear": 685566,
+   "sources": 1
+  },
+  {
+   "a": "LHR",
+   "b": "NCE",
+   "paxPerYear": 684043,
+   "sources": 1
+  },
+  {
+   "a": "ATH",
+   "b": "FRA",
+   "paxPerYear": 682809,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "SAW",
+   "paxPerYear": 675452,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "SAW",
+   "paxPerYear": 669270,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "IST",
+   "paxPerYear": 668200,
+   "sources": 1
+  },
+  {
+   "a": "DXB",
+   "b": "MUC",
+   "paxPerYear": 666932,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "SFO",
+   "paxPerYear": 665072,
+   "sources": 1
+  },
+  {
+   "a": "AYT",
+   "b": "FRA",
+   "paxPerYear": 664475,
+   "sources": 1
+  },
+  {
+   "a": "LIS",
+   "b": "MXP",
+   "paxPerYear": 663004,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "FRA",
+   "paxPerYear": 657444,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "HND",
+   "paxPerYear": 653683,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "LIS",
+   "paxPerYear": 653107,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "PRG",
+   "paxPerYear": 652228,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "IST",
+   "paxPerYear": 652227,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "TLV",
+   "paxPerYear": 645697,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "MAD",
+   "paxPerYear": 645396,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "LIS",
+   "paxPerYear": 644125,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "GVA",
+   "paxPerYear": 641328,
+   "sources": 1
+  },
+  {
+   "a": "LGW",
+   "b": "MAD",
+   "paxPerYear": 637629,
+   "sources": 1
+  },
+  {
+   "a": "CMN",
+   "b": "ORY",
+   "paxPerYear": 633879,
+   "sources": 1
+  },
+  {
+   "a": "BRU",
+   "b": "FCO",
+   "paxPerYear": 632135,
+   "sources": 1
+  },
+  {
+   "a": "CAG",
+   "b": "LIN",
+   "paxPerYear": 630670,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "LIN",
+   "paxPerYear": 630401,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "SIN",
+   "paxPerYear": 629783,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "CDG",
+   "paxPerYear": 628681,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "SAW",
+   "paxPerYear": 627464,
+   "sources": 1
+  },
+  {
+   "a": "PMI",
+   "b": "STR",
+   "paxPerYear": 627244,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "IAD",
+   "paxPerYear": 626765,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "BRU",
+   "paxPerYear": 620371,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "YYZ",
+   "paxPerYear": 620228,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "ICN",
+   "paxPerYear": 619407,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "MAN",
+   "paxPerYear": 618534,
+   "sources": 1
+  },
+  {
+   "a": "ATH",
+   "b": "MXP",
+   "paxPerYear": 618409,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "LHR",
+   "paxPerYear": 618215,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "BER",
+   "paxPerYear": 617388,
+   "sources": 2
+  },
+  {
+   "a": "BLQ",
+   "b": "CTA",
+   "paxPerYear": 617350,
+   "sources": 2
+  },
+  {
+   "a": "FCO",
+   "b": "MUC",
+   "paxPerYear": 617290,
+   "sources": 2
+  },
+  {
+   "a": "DOH",
+   "b": "MAD",
+   "paxPerYear": 617069,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "VIE",
+   "paxPerYear": 614833,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "LHR",
+   "paxPerYear": 611164,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "ZRH",
+   "paxPerYear": 610719,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "GRU",
+   "paxPerYear": 608453,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "ATH",
+   "paxPerYear": 606587,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "HEL",
+   "paxPerYear": 606505,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "MAD",
+   "paxPerYear": 600997,
+   "sources": 1
+  },
+  {
+   "a": "AYT",
+   "b": "STR",
+   "paxPerYear": 599344,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "WAW",
+   "paxPerYear": 599184,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "FRA",
+   "paxPerYear": 594682,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "PVG",
+   "paxPerYear": 593063,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "BHX",
+   "paxPerYear": 592522,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "DOH",
+   "paxPerYear": 590053,
+   "sources": 1
+  },
+  {
+   "a": "AYT",
+   "b": "MUC",
+   "paxPerYear": 588254,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "MEX",
+   "paxPerYear": 587884,
+   "sources": 1
+  },
+  {
+   "a": "HAM",
+   "b": "ZRH",
+   "paxPerYear": 585980,
+   "sources": 1
+  },
+  {
+   "a": "LIN",
+   "b": "PMO",
+   "paxPerYear": 585214,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "SIN",
+   "paxPerYear": 585185,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "BCN",
+   "paxPerYear": 582616,
+   "sources": 2
+  },
+  {
+   "a": "HAM",
+   "b": "LHR",
+   "paxPerYear": 581731,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "VCE",
+   "paxPerYear": 581191,
+   "sources": 2
+  },
+  {
+   "a": "DUS",
+   "b": "DXB",
+   "paxPerYear": 580488,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "AMS",
+   "paxPerYear": 580008,
+   "sources": 2
+  },
+  {
+   "a": "IBZ",
+   "b": "PMI",
+   "paxPerYear": 579161,
+   "sources": 2
+  },
+  {
+   "a": "AGP",
+   "b": "ARN",
+   "paxPerYear": 577915,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "CPH",
+   "paxPerYear": 577414,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "PVG",
+   "paxPerYear": 572000,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "LTN",
+   "paxPerYear": 568697,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "TUN",
+   "paxPerYear": 567999,
+   "sources": 1
+  },
+  {
+   "a": "LIS",
+   "b": "MUC",
+   "paxPerYear": 567330,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "ZRH",
+   "paxPerYear": 559861,
+   "sources": 1
+  },
+  {
+   "a": "AYT",
+   "b": "HAM",
+   "paxPerYear": 559360,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "LYS",
+   "paxPerYear": 558809,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "GVA",
+   "paxPerYear": 558129,
+   "sources": 1
+  },
+  {
+   "a": "DXB",
+   "b": "FCO",
+   "paxPerYear": 558002,
+   "sources": 1
+  },
+  {
+   "a": "HAM",
+   "b": "VIE",
+   "paxPerYear": 557895,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "IST",
+   "paxPerYear": 554554,
+   "sources": 1
+  },
+  {
+   "a": "GVA",
+   "b": "MAD",
+   "paxPerYear": 554224,
+   "sources": 1
+  },
+  {
+   "a": "AYT",
+   "b": "NUE",
+   "paxPerYear": 552971,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "MAN",
+   "paxPerYear": 552440,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "OTP",
+   "paxPerYear": 552346,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "FRA",
+   "paxPerYear": 551981,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "YYZ",
+   "paxPerYear": 548808,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "MSP",
+   "paxPerYear": 546677,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "ICN",
+   "paxPerYear": 544870,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "BRU",
+   "paxPerYear": 544587,
+   "sources": 1
+  },
+  {
+   "a": "DXB",
+   "b": "MXP",
+   "paxPerYear": 544398,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "MAN",
+   "paxPerYear": 543841,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "NAP",
+   "paxPerYear": 542781,
+   "sources": 2
+  },
+  {
+   "a": "PMI",
+   "b": "VIE",
+   "paxPerYear": 540785,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "GVA",
+   "paxPerYear": 539963,
+   "sources": 1
+  },
+  {
+   "a": "DOH",
+   "b": "MXP",
+   "paxPerYear": 539799,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "VCE",
+   "paxPerYear": 539756,
+   "sources": 2
+  },
+  {
+   "a": "BER",
+   "b": "MAD",
+   "paxPerYear": 538897,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "MXP",
+   "paxPerYear": 537920,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "DTW",
+   "paxPerYear": 537242,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "WAW",
+   "paxPerYear": 536985,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "CMN",
+   "paxPerYear": 534754,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "PEK",
+   "paxPerYear": 534434,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "LIN",
+   "paxPerYear": 533739,
+   "sources": 2
+  },
+  {
+   "a": "ARN",
+   "b": "CDG",
+   "paxPerYear": 531351,
+   "sources": 1
+  },
+  {
+   "a": "BOS",
+   "b": "CDG",
+   "paxPerYear": 530823,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "CPH",
+   "paxPerYear": 530439,
+   "sources": 1
+  },
+  {
+   "a": "CPH",
+   "b": "FRA",
+   "paxPerYear": 529683,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "SDQ",
+   "paxPerYear": 527931,
+   "sources": 1
+  },
+  {
+   "a": "PMI",
+   "b": "SVQ",
+   "paxPerYear": 527230,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "WAW",
+   "paxPerYear": 526916,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "LPA",
+   "paxPerYear": 524780,
+   "sources": 2
+  },
+  {
+   "a": "DUS",
+   "b": "VIE",
+   "paxPerYear": 524581,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "GRU",
+   "paxPerYear": 524410,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "IST",
+   "paxPerYear": 524218,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "FCO",
+   "paxPerYear": 521832,
+   "sources": 2
+  },
+  {
+   "a": "STN",
+   "b": "TFS",
+   "paxPerYear": 521242,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "OSL",
+   "paxPerYear": 520149,
+   "sources": 1
+  },
+  {
+   "a": "ARN",
+   "b": "FRA",
+   "paxPerYear": 516959,
+   "sources": 1
+  },
+  {
+   "a": "LGW",
+   "b": "NCE",
+   "paxPerYear": 516896,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "PEK",
+   "paxPerYear": 515204,
+   "sources": 1
+  },
+  {
+   "a": "ARN",
+   "b": "MUC",
+   "paxPerYear": 513843,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "ORY",
+   "paxPerYear": 513274,
+   "sources": 2
+  },
+  {
+   "a": "BRU",
+   "b": "FRA",
+   "paxPerYear": 510312,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "IAD",
+   "paxPerYear": 510246,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "STN",
+   "paxPerYear": 509761,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "GRU",
+   "paxPerYear": 506165,
+   "sources": 1
+  },
+  {
+   "a": "DOH",
+   "b": "FCO",
+   "paxPerYear": 502848,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "BRS",
+   "paxPerYear": 502722,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "FCO",
+   "paxPerYear": 502496,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "STN",
+   "paxPerYear": 501414,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "RAK",
+   "paxPerYear": 501359,
+   "sources": 1
+  },
+  {
+   "a": "AUH",
+   "b": "FCO",
+   "paxPerYear": 500868,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "LGW",
+   "paxPerYear": 500257,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "DEL",
+   "paxPerYear": 499215,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "OLB",
+   "paxPerYear": 497679,
+   "sources": 2
+  },
+  {
+   "a": "IST",
+   "b": "MAD",
+   "paxPerYear": 497643,
+   "sources": 1
+  },
+  {
+   "a": "DEL",
+   "b": "FRA",
+   "paxPerYear": 497146,
+   "sources": 1
+  },
+  {
+   "a": "IST",
+   "b": "MUC",
+   "paxPerYear": 496827,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "PMI",
+   "paxPerYear": 495445,
+   "sources": 2
+  },
+  {
+   "a": "CGN",
+   "b": "MUC",
+   "paxPerYear": 495113,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "LIN",
+   "paxPerYear": 494867,
+   "sources": 2
+  },
+  {
+   "a": "HEL",
+   "b": "MUC",
+   "paxPerYear": 494379,
+   "sources": 1
+  },
+  {
+   "a": "CPH",
+   "b": "MUC",
+   "paxPerYear": 490894,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "BRS",
+   "paxPerYear": 486694,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "STN",
+   "paxPerYear": 486348,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "PRG",
+   "paxPerYear": 485390,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "JFK",
+   "paxPerYear": 484304,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "NCE",
+   "paxPerYear": 483644,
+   "sources": 2
+  },
+  {
+   "a": "LIN",
+   "b": "NAP",
+   "paxPerYear": 482866,
+   "sources": 2
+  },
+  {
+   "a": "BCN",
+   "b": "BUD",
+   "paxPerYear": 482297,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "VLC",
+   "paxPerYear": 481829,
+   "sources": 2
+  },
+  {
+   "a": "BUD",
+   "b": "FRA",
+   "paxPerYear": 481065,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "MRU",
+   "paxPerYear": 481007,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "HND",
+   "paxPerYear": 480496,
+   "sources": 1
+  },
+  {
+   "a": "BRS",
+   "b": "PMI",
+   "paxPerYear": 479172,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "SAW",
+   "paxPerYear": 479035,
+   "sources": 1
+  },
+  {
+   "a": "DXB",
+   "b": "MAD",
+   "paxPerYear": 478824,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "CPH",
+   "paxPerYear": 478453,
+   "sources": 1
+  },
+  {
+   "a": "LHR",
+   "b": "LIN",
+   "paxPerYear": 476974,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "DUB",
+   "paxPerYear": 476266,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "TIA",
+   "paxPerYear": 475845,
+   "sources": 1
+  },
+  {
+   "a": "PMI",
+   "b": "STN",
+   "paxPerYear": 474635,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "HEL",
+   "paxPerYear": 472673,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "MXP",
+   "paxPerYear": 471033,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "OTP",
+   "paxPerYear": 470960,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "VIE",
+   "paxPerYear": 470585,
+   "sources": 1
+  },
+  {
+   "a": "ATH",
+   "b": "MAD",
+   "paxPerYear": 469134,
+   "sources": 1
+  },
+  {
+   "a": "HAV",
+   "b": "MAD",
+   "paxPerYear": 468530,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "HRG",
+   "paxPerYear": 466806,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "ZRH",
+   "paxPerYear": 466362,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "MLA",
+   "paxPerYear": 464565,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "ZRH",
+   "paxPerYear": 464128,
+   "sources": 1
+  },
+  {
+   "a": "BKK",
+   "b": "MUC",
+   "paxPerYear": 464121,
+   "sources": 1
+  },
+  {
+   "a": "CCS",
+   "b": "MAD",
+   "paxPerYear": 464083,
+   "sources": 1
+  },
+  {
+   "a": "HAJ",
+   "b": "PMI",
+   "paxPerYear": 462389,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "HEL",
+   "paxPerYear": 462373,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "BLQ",
+   "paxPerYear": 461643,
+   "sources": 2
+  },
+  {
+   "a": "BKK",
+   "b": "FRA",
+   "paxPerYear": 460756,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "VCE",
+   "paxPerYear": 457357,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "EWR",
+   "paxPerYear": 456657,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "PRG",
+   "paxPerYear": 455782,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "EDI",
+   "paxPerYear": 453664,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "NCE",
+   "paxPerYear": 452820,
+   "sources": 2
+  },
+  {
+   "a": "BHX",
+   "b": "PMI",
+   "paxPerYear": 452590,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "FLR",
+   "paxPerYear": 452152,
+   "sources": 2
+  },
+  {
+   "a": "GVA",
+   "b": "NCE",
+   "paxPerYear": 452124,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "RAK",
+   "paxPerYear": 451965,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "DXB",
+   "paxPerYear": 450775,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "FCO",
+   "paxPerYear": 450368,
+   "sources": 2
+  },
+  {
+   "a": "BGY",
+   "b": "PMO",
+   "paxPerYear": 449337,
+   "sources": 2
+  },
+  {
+   "a": "BRU",
+   "b": "MUC",
+   "paxPerYear": 448369,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "STN",
+   "paxPerYear": 448342,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "YYZ",
+   "paxPerYear": 447697,
+   "sources": 1
+  },
+  {
+   "a": "CTA",
+   "b": "VCE",
+   "paxPerYear": 447107,
+   "sources": 2
+  },
+  {
+   "a": "SAW",
+   "b": "STR",
+   "paxPerYear": 447013,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "ORD",
+   "paxPerYear": 445299,
+   "sources": 1
+  },
+  {
+   "a": "DXB",
+   "b": "HAM",
+   "paxPerYear": 444412,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "SAW",
+   "paxPerYear": 443269,
+   "sources": 1
+  },
+  {
+   "a": "HAM",
+   "b": "IST",
+   "paxPerYear": 443119,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "BUD",
+   "paxPerYear": 443100,
+   "sources": 1
+  },
+  {
+   "a": "DJE",
+   "b": "ORY",
+   "paxPerYear": 442242,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "LGW",
+   "paxPerYear": 441938,
+   "sources": 1
+  },
+  {
+   "a": "BHX",
+   "b": "TFS",
+   "paxPerYear": 441909,
+   "sources": 1
+  },
+  {
+   "a": "EWR",
+   "b": "FRA",
+   "paxPerYear": 441200,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "OSL",
+   "paxPerYear": 440553,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "TFS",
+   "paxPerYear": 440082,
+   "sources": 2
+  },
+  {
+   "a": "AYT",
+   "b": "LEJ",
+   "paxPerYear": 439821,
+   "sources": 1
+  },
+  {
+   "a": "NUE",
+   "b": "PMI",
+   "paxPerYear": 439375,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "PRG",
+   "paxPerYear": 438753,
+   "sources": 1
+  },
+  {
+   "a": "LHR",
+   "b": "VCE",
+   "paxPerYear": 437984,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "STN",
+   "paxPerYear": 436789,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "DUS",
+   "paxPerYear": 436049,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "GLA",
+   "paxPerYear": 435889,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "VLC",
+   "paxPerYear": 434655,
+   "sources": 2
+  },
+  {
+   "a": "FUE",
+   "b": "MAD",
+   "paxPerYear": 434525,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "NTE",
+   "paxPerYear": 434368,
+   "sources": 2
+  },
+  {
+   "a": "DTM",
+   "b": "KTW",
+   "paxPerYear": 433337,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "STN",
+   "paxPerYear": 432793,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "DSS",
+   "paxPerYear": 432474,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "VIE",
+   "paxPerYear": 432224,
+   "sources": 1
+  },
+  {
+   "a": "BKK",
+   "b": "CDG",
+   "paxPerYear": 428819,
+   "sources": 1
+  },
+  {
+   "a": "PSA",
+   "b": "TIA",
+   "paxPerYear": 426181,
+   "sources": 1
+  },
+  {
+   "a": "AGA",
+   "b": "ORY",
+   "paxPerYear": 426001,
+   "sources": 1
+  },
+  {
+   "a": "BUD",
+   "b": "MXP",
+   "paxPerYear": 425606,
+   "sources": 1
+  },
+  {
+   "a": "ATH",
+   "b": "BCN",
+   "paxPerYear": 422795,
+   "sources": 1
+  },
+  {
+   "a": "LIN",
+   "b": "ORY",
+   "paxPerYear": 422230,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "BOS",
+   "paxPerYear": 420380,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "OPO",
+   "paxPerYear": 419799,
+   "sources": 1
+  },
+  {
+   "a": "BRS",
+   "b": "TFS",
+   "paxPerYear": 417537,
+   "sources": 1
+  },
+  {
+   "a": "AUH",
+   "b": "CDG",
+   "paxPerYear": 417408,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "SVQ",
+   "paxPerYear": 416217,
+   "sources": 2
+  },
+  {
+   "a": "BER",
+   "b": "DUB",
+   "paxPerYear": 414433,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "ARN",
+   "paxPerYear": 413745,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "OSL",
+   "paxPerYear": 413521,
+   "sources": 1
+  },
+  {
+   "a": "BIO",
+   "b": "LGW",
+   "paxPerYear": 412596,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "PRG",
+   "paxPerYear": 412534,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "TLV",
+   "paxPerYear": 411507,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "NAP",
+   "paxPerYear": 410973,
+   "sources": 2
+  },
+  {
+   "a": "CTA",
+   "b": "TRN",
+   "paxPerYear": 410766,
+   "sources": 2
+  },
+  {
+   "a": "ORY",
+   "b": "PMI",
+   "paxPerYear": 410328,
+   "sources": 2
+  },
+  {
+   "a": "ALC",
+   "b": "OSL",
+   "paxPerYear": 410090,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "NAP",
+   "paxPerYear": 409830,
+   "sources": 2
+  },
+  {
+   "a": "FCO",
+   "b": "TIA",
+   "paxPerYear": 408863,
+   "sources": 1
+  },
+  {
+   "a": "LGW",
+   "b": "SVQ",
+   "paxPerYear": 408711,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "CTA",
+   "paxPerYear": 408349,
+   "sources": 2
+  },
+  {
+   "a": "CTA",
+   "b": "NAP",
+   "paxPerYear": 408100,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "ORD",
+   "paxPerYear": 408009,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "WAW",
+   "paxPerYear": 407741,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "SAW",
+   "paxPerYear": 407203,
+   "sources": 1
+  },
+  {
+   "a": "ORY",
+   "b": "VLC",
+   "paxPerYear": 406254,
+   "sources": 2
+  },
+  {
+   "a": "FCO",
+   "b": "SAW",
+   "paxPerYear": 405904,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "BHX",
+   "paxPerYear": 404832,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "TRN",
+   "paxPerYear": 404689,
+   "sources": 2
+  },
+  {
+   "a": "MRS",
+   "b": "NTE",
+   "paxPerYear": 403502,
+   "sources": 2
+  },
+  {
+   "a": "CAI",
+   "b": "CDG",
+   "paxPerYear": 403360,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "BRU",
+   "paxPerYear": 400200,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "VIE",
+   "paxPerYear": 399111,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "PMI",
+   "paxPerYear": 397962,
+   "sources": 2
+  },
+  {
+   "a": "IST",
+   "b": "NAP",
+   "paxPerYear": 397200,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "BRS",
+   "paxPerYear": 396070,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "MIA",
+   "paxPerYear": 395390,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "HAM",
+   "paxPerYear": 394800,
+   "sources": 2
+  },
+  {
+   "a": "FCO",
+   "b": "VCE",
+   "paxPerYear": 394402,
+   "sources": 2
+  },
+  {
+   "a": "MUC",
+   "b": "WAW",
+   "paxPerYear": 393496,
+   "sources": 1
+  },
+  {
+   "a": "LGW",
+   "b": "NAP",
+   "paxPerYear": 392870,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "OTP",
+   "paxPerYear": 391436,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "VIE",
+   "paxPerYear": 391057,
+   "sources": 1
+  },
+  {
+   "a": "CPH",
+   "b": "FCO",
+   "paxPerYear": 390911,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "KRK",
+   "paxPerYear": 388590,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "SAW",
+   "paxPerYear": 388385,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "DTW",
+   "paxPerYear": 387574,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "LAX",
+   "paxPerYear": 387216,
+   "sources": 1
+  },
+  {
+   "a": "LIN",
+   "b": "MAD",
+   "paxPerYear": 386909,
+   "sources": 2
+  },
+  {
+   "a": "ORY",
+   "b": "VCE",
+   "paxPerYear": 386273,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "DOH",
+   "paxPerYear": 384105,
+   "sources": 1
+  },
+  {
+   "a": "CPH",
+   "b": "PMI",
+   "paxPerYear": 383906,
+   "sources": 1
+  },
+  {
+   "a": "CUN",
+   "b": "MAD",
+   "paxPerYear": 383570,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "MUC",
+   "paxPerYear": 383454,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "SFO",
+   "paxPerYear": 383047,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "BGO",
+   "paxPerYear": 382338,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "HKG",
+   "paxPerYear": 381883,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "PMI",
+   "paxPerYear": 381834,
+   "sources": 2
+  },
+  {
+   "a": "NAP",
+   "b": "ORY",
+   "paxPerYear": 381374,
+   "sources": 2
+  },
+  {
+   "a": "CPH",
+   "b": "MXP",
+   "paxPerYear": 381310,
+   "sources": 1
+  },
+  {
+   "a": "BUD",
+   "b": "MAD",
+   "paxPerYear": 380608,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "BGY",
+   "paxPerYear": 380488,
+   "sources": 2
+  },
+  {
+   "a": "BGY",
+   "b": "BRI",
+   "paxPerYear": 380080,
+   "sources": 2
+  },
+  {
+   "a": "MRS",
+   "b": "ORY",
+   "paxPerYear": 379983,
+   "sources": 2
+  },
+  {
+   "a": "MAD",
+   "b": "VLC",
+   "paxPerYear": 379247,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "YVR",
+   "paxPerYear": 378870,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "OTP",
+   "paxPerYear": 378447,
+   "sources": 1
+  },
+  {
+   "a": "BRU",
+   "b": "LIN",
+   "paxPerYear": 377190,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "VCE",
+   "paxPerYear": 377120,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "HKG",
+   "paxPerYear": 377059,
+   "sources": 1
+  },
+  {
+   "a": "HAM",
+   "b": "SAW",
+   "paxPerYear": 375867,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "CAG",
+   "paxPerYear": 375061,
+   "sources": 2
+  },
+  {
+   "a": "LHR",
+   "b": "MXP",
+   "paxPerYear": 373669,
+   "sources": 1
+  },
+  {
+   "a": "IST",
+   "b": "STR",
+   "paxPerYear": 373088,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "TIA",
+   "paxPerYear": 372934,
+   "sources": 1
+  },
+  {
+   "a": "HAJ",
+   "b": "MUC",
+   "paxPerYear": 372330,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "IAH",
+   "paxPerYear": 372045,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "NCE",
+   "paxPerYear": 370958,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "KEF",
+   "paxPerYear": 370666,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "WAW",
+   "paxPerYear": 370331,
+   "sources": 1
+  },
+  {
+   "a": "NAP",
+   "b": "PMO",
+   "paxPerYear": 369839,
+   "sources": 2
+  },
+  {
+   "a": "BOD",
+   "b": "LYS",
+   "paxPerYear": 369306,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "PVG",
+   "paxPerYear": 368871,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "OTP",
+   "paxPerYear": 368507,
+   "sources": 1
+  },
+  {
+   "a": "ABJ",
+   "b": "CDG",
+   "paxPerYear": 367042,
+   "sources": 1
+  },
+  {
+   "a": "LHR",
+   "b": "STR",
+   "paxPerYear": 366846,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "LPA",
+   "paxPerYear": 366144,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "MAN",
+   "paxPerYear": 366115,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "STR",
+   "paxPerYear": 365327,
+   "sources": 2
+  },
+  {
+   "a": "AGP",
+   "b": "BHX",
+   "paxPerYear": 364632,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "ORY",
+   "paxPerYear": 364251,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "BSL",
+   "paxPerYear": 363899,
+   "sources": 1
+  },
+  {
+   "a": "LIN",
+   "b": "OLB",
+   "paxPerYear": 363237,
+   "sources": 2
+  },
+  {
+   "a": "DUS",
+   "b": "LPA",
+   "paxPerYear": 362385,
+   "sources": 2
+  },
+  {
+   "a": "AGP",
+   "b": "LTN",
+   "paxPerYear": 362371,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "MAD",
+   "paxPerYear": 360557,
+   "sources": 2
+  },
+  {
+   "a": "EZE",
+   "b": "FCO",
+   "paxPerYear": 360446,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "EIN",
+   "paxPerYear": 360176,
+   "sources": 2
+  },
+  {
+   "a": "BRE",
+   "b": "MUC",
+   "paxPerYear": 359542,
+   "sources": 2
+  },
+  {
+   "a": "BER",
+   "b": "BUD",
+   "paxPerYear": 359470,
+   "sources": 1
+  },
+  {
+   "a": "LTN",
+   "b": "PMI",
+   "paxPerYear": 358898,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "NBO",
+   "paxPerYear": 358604,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "MRS",
+   "paxPerYear": 357908,
+   "sources": 2
+  },
+  {
+   "a": "AGP",
+   "b": "HEL",
+   "paxPerYear": 357486,
+   "sources": 1
+  },
+  {
+   "a": "CTA",
+   "b": "MLA",
+   "paxPerYear": 357155,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "GOT",
+   "paxPerYear": 356633,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "VIE",
+   "paxPerYear": 356556,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "HAM",
+   "paxPerYear": 356513,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "OPO",
+   "paxPerYear": 355492,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "DEL",
+   "paxPerYear": 354848,
+   "sources": 1
+  },
+  {
+   "a": "BIO",
+   "b": "SVQ",
+   "paxPerYear": 354636,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "KEF",
+   "paxPerYear": 353520,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "MEX",
+   "paxPerYear": 352043,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "BIO",
+   "paxPerYear": 351298,
+   "sources": 2
+  },
+  {
+   "a": "MXP",
+   "b": "PRG",
+   "paxPerYear": 350775,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "SOF",
+   "paxPerYear": 350756,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "ZRH",
+   "paxPerYear": 350695,
+   "sources": 1
+  },
+  {
+   "a": "ADB",
+   "b": "DUS",
+   "paxPerYear": 349624,
+   "sources": 1
+  },
+  {
+   "a": "EDI",
+   "b": "TFS",
+   "paxPerYear": 349531,
+   "sources": 1
+  },
+  {
+   "a": "IBZ",
+   "b": "VLC",
+   "paxPerYear": 348973,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "GVA",
+   "paxPerYear": 347568,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "HEL",
+   "paxPerYear": 347078,
+   "sources": 1
+  },
+  {
+   "a": "DEN",
+   "b": "FRA",
+   "paxPerYear": 346275,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "TIA",
+   "paxPerYear": 345942,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "MAD",
+   "paxPerYear": 345575,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "NAP",
+   "paxPerYear": 345243,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "LTN",
+   "paxPerYear": 344298,
+   "sources": 1
+  },
+  {
+   "a": "STN",
+   "b": "VCE",
+   "paxPerYear": 344197,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "STN",
+   "paxPerYear": 344075,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "HRG",
+   "paxPerYear": 342525,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "PRN",
+   "paxPerYear": 342155,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "HAM",
+   "paxPerYear": 341931,
+   "sources": 2
+  },
+  {
+   "a": "DUS",
+   "b": "HER",
+   "paxPerYear": 341826,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "EIN",
+   "paxPerYear": 341449,
+   "sources": 2
+  },
+  {
+   "a": "LGW",
+   "b": "VCE",
+   "paxPerYear": 341281,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "YUL",
+   "paxPerYear": 340906,
+   "sources": 1
+  },
+  {
+   "a": "BRU",
+   "b": "TFS",
+   "paxPerYear": 339934,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "SIN",
+   "paxPerYear": 339556,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "PRG",
+   "paxPerYear": 339185,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "FLR",
+   "paxPerYear": 338665,
+   "sources": 2
+  },
+  {
+   "a": "BLQ",
+   "b": "PMO",
+   "paxPerYear": 338401,
+   "sources": 2
+  },
+  {
+   "a": "DFW",
+   "b": "MAD",
+   "paxPerYear": 337899,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "STR",
+   "paxPerYear": 337846,
+   "sources": 2
+  },
+  {
+   "a": "AGP",
+   "b": "CDG",
+   "paxPerYear": 336864,
+   "sources": 2
+  },
+  {
+   "a": "VCE",
+   "b": "VIE",
+   "paxPerYear": 335733,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "LTN",
+   "paxPerYear": 335169,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "OTP",
+   "paxPerYear": 334380,
+   "sources": 1
+  },
+  {
+   "a": "ATL",
+   "b": "FCO",
+   "paxPerYear": 334140,
+   "sources": 1
+  },
+  {
+   "a": "LGW",
+   "b": "LPA",
+   "paxPerYear": 333624,
+   "sources": 1
+  },
+  {
+   "a": "MAN",
+   "b": "MUC",
+   "paxPerYear": 332939,
+   "sources": 1
+  },
+  {
+   "a": "LYS",
+   "b": "NTE",
+   "paxPerYear": 332374,
+   "sources": 2
+  },
+  {
+   "a": "HAM",
+   "b": "STR",
+   "paxPerYear": 331515,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "BKK",
+   "paxPerYear": 331437,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "OLB",
+   "paxPerYear": 330624,
+   "sources": 2
+  },
+  {
+   "a": "MUC",
+   "b": "SFO",
+   "paxPerYear": 330620,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "STN",
+   "paxPerYear": 330032,
+   "sources": 1
+  },
+  {
+   "a": "ALG",
+   "b": "MRS",
+   "paxPerYear": 329658,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "STN",
+   "paxPerYear": 329237,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "GOT",
+   "paxPerYear": 329152,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "OTP",
+   "paxPerYear": 328939,
+   "sources": 1
+  },
+  {
+   "a": "ARN",
+   "b": "PMI",
+   "paxPerYear": 328891,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "OSL",
+   "paxPerYear": 328463,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "BSL",
+   "paxPerYear": 327686,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "NBO",
+   "paxPerYear": 326546,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "MXP",
+   "paxPerYear": 326386,
+   "sources": 2
+  },
+  {
+   "a": "BLQ",
+   "b": "IST",
+   "paxPerYear": 326193,
+   "sources": 1
+  },
+  {
+   "a": "ARN",
+   "b": "BCN",
+   "paxPerYear": 326035,
+   "sources": 1
+  },
+  {
+   "a": "MAN",
+   "b": "MXP",
+   "paxPerYear": 326014,
+   "sources": 1
+  },
+  {
+   "a": "PRN",
+   "b": "STR",
+   "paxPerYear": 325740,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "MXP",
+   "paxPerYear": 325407,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "LAX",
+   "paxPerYear": 325110,
+   "sources": 1
+  },
+  {
+   "a": "BHX",
+   "b": "CDG",
+   "paxPerYear": 324990,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "FUE",
+   "paxPerYear": 323954,
+   "sources": 2
+  },
+  {
+   "a": "BEG",
+   "b": "FRA",
+   "paxPerYear": 323277,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "NAP",
+   "paxPerYear": 322962,
+   "sources": 2
+  },
+  {
+   "a": "ALC",
+   "b": "DUB",
+   "paxPerYear": 322467,
+   "sources": 1
+  },
+  {
+   "a": "LPA",
+   "b": "OSL",
+   "paxPerYear": 322370,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "ZRH",
+   "paxPerYear": 322249,
+   "sources": 1
+  },
+  {
+   "a": "ATH",
+   "b": "BER",
+   "paxPerYear": 321924,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "ICN",
+   "paxPerYear": 321070,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "MXP",
+   "paxPerYear": 319760,
+   "sources": 2
+  },
+  {
+   "a": "CLT",
+   "b": "MUC",
+   "paxPerYear": 319071,
+   "sources": 1
+  },
+  {
+   "a": "LIS",
+   "b": "LYS",
+   "paxPerYear": 318780,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "ORY",
+   "paxPerYear": 318672,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "DFW",
+   "paxPerYear": 318394,
+   "sources": 1
+  },
+  {
+   "a": "NAP",
+   "b": "VCE",
+   "paxPerYear": 317537,
+   "sources": 2
+  },
+  {
+   "a": "BUD",
+   "b": "MUC",
+   "paxPerYear": 317417,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "GVA",
+   "paxPerYear": 317140,
+   "sources": 1
+  },
+  {
+   "a": "IST",
+   "b": "VCE",
+   "paxPerYear": 316890,
+   "sources": 1
+  },
+  {
+   "a": "AUH",
+   "b": "FRA",
+   "paxPerYear": 315909,
+   "sources": 1
+  },
+  {
+   "a": "ARN",
+   "b": "BER",
+   "paxPerYear": 315807,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "ORD",
+   "paxPerYear": 314039,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "IBZ",
+   "paxPerYear": 313717,
+   "sources": 2
+  },
+  {
+   "a": "CGN",
+   "b": "LHR",
+   "paxPerYear": 313521,
+   "sources": 1
+  },
+  {
+   "a": "BIO",
+   "b": "PMI",
+   "paxPerYear": 313426,
+   "sources": 2
+  },
+  {
+   "a": "CPH",
+   "b": "NCE",
+   "paxPerYear": 313338,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "LPA",
+   "paxPerYear": 313317,
+   "sources": 2
+  },
+  {
+   "a": "MUC",
+   "b": "OTP",
+   "paxPerYear": 312475,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "HKG",
+   "paxPerYear": 312449,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "TFS",
+   "paxPerYear": 312432,
+   "sources": 1
+  },
+  {
+   "a": "LPA",
+   "b": "MAN",
+   "paxPerYear": 312420,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "LIS",
+   "paxPerYear": 312383,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "YUL",
+   "paxPerYear": 312226,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "LYS",
+   "paxPerYear": 311873,
+   "sources": 2
+  },
+  {
+   "a": "BGY",
+   "b": "CRL",
+   "paxPerYear": 311779,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "AYT",
+   "paxPerYear": 310708,
+   "sources": 1
+  },
+  {
+   "a": "BSL",
+   "b": "PMI",
+   "paxPerYear": 310600,
+   "sources": 1
+  },
+  {
+   "a": "PSA",
+   "b": "STN",
+   "paxPerYear": 310286,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "YYZ",
+   "paxPerYear": 307649,
+   "sources": 1
+  },
+  {
+   "a": "EWR",
+   "b": "MUC",
+   "paxPerYear": 307246,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "TLV",
+   "paxPerYear": 307235,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "PUJ",
+   "paxPerYear": 306899,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "SOF",
+   "paxPerYear": 306058,
+   "sources": 1
+  },
+  {
+   "a": "DEN",
+   "b": "MUC",
+   "paxPerYear": 306021,
+   "sources": 1
+  },
+  {
+   "a": "CAI",
+   "b": "FRA",
+   "paxPerYear": 305793,
+   "sources": 1
+  },
+  {
+   "a": "IAD",
+   "b": "MUC",
+   "paxPerYear": 304312,
+   "sources": 1
+  },
+  {
+   "a": "PMO",
+   "b": "PSA",
+   "paxPerYear": 303415,
+   "sources": 2
+  },
+  {
+   "a": "BEY",
+   "b": "CDG",
+   "paxPerYear": 303412,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "MVD",
+   "paxPerYear": 301839,
+   "sources": 1
+  },
+  {
+   "a": "IBZ",
+   "b": "LGW",
+   "paxPerYear": 301751,
+   "sources": 1
+  },
+  {
+   "a": "LYS",
+   "b": "OPO",
+   "paxPerYear": 301345,
+   "sources": 1
+  },
+  {
+   "a": "AYT",
+   "b": "PAD",
+   "paxPerYear": 301059,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "MIA",
+   "paxPerYear": 300890,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "PEK",
+   "paxPerYear": 300852,
+   "sources": 1
+  },
+  {
+   "a": "IBZ",
+   "b": "MAN",
+   "paxPerYear": 300794,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "ORY",
+   "paxPerYear": 299970,
+   "sources": 2
+  },
+  {
+   "a": "HRG",
+   "b": "MUC",
+   "paxPerYear": 299617,
+   "sources": 1
+  },
+  {
+   "a": "BOM",
+   "b": "CDG",
+   "paxPerYear": 299430,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "ORD",
+   "paxPerYear": 299349,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "IAH",
+   "paxPerYear": 299213,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "TFS",
+   "paxPerYear": 299083,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "ICN",
+   "paxPerYear": 299068,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "NAP",
+   "paxPerYear": 299052,
+   "sources": 2
+  },
+  {
+   "a": "MXP",
+   "b": "SSH",
+   "paxPerYear": 298231,
+   "sources": 1
+  },
+  {
+   "a": "LGW",
+   "b": "LYS",
+   "paxPerYear": 297849,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "HAJ",
+   "paxPerYear": 297144,
+   "sources": 2
+  },
+  {
+   "a": "BCN",
+   "b": "LTN",
+   "paxPerYear": 296818,
+   "sources": 1
+  },
+  {
+   "a": "LYS",
+   "b": "TUN",
+   "paxPerYear": 296773,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "HER",
+   "paxPerYear": 296666,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "NAP",
+   "paxPerYear": 295537,
+   "sources": 2
+  },
+  {
+   "a": "BGY",
+   "b": "CLJ",
+   "paxPerYear": 295535,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "ZAG",
+   "paxPerYear": 295469,
+   "sources": 1
+  },
+  {
+   "a": "DFW",
+   "b": "FRA",
+   "paxPerYear": 294610,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "TLL",
+   "paxPerYear": 294409,
+   "sources": 1
+  },
+  {
+   "a": "BOM",
+   "b": "FRA",
+   "paxPerYear": 294317,
+   "sources": 1
+  },
+  {
+   "a": "HER",
+   "b": "MUC",
+   "paxPerYear": 293994,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "LGW",
+   "paxPerYear": 293797,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "KRK",
+   "paxPerYear": 293391,
+   "sources": 1
+  },
+  {
+   "a": "SVQ",
+   "b": "VLC",
+   "paxPerYear": 292949,
+   "sources": 2
+  },
+  {
+   "a": "BCN",
+   "b": "CGN",
+   "paxPerYear": 292906,
+   "sources": 2
+  },
+  {
+   "a": "BER",
+   "b": "LGW",
+   "paxPerYear": 292672,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "TFS",
+   "paxPerYear": 292335,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "SIN",
+   "paxPerYear": 292333,
+   "sources": 1
+  },
+  {
+   "a": "ORY",
+   "b": "SAW",
+   "paxPerYear": 292311,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "MAD",
+   "paxPerYear": 292067,
+   "sources": 2
+  },
+  {
+   "a": "BLQ",
+   "b": "CDG",
+   "paxPerYear": 292055,
+   "sources": 2
+  },
+  {
+   "a": "LAX",
+   "b": "MUC",
+   "paxPerYear": 291622,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "RAK",
+   "paxPerYear": 291360,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "PTY",
+   "paxPerYear": 291065,
+   "sources": 1
+  },
+  {
+   "a": "LGW",
+   "b": "VLC",
+   "paxPerYear": 290217,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "SJO",
+   "paxPerYear": 290056,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "NTE",
+   "paxPerYear": 289644,
+   "sources": 2
+  },
+  {
+   "a": "ADB",
+   "b": "FRA",
+   "paxPerYear": 289415,
+   "sources": 1
+  },
+  {
+   "a": "CAI",
+   "b": "FCO",
+   "paxPerYear": 288783,
+   "sources": 1
+  },
+  {
+   "a": "EWR",
+   "b": "ORY",
+   "paxPerYear": 288678,
+   "sources": 1
+  },
+  {
+   "a": "FAO",
+   "b": "ORY",
+   "paxPerYear": 288227,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "SEA",
+   "paxPerYear": 288120,
+   "sources": 1
+  },
+  {
+   "a": "FUE",
+   "b": "MAN",
+   "paxPerYear": 287816,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "BIO",
+   "paxPerYear": 287661,
+   "sources": 2
+  },
+  {
+   "a": "STR",
+   "b": "VIE",
+   "paxPerYear": 287405,
+   "sources": 1
+  },
+  {
+   "a": "ORY",
+   "b": "SVQ",
+   "paxPerYear": 287309,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "TFS",
+   "paxPerYear": 287182,
+   "sources": 2
+  },
+  {
+   "a": "AGP",
+   "b": "BER",
+   "paxPerYear": 286534,
+   "sources": 2
+  },
+  {
+   "a": "FCO",
+   "b": "IAD",
+   "paxPerYear": 286342,
+   "sources": 1
+  },
+  {
+   "a": "LPA",
+   "b": "SVQ",
+   "paxPerYear": 286290,
+   "sources": 2
+  },
+  {
+   "a": "DUS",
+   "b": "FRA",
+   "paxPerYear": 286095,
+   "sources": 2
+  },
+  {
+   "a": "GLA",
+   "b": "TFS",
+   "paxPerYear": 285994,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "TLV",
+   "paxPerYear": 285812,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "PMI",
+   "paxPerYear": 285411,
+   "sources": 1
+  },
+  {
+   "a": "ATL",
+   "b": "FRA",
+   "paxPerYear": 285042,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "TLV",
+   "paxPerYear": 284956,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "SEA",
+   "paxPerYear": 284423,
+   "sources": 1
+  },
+  {
+   "a": "JFK",
+   "b": "MUC",
+   "paxPerYear": 283758,
+   "sources": 1
+  },
+  {
+   "a": "LGW",
+   "b": "ORY",
+   "paxPerYear": 283637,
+   "sources": 1
+  },
+  {
+   "a": "BRE",
+   "b": "FRA",
+   "paxPerYear": 283476,
+   "sources": 2
+  },
+  {
+   "a": "BIO",
+   "b": "MUC",
+   "paxPerYear": 283285,
+   "sources": 2
+  },
+  {
+   "a": "BRU",
+   "b": "NCE",
+   "paxPerYear": 283228,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "RAK",
+   "paxPerYear": 282800,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "SEA",
+   "paxPerYear": 282492,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "MAN",
+   "paxPerYear": 282194,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "STR",
+   "paxPerYear": 281983,
+   "sources": 2
+  },
+  {
+   "a": "HAJ",
+   "b": "SAW",
+   "paxPerYear": 281570,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "STN",
+   "paxPerYear": 281531,
+   "sources": 1
+  },
+  {
+   "a": "EWR",
+   "b": "FCO",
+   "paxPerYear": 280611,
+   "sources": 1
+  },
+  {
+   "a": "AUH",
+   "b": "MAD",
+   "paxPerYear": 280409,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "IAD",
+   "paxPerYear": 280015,
+   "sources": 1
+  },
+  {
+   "a": "BUD",
+   "b": "CDG",
+   "paxPerYear": 279886,
+   "sources": 1
+  },
+  {
+   "a": "HRG",
+   "b": "LEJ",
+   "paxPerYear": 279222,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "FRA",
+   "paxPerYear": 279025,
+   "sources": 2
+  },
+  {
+   "a": "BOG",
+   "b": "CDG",
+   "paxPerYear": 278773,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "LYS",
+   "paxPerYear": 278744,
+   "sources": 2
+  },
+  {
+   "a": "BCN",
+   "b": "BHX",
+   "paxPerYear": 278058,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "PUJ",
+   "paxPerYear": 277764,
+   "sources": 1
+  },
+  {
+   "a": "HND",
+   "b": "MUC",
+   "paxPerYear": 276952,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "FAO",
+   "paxPerYear": 276759,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "SOF",
+   "paxPerYear": 276613,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "VIE",
+   "paxPerYear": 276131,
+   "sources": 1
+  },
+  {
+   "a": "LHR",
+   "b": "MRS",
+   "paxPerYear": 275549,
+   "sources": 1
+  },
+  {
+   "a": "PMO",
+   "b": "TRN",
+   "paxPerYear": 275425,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "STR",
+   "paxPerYear": 275342,
+   "sources": 2
+  },
+  {
+   "a": "MLA",
+   "b": "MUC",
+   "paxPerYear": 275085,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "BRS",
+   "paxPerYear": 274752,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "BCN",
+   "paxPerYear": 274737,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "RIX",
+   "paxPerYear": 274415,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "DUS",
+   "paxPerYear": 273894,
+   "sources": 2
+  },
+  {
+   "a": "NAP",
+   "b": "TRN",
+   "paxPerYear": 273854,
+   "sources": 2
+  },
+  {
+   "a": "AUH",
+   "b": "MUC",
+   "paxPerYear": 273753,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "SFO",
+   "paxPerYear": 273602,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "LYS",
+   "paxPerYear": 273019,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "TUN",
+   "paxPerYear": 272235,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "LIS",
+   "paxPerYear": 272034,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "LYS",
+   "paxPerYear": 271699,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "TFS",
+   "paxPerYear": 271633,
+   "sources": 2
+  },
+  {
+   "a": "BER",
+   "b": "OSL",
+   "paxPerYear": 271412,
+   "sources": 1
+  },
+  {
+   "a": "GOT",
+   "b": "MUC",
+   "paxPerYear": 271371,
+   "sources": 1
+  },
+  {
+   "a": "CAI",
+   "b": "MXP",
+   "paxPerYear": 271315,
+   "sources": 1
+  },
+  {
+   "a": "HAM",
+   "b": "MAD",
+   "paxPerYear": 270646,
+   "sources": 2
+  },
+  {
+   "a": "MRS",
+   "b": "TUN",
+   "paxPerYear": 270581,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "LHR",
+   "paxPerYear": 270369,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "MDE",
+   "paxPerYear": 270205,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "WAW",
+   "paxPerYear": 269527,
+   "sources": 1
+  },
+  {
+   "a": "NCE",
+   "b": "NTE",
+   "paxPerYear": 269454,
+   "sources": 2
+  },
+  {
+   "a": "BLQ",
+   "b": "OTP",
+   "paxPerYear": 269255,
+   "sources": 1
+  },
+  {
+   "a": "AUH",
+   "b": "MXP",
+   "paxPerYear": 268913,
+   "sources": 1
+  },
+  {
+   "a": "AUH",
+   "b": "BCN",
+   "paxPerYear": 268892,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "CPH",
+   "paxPerYear": 268786,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "FLR",
+   "paxPerYear": 267994,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "SZG",
+   "paxPerYear": 267925,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "NAP",
+   "paxPerYear": 267671,
+   "sources": 2
+  },
+  {
+   "a": "BIO",
+   "b": "FRA",
+   "paxPerYear": 266239,
+   "sources": 2
+  },
+  {
+   "a": "BCN",
+   "b": "TLV",
+   "paxPerYear": 266207,
+   "sources": 1
+  },
+  {
+   "a": "CPH",
+   "b": "MAD",
+   "paxPerYear": 265823,
+   "sources": 1
+  },
+  {
+   "a": "LYS",
+   "b": "MAD",
+   "paxPerYear": 265722,
+   "sources": 2
+  },
+  {
+   "a": "ATH",
+   "b": "ORY",
+   "paxPerYear": 265701,
+   "sources": 1
+  },
+  {
+   "a": "BOS",
+   "b": "FRA",
+   "paxPerYear": 265582,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "BHX",
+   "paxPerYear": 265518,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "SKG",
+   "paxPerYear": 265266,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "BRS",
+   "paxPerYear": 265251,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "JNB",
+   "paxPerYear": 264916,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "DUB",
+   "paxPerYear": 264916,
+   "sources": 1
+  },
+  {
+   "a": "PMO",
+   "b": "VCE",
+   "paxPerYear": 264253,
+   "sources": 2
+  },
+  {
+   "a": "NTE",
+   "b": "RAK",
+   "paxPerYear": 264109,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "MLA",
+   "paxPerYear": 263642,
+   "sources": 1
+  },
+  {
+   "a": "BRS",
+   "b": "CDG",
+   "paxPerYear": 263629,
+   "sources": 1
+  },
+  {
+   "a": "LYS",
+   "b": "SAW",
+   "paxPerYear": 261932,
+   "sources": 1
+  },
+  {
+   "a": "KRK",
+   "b": "MUC",
+   "paxPerYear": 261922,
+   "sources": 1
+  },
+  {
+   "a": "CUN",
+   "b": "FRA",
+   "paxPerYear": 261712,
+   "sources": 1
+  },
+  {
+   "a": "DTW",
+   "b": "FRA",
+   "paxPerYear": 261585,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "MRS",
+   "paxPerYear": 260974,
+   "sources": 2
+  },
+  {
+   "a": "DEL",
+   "b": "MUC",
+   "paxPerYear": 260957,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "GIG",
+   "paxPerYear": 260210,
+   "sources": 1
+  },
+  {
+   "a": "VLC",
+   "b": "ZRH",
+   "paxPerYear": 259911,
+   "sources": 1
+  },
+  {
+   "a": "BUD",
+   "b": "FCO",
+   "paxPerYear": 259538,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "HRG",
+   "paxPerYear": 259067,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "NCE",
+   "paxPerYear": 258725,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "HER",
+   "paxPerYear": 258472,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "MRS",
+   "paxPerYear": 258240,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "NCE",
+   "paxPerYear": 257857,
+   "sources": 2
+  },
+  {
+   "a": "EIN",
+   "b": "FAO",
+   "paxPerYear": 257567,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "CPH",
+   "paxPerYear": 257558,
+   "sources": 1
+  },
+  {
+   "a": "BUD",
+   "b": "EIN",
+   "paxPerYear": 256937,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "LIN",
+   "paxPerYear": 256718,
+   "sources": 2
+  },
+  {
+   "a": "ALC",
+   "b": "CRL",
+   "paxPerYear": 256392,
+   "sources": 1
+  },
+  {
+   "a": "EDI",
+   "b": "FRA",
+   "paxPerYear": 256274,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "PMI",
+   "paxPerYear": 255559,
+   "sources": 2
+  },
+  {
+   "a": "CTA",
+   "b": "PSA",
+   "paxPerYear": 253966,
+   "sources": 2
+  },
+  {
+   "a": "LYS",
+   "b": "RAK",
+   "paxPerYear": 253873,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "PRG",
+   "paxPerYear": 253521,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "DUS",
+   "paxPerYear": 253449,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "LEJ",
+   "paxPerYear": 253395,
+   "sources": 2
+  },
+  {
+   "a": "EIN",
+   "b": "VLC",
+   "paxPerYear": 253199,
+   "sources": 2
+  },
+  {
+   "a": "LEJ",
+   "b": "PMI",
+   "paxPerYear": 253059,
+   "sources": 2
+  },
+  {
+   "a": "BGY",
+   "b": "MAD",
+   "paxPerYear": 252811,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "VLC",
+   "paxPerYear": 252401,
+   "sources": 2
+  },
+  {
+   "a": "NAP",
+   "b": "VIE",
+   "paxPerYear": 252341,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "VLC",
+   "paxPerYear": 252115,
+   "sources": 2
+  },
+  {
+   "a": "BCN",
+   "b": "FLR",
+   "paxPerYear": 252022,
+   "sources": 2
+  },
+  {
+   "a": "BER",
+   "b": "CGN",
+   "paxPerYear": 251868,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "GRU",
+   "paxPerYear": 251551,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "OSL",
+   "paxPerYear": 251042,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "GLA",
+   "paxPerYear": 251021,
+   "sources": 1
+  },
+  {
+   "a": "CPH",
+   "b": "DUS",
+   "paxPerYear": 250486,
+   "sources": 1
+  },
+  {
+   "a": "DXB",
+   "b": "NCE",
+   "paxPerYear": 250346,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "EDI",
+   "paxPerYear": 250273,
+   "sources": 1
+  },
+  {
+   "a": "CMN",
+   "b": "MAD",
+   "paxPerYear": 249947,
+   "sources": 1
+  },
+  {
+   "a": "LHR",
+   "b": "TLS",
+   "paxPerYear": 249425,
+   "sources": 1
+  },
+  {
+   "a": "CTA",
+   "b": "TIA",
+   "paxPerYear": 248975,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "TLS",
+   "paxPerYear": 248726,
+   "sources": 2
+  },
+  {
+   "a": "BOD",
+   "b": "NCE",
+   "paxPerYear": 248365,
+   "sources": 2
+  },
+  {
+   "a": "CAI",
+   "b": "MAD",
+   "paxPerYear": 247602,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "VCE",
+   "paxPerYear": 247284,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "CPT",
+   "paxPerYear": 247154,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "KEF",
+   "paxPerYear": 247091,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "YUL",
+   "paxPerYear": 246354,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "FUE",
+   "paxPerYear": 246072,
+   "sources": 2
+  },
+  {
+   "a": "BGY",
+   "b": "BUD",
+   "paxPerYear": 246022,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "FRA",
+   "paxPerYear": 245916,
+   "sources": 2
+  },
+  {
+   "a": "IBZ",
+   "b": "ORY",
+   "paxPerYear": 245813,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "JNB",
+   "paxPerYear": 245269,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "DUS",
+   "paxPerYear": 245048,
+   "sources": 2
+  },
+  {
+   "a": "NCE",
+   "b": "VIE",
+   "paxPerYear": 244833,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "OPO",
+   "paxPerYear": 244480,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "SVQ",
+   "paxPerYear": 244476,
+   "sources": 2
+  },
+  {
+   "a": "MAD",
+   "b": "TLS",
+   "paxPerYear": 244394,
+   "sources": 2
+  },
+  {
+   "a": "BGY",
+   "b": "KRK",
+   "paxPerYear": 244334,
+   "sources": 1
+  },
+  {
+   "a": "GVA",
+   "b": "NTE",
+   "paxPerYear": 244212,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "OPO",
+   "paxPerYear": 243628,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "LPA",
+   "paxPerYear": 243485,
+   "sources": 2
+  },
+  {
+   "a": "DRS",
+   "b": "FRA",
+   "paxPerYear": 243283,
+   "sources": 2
+  },
+  {
+   "a": "LPA",
+   "b": "STN",
+   "paxPerYear": 243200,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "PRG",
+   "paxPerYear": 242499,
+   "sources": 1
+  },
+  {
+   "a": "BHX",
+   "b": "FRA",
+   "paxPerYear": 241934,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "GLA",
+   "paxPerYear": 241795,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "GVA",
+   "paxPerYear": 241167,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "BOD",
+   "paxPerYear": 241039,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "MSP",
+   "paxPerYear": 240630,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "NUE",
+   "paxPerYear": 240589,
+   "sources": 2
+  },
+  {
+   "a": "BCN",
+   "b": "YUL",
+   "paxPerYear": 240430,
+   "sources": 1
+  },
+  {
+   "a": "ACC",
+   "b": "AMS",
+   "paxPerYear": 240126,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "LIS",
+   "paxPerYear": 239256,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "IST",
+   "paxPerYear": 238457,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "FCO",
+   "paxPerYear": 237338,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "JNB",
+   "paxPerYear": 237220,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "PRN",
+   "paxPerYear": 237115,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "IST",
+   "paxPerYear": 236426,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "KRK",
+   "paxPerYear": 236080,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "ICN",
+   "paxPerYear": 235736,
+   "sources": 1
+  },
+  {
+   "a": "MRS",
+   "b": "MUC",
+   "paxPerYear": 234820,
+   "sources": 2
+  },
+  {
+   "a": "VCE",
+   "b": "ZRH",
+   "paxPerYear": 234564,
+   "sources": 1
+  },
+  {
+   "a": "CAG",
+   "b": "MXP",
+   "paxPerYear": 234382,
+   "sources": 2
+  },
+  {
+   "a": "BGY",
+   "b": "WAW",
+   "paxPerYear": 234254,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "ZAG",
+   "paxPerYear": 234086,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "DUS",
+   "paxPerYear": 233643,
+   "sources": 2
+  },
+  {
+   "a": "HAJ",
+   "b": "HRG",
+   "paxPerYear": 233148,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "DUS",
+   "paxPerYear": 233140,
+   "sources": 1
+  },
+  {
+   "a": "HAJ",
+   "b": "IST",
+   "paxPerYear": 232958,
+   "sources": 1
+  },
+  {
+   "a": "BOS",
+   "b": "FCO",
+   "paxPerYear": 232912,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "VNO",
+   "paxPerYear": 232736,
+   "sources": 1
+  },
+  {
+   "a": "ADB",
+   "b": "BER",
+   "paxPerYear": 232703,
+   "sources": 1
+  },
+  {
+   "a": "NTE",
+   "b": "OPO",
+   "paxPerYear": 231912,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "BLQ",
+   "paxPerYear": 231561,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "YYC",
+   "paxPerYear": 231500,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "CAG",
+   "paxPerYear": 231410,
+   "sources": 2
+  },
+  {
+   "a": "ALG",
+   "b": "LYS",
+   "paxPerYear": 231345,
+   "sources": 1
+  },
+  {
+   "a": "LIS",
+   "b": "NCE",
+   "paxPerYear": 231031,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "MEX",
+   "paxPerYear": 230771,
+   "sources": 1
+  },
+  {
+   "a": "ARN",
+   "b": "FCO",
+   "paxPerYear": 230573,
+   "sources": 1
+  },
+  {
+   "a": "EZE",
+   "b": "FRA",
+   "paxPerYear": 230428,
+   "sources": 1
+  },
+  {
+   "a": "ADB",
+   "b": "CGN",
+   "paxPerYear": 230134,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "BEG",
+   "paxPerYear": 229776,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "LUX",
+   "paxPerYear": 229651,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "SKG",
+   "paxPerYear": 229477,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "SKG",
+   "paxPerYear": 229360,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "SAW",
+   "paxPerYear": 229207,
+   "sources": 1
+  },
+  {
+   "a": "LIS",
+   "b": "MRS",
+   "paxPerYear": 228943,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "MIA",
+   "paxPerYear": 228847,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "UIO",
+   "paxPerYear": 228601,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "SLC",
+   "paxPerYear": 228163,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "WAW",
+   "paxPerYear": 227991,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "MAN",
+   "paxPerYear": 227611,
+   "sources": 1
+  },
+  {
+   "a": "HRG",
+   "b": "STR",
+   "paxPerYear": 227110,
+   "sources": 1
+  },
+  {
+   "a": "LIS",
+   "b": "NTE",
+   "paxPerYear": 227054,
+   "sources": 1
+  },
+  {
+   "a": "ADB",
+   "b": "STR",
+   "paxPerYear": 226754,
+   "sources": 1
+  },
+  {
+   "a": "LYS",
+   "b": "TLS",
+   "paxPerYear": 226290,
+   "sources": 2
+  },
+  {
+   "a": "CPH",
+   "b": "LPA",
+   "paxPerYear": 226241,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "RIX",
+   "paxPerYear": 225601,
+   "sources": 1
+  },
+  {
+   "a": "HAM",
+   "b": "HRG",
+   "paxPerYear": 225249,
+   "sources": 1
+  },
+  {
+   "a": "BIO",
+   "b": "CDG",
+   "paxPerYear": 225114,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "LIM",
+   "paxPerYear": 225081,
+   "sources": 1
+  },
+  {
+   "a": "GVA",
+   "b": "MUC",
+   "paxPerYear": 224953,
+   "sources": 1
+  },
+  {
+   "a": "BOS",
+   "b": "MUC",
+   "paxPerYear": 224624,
+   "sources": 1
+  },
+  {
+   "a": "JED",
+   "b": "MXP",
+   "paxPerYear": 223892,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "PVG",
+   "paxPerYear": 223859,
+   "sources": 1
+  },
+  {
+   "a": "PAD",
+   "b": "PMI",
+   "paxPerYear": 223789,
+   "sources": 2
+  },
+  {
+   "a": "BCN",
+   "b": "SOF",
+   "paxPerYear": 223732,
+   "sources": 1
+  },
+  {
+   "a": "ARN",
+   "b": "LPA",
+   "paxPerYear": 223700,
+   "sources": 1
+  },
+  {
+   "a": "IBZ",
+   "b": "STN",
+   "paxPerYear": 223610,
+   "sources": 1
+  },
+  {
+   "a": "MRS",
+   "b": "RAK",
+   "paxPerYear": 222949,
+   "sources": 1
+  },
+  {
+   "a": "CPT",
+   "b": "FRA",
+   "paxPerYear": 222419,
+   "sources": 1
+  },
+  {
+   "a": "NCE",
+   "b": "ZRH",
+   "paxPerYear": 221993,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "PTY",
+   "paxPerYear": 221579,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "TLS",
+   "paxPerYear": 221520,
+   "sources": 2
+  },
+  {
+   "a": "BER",
+   "b": "BGY",
+   "paxPerYear": 221369,
+   "sources": 2
+  },
+  {
+   "a": "IBZ",
+   "b": "MXP",
+   "paxPerYear": 221127,
+   "sources": 2
+  },
+  {
+   "a": "EDI",
+   "b": "MAD",
+   "paxPerYear": 221112,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "TLS",
+   "paxPerYear": 220973,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "NTE",
+   "paxPerYear": 220465,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "TPE",
+   "paxPerYear": 220246,
+   "sources": 1
+  },
+  {
+   "a": "FLR",
+   "b": "MUC",
+   "paxPerYear": 220187,
+   "sources": 2
+  },
+  {
+   "a": "BRU",
+   "b": "VLC",
+   "paxPerYear": 219779,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "PEK",
+   "paxPerYear": 219397,
+   "sources": 1
+  },
+  {
+   "a": "DTM",
+   "b": "PMI",
+   "paxPerYear": 219192,
+   "sources": 2
+  },
+  {
+   "a": "IST",
+   "b": "NUE",
+   "paxPerYear": 218966,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "SAW",
+   "paxPerYear": 218916,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "PRG",
+   "paxPerYear": 218897,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "GDN",
+   "paxPerYear": 218826,
+   "sources": 1
+  },
+  {
+   "a": "ATH",
+   "b": "DUS",
+   "paxPerYear": 218313,
+   "sources": 1
+  },
+  {
+   "a": "GYE",
+   "b": "MAD",
+   "paxPerYear": 217366,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "HRG",
+   "paxPerYear": 216988,
+   "sources": 1
+  },
+  {
+   "a": "IST",
+   "b": "NCE",
+   "paxPerYear": 216704,
+   "sources": 1
+  },
+  {
+   "a": "CRL",
+   "b": "MRS",
+   "paxPerYear": 216325,
+   "sources": 1
+  },
+  {
+   "a": "FLR",
+   "b": "MAD",
+   "paxPerYear": 215745,
+   "sources": 2
+  },
+  {
+   "a": "MAD",
+   "b": "NCE",
+   "paxPerYear": 215586,
+   "sources": 2
+  },
+  {
+   "a": "BCN",
+   "b": "RAK",
+   "paxPerYear": 215407,
+   "sources": 1
+  },
+  {
+   "a": "LHR",
+   "b": "LYS",
+   "paxPerYear": 215245,
+   "sources": 1
+  },
+  {
+   "a": "FUE",
+   "b": "LGW",
+   "paxPerYear": 215125,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "ZAG",
+   "paxPerYear": 215113,
+   "sources": 1
+  },
+  {
+   "a": "IST",
+   "b": "LYS",
+   "paxPerYear": 215085,
+   "sources": 1
+  },
+  {
+   "a": "CTA",
+   "b": "LGW",
+   "paxPerYear": 214952,
+   "sources": 1
+  },
+  {
+   "a": "FLR",
+   "b": "ZRH",
+   "paxPerYear": 214903,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "AUH",
+   "paxPerYear": 214777,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "GOT",
+   "paxPerYear": 214391,
+   "sources": 1
+  },
+  {
+   "a": "DXB",
+   "b": "VCE",
+   "paxPerYear": 214381,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "BUD",
+   "paxPerYear": 214276,
+   "sources": 1
+  },
+  {
+   "a": "NAP",
+   "b": "OTP",
+   "paxPerYear": 214090,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "FCO",
+   "paxPerYear": 214058,
+   "sources": 2
+  },
+  {
+   "a": "MXP",
+   "b": "ZRH",
+   "paxPerYear": 214058,
+   "sources": 1
+  },
+  {
+   "a": "STN",
+   "b": "VLC",
+   "paxPerYear": 214045,
+   "sources": 1
+  },
+  {
+   "a": "HER",
+   "b": "ORY",
+   "paxPerYear": 213834,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "MRS",
+   "paxPerYear": 213587,
+   "sources": 2
+  },
+  {
+   "a": "EIN",
+   "b": "FCO",
+   "paxPerYear": 213571,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "NUE",
+   "paxPerYear": 213235,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "MCO",
+   "paxPerYear": 213192,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "SCL",
+   "paxPerYear": 213053,
+   "sources": 1
+  },
+  {
+   "a": "ADD",
+   "b": "CDG",
+   "paxPerYear": 213020,
+   "sources": 1
+  },
+  {
+   "a": "BRE",
+   "b": "PMI",
+   "paxPerYear": 212915,
+   "sources": 2
+  },
+  {
+   "a": "ADB",
+   "b": "MUC",
+   "paxPerYear": 212529,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "STR",
+   "paxPerYear": 212073,
+   "sources": 2
+  },
+  {
+   "a": "EIN",
+   "b": "KRK",
+   "paxPerYear": 211902,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "EDI",
+   "paxPerYear": 211766,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "EDI",
+   "paxPerYear": 211203,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "DJE",
+   "paxPerYear": 211144,
+   "sources": 1
+  },
+  {
+   "a": "BUD",
+   "b": "NAP",
+   "paxPerYear": 211086,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "YYC",
+   "paxPerYear": 211078,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "LIM",
+   "paxPerYear": 210706,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "MUC",
+   "paxPerYear": 210599,
+   "sources": 2
+  },
+  {
+   "a": "ARN",
+   "b": "NCE",
+   "paxPerYear": 210156,
+   "sources": 1
+  },
+  {
+   "a": "NTE",
+   "b": "TLS",
+   "paxPerYear": 210078,
+   "sources": 2
+  },
+  {
+   "a": "AGP",
+   "b": "LHR",
+   "paxPerYear": 209795,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "SOF",
+   "paxPerYear": 209699,
+   "sources": 1
+  },
+  {
+   "a": "EWR",
+   "b": "MXP",
+   "paxPerYear": 209384,
+   "sources": 1
+  },
+  {
+   "a": "SKG",
+   "b": "STR",
+   "paxPerYear": 209105,
+   "sources": 1
+  },
+  {
+   "a": "MRS",
+   "b": "STN",
+   "paxPerYear": 209104,
+   "sources": 1
+  },
+  {
+   "a": "IST",
+   "b": "VLC",
+   "paxPerYear": 209042,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "GOT",
+   "paxPerYear": 208698,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "TUN",
+   "paxPerYear": 208586,
+   "sources": 1
+  },
+  {
+   "a": "EDI",
+   "b": "PMI",
+   "paxPerYear": 208408,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "NAP",
+   "paxPerYear": 208377,
+   "sources": 2
+  },
+  {
+   "a": "LPA",
+   "b": "TFS",
+   "paxPerYear": 208115,
+   "sources": 2
+  },
+  {
+   "a": "BLQ",
+   "b": "VIE",
+   "paxPerYear": 207839,
+   "sources": 1
+  },
+  {
+   "a": "CLJ",
+   "b": "MUC",
+   "paxPerYear": 207627,
+   "sources": 1
+  },
+  {
+   "a": "FLR",
+   "b": "FRA",
+   "paxPerYear": 207488,
+   "sources": 2
+  },
+  {
+   "a": "ACE",
+   "b": "EDI",
+   "paxPerYear": 207283,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "BSL",
+   "paxPerYear": 206673,
+   "sources": 1
+  },
+  {
+   "a": "HEL",
+   "b": "MXP",
+   "paxPerYear": 206640,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "VVI",
+   "paxPerYear": 205677,
+   "sources": 1
+  },
+  {
+   "a": "GRU",
+   "b": "MXP",
+   "paxPerYear": 205614,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "RIX",
+   "paxPerYear": 204877,
+   "sources": 1
+  },
+  {
+   "a": "PMI",
+   "b": "WAW",
+   "paxPerYear": 204767,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "TFS",
+   "paxPerYear": 204716,
+   "sources": 2
+  },
+  {
+   "a": "PMI",
+   "b": "PRG",
+   "paxPerYear": 204183,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "SOF",
+   "paxPerYear": 204082,
+   "sources": 1
+  },
+  {
+   "a": "BLR",
+   "b": "FRA",
+   "paxPerYear": 203906,
+   "sources": 1
+  },
+  {
+   "a": "IST",
+   "b": "ORY",
+   "paxPerYear": 203696,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "HEL",
+   "paxPerYear": 203683,
+   "sources": 1
+  },
+  {
+   "a": "ADD",
+   "b": "FRA",
+   "paxPerYear": 203239,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "MUC",
+   "paxPerYear": 202686,
+   "sources": 2
+  },
+  {
+   "a": "MUC",
+   "b": "OPO",
+   "paxPerYear": 202515,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "TIA",
+   "paxPerYear": 202095,
+   "sources": 1
+  },
+  {
+   "a": "MAN",
+   "b": "VCE",
+   "paxPerYear": 201983,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "SVQ",
+   "paxPerYear": 201848,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "KRK",
+   "paxPerYear": 201826,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "CMN",
+   "paxPerYear": 201629,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "BIO",
+   "paxPerYear": 201470,
+   "sources": 2
+  },
+  {
+   "a": "LIS",
+   "b": "VCE",
+   "paxPerYear": 201112,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "BEG",
+   "paxPerYear": 201091,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "GVA",
+   "paxPerYear": 200865,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "HND",
+   "paxPerYear": 200710,
+   "sources": 1
+  },
+  {
+   "a": "BIO",
+   "b": "VLC",
+   "paxPerYear": 200421,
+   "sources": 2
+  },
+  {
+   "a": "IST",
+   "b": "MRS",
+   "paxPerYear": 200039,
+   "sources": 1
+  },
+  {
+   "a": "BSL",
+   "b": "PRN",
+   "paxPerYear": 200039,
+   "sources": 1
+  },
+  {
+   "a": "HAJ",
+   "b": "LHR",
+   "paxPerYear": 199220,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "LPA",
+   "paxPerYear": 199160,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "STN",
+   "paxPerYear": 198682,
+   "sources": 1
+  },
+  {
+   "a": "CTA",
+   "b": "OTP",
+   "paxPerYear": 198312,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "TLV",
+   "paxPerYear": 198275,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "TRN",
+   "paxPerYear": 197333,
+   "sources": 2
+  },
+  {
+   "a": "BLQ",
+   "b": "BRI",
+   "paxPerYear": 197279,
+   "sources": 2
+  },
+  {
+   "a": "LHR",
+   "b": "NAP",
+   "paxPerYear": 197274,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "SPU",
+   "paxPerYear": 197028,
+   "sources": 1
+  },
+  {
+   "a": "GLA",
+   "b": "PMI",
+   "paxPerYear": 196891,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "ORY",
+   "paxPerYear": 196883,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "VCE",
+   "paxPerYear": 195972,
+   "sources": 2
+  },
+  {
+   "a": "DUS",
+   "b": "ESB",
+   "paxPerYear": 195765,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "NRT",
+   "paxPerYear": 194895,
+   "sources": 1
+  },
+  {
+   "a": "LIS",
+   "b": "TLS",
+   "paxPerYear": 194840,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "BRU",
+   "paxPerYear": 194685,
+   "sources": 1
+  },
+  {
+   "a": "ORY",
+   "b": "PRG",
+   "paxPerYear": 194549,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "HAM",
+   "paxPerYear": 194433,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "VCE",
+   "paxPerYear": 194292,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "GRZ",
+   "paxPerYear": 193994,
+   "sources": 1
+  },
+  {
+   "a": "OSL",
+   "b": "PMI",
+   "paxPerYear": 193911,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "SKG",
+   "paxPerYear": 193735,
+   "sources": 1
+  },
+  {
+   "a": "TFS",
+   "b": "VIE",
+   "paxPerYear": 193631,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "TRN",
+   "paxPerYear": 193538,
+   "sources": 2
+  },
+  {
+   "a": "FCO",
+   "b": "HEL",
+   "paxPerYear": 193293,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "SJO",
+   "paxPerYear": 192865,
+   "sources": 1
+  },
+  {
+   "a": "NCE",
+   "b": "OSL",
+   "paxPerYear": 192816,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "RAK",
+   "paxPerYear": 192450,
+   "sources": 1
+  },
+  {
+   "a": "BEG",
+   "b": "CDG",
+   "paxPerYear": 191944,
+   "sources": 1
+  },
+  {
+   "a": "ABJ",
+   "b": "ORY",
+   "paxPerYear": 191745,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "TLV",
+   "paxPerYear": 191624,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "SGN",
+   "paxPerYear": 191589,
+   "sources": 1
+  },
+  {
+   "a": "DXB",
+   "b": "LYS",
+   "paxPerYear": 191364,
+   "sources": 1
+  },
+  {
+   "a": "DTM",
+   "b": "OTP",
+   "paxPerYear": 191352,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "JED",
+   "paxPerYear": 191281,
+   "sources": 1
+  },
+  {
+   "a": "LGW",
+   "b": "PSA",
+   "paxPerYear": 191205,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "EZE",
+   "paxPerYear": 190851,
+   "sources": 1
+  },
+  {
+   "a": "ATL",
+   "b": "BCN",
+   "paxPerYear": 190833,
+   "sources": 1
+  },
+  {
+   "a": "FUE",
+   "b": "STN",
+   "paxPerYear": 190631,
+   "sources": 1
+  },
+  {
+   "a": "HER",
+   "b": "STR",
+   "paxPerYear": 190561,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "TPE",
+   "paxPerYear": 190233,
+   "sources": 1
+  },
+  {
+   "a": "BRS",
+   "b": "LPA",
+   "paxPerYear": 190164,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "YYZ",
+   "paxPerYear": 189989,
+   "sources": 1
+  },
+  {
+   "a": "LYS",
+   "b": "MUC",
+   "paxPerYear": 189866,
+   "sources": 2
+  },
+  {
+   "a": "FCO",
+   "b": "MIA",
+   "paxPerYear": 189717,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "VCE",
+   "paxPerYear": 189537,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "EZE",
+   "paxPerYear": 189459,
+   "sources": 1
+  },
+  {
+   "a": "RAK",
+   "b": "TLS",
+   "paxPerYear": 189422,
+   "sources": 1
+  },
+  {
+   "a": "NAP",
+   "b": "ZRH",
+   "paxPerYear": 189350,
+   "sources": 1
+  },
+  {
+   "a": "CAG",
+   "b": "PSA",
+   "paxPerYear": 188861,
+   "sources": 2
+  },
+  {
+   "a": "AGP",
+   "b": "LIS",
+   "paxPerYear": 188741,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "SAW",
+   "paxPerYear": 188416,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "NCE",
+   "paxPerYear": 188288,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "BOM",
+   "paxPerYear": 188262,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "GIG",
+   "paxPerYear": 187851,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "HEL",
+   "paxPerYear": 187660,
+   "sources": 1
+  },
+  {
+   "a": "BIO",
+   "b": "LPA",
+   "paxPerYear": 187635,
+   "sources": 2
+  },
+  {
+   "a": "NCE",
+   "b": "TUN",
+   "paxPerYear": 187616,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "PEK",
+   "paxPerYear": 187430,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "MRS",
+   "paxPerYear": 187098,
+   "sources": 2
+  },
+  {
+   "a": "HAM",
+   "b": "STN",
+   "paxPerYear": 186988,
+   "sources": 1
+  },
+  {
+   "a": "LIS",
+   "b": "SVQ",
+   "paxPerYear": 186454,
+   "sources": 1
+  },
+  {
+   "a": "NAP",
+   "b": "STN",
+   "paxPerYear": 186052,
+   "sources": 1
+  },
+  {
+   "a": "DFW",
+   "b": "FCO",
+   "paxPerYear": 185606,
+   "sources": 1
+  },
+  {
+   "a": "FUE",
+   "b": "HAM",
+   "paxPerYear": 185355,
+   "sources": 2
+  },
+  {
+   "a": "FCO",
+   "b": "GIG",
+   "paxPerYear": 184972,
+   "sources": 1
+  },
+  {
+   "a": "LTN",
+   "b": "TFS",
+   "paxPerYear": 184707,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "CRL",
+   "paxPerYear": 184376,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "GLA",
+   "paxPerYear": 184068,
+   "sources": 1
+  },
+  {
+   "a": "BHX",
+   "b": "LPA",
+   "paxPerYear": 184003,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "LUX",
+   "paxPerYear": 183802,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "RUH",
+   "paxPerYear": 183759,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "BOG",
+   "paxPerYear": 183723,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "YYC",
+   "paxPerYear": 183591,
+   "sources": 1
+  },
+  {
+   "a": "ATH",
+   "b": "NAP",
+   "paxPerYear": 183325,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "HAJ",
+   "paxPerYear": 183221,
+   "sources": 2
+  },
+  {
+   "a": "FAO",
+   "b": "FRA",
+   "paxPerYear": 183128,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "SJU",
+   "paxPerYear": 182958,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "VLC",
+   "paxPerYear": 182900,
+   "sources": 2
+  },
+  {
+   "a": "MUC",
+   "b": "TFS",
+   "paxPerYear": 182789,
+   "sources": 2
+  },
+  {
+   "a": "BER",
+   "b": "HER",
+   "paxPerYear": 182593,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "LOS",
+   "paxPerYear": 182547,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "LIS",
+   "paxPerYear": 181973,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "IBZ",
+   "paxPerYear": 181860,
+   "sources": 2
+  },
+  {
+   "a": "GVA",
+   "b": "PMI",
+   "paxPerYear": 181763,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "BGY",
+   "paxPerYear": 181686,
+   "sources": 2
+  },
+  {
+   "a": "FLR",
+   "b": "LGW",
+   "paxPerYear": 181286,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "SFO",
+   "paxPerYear": 181255,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "ORD",
+   "paxPerYear": 180499,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "TFS",
+   "paxPerYear": 180384,
+   "sources": 2
+  },
+  {
+   "a": "MXP",
+   "b": "OSL",
+   "paxPerYear": 179920,
+   "sources": 1
+  },
+  {
+   "a": "CLT",
+   "b": "MAD",
+   "paxPerYear": 179824,
+   "sources": 1
+  },
+  {
+   "a": "BSL",
+   "b": "FRA",
+   "paxPerYear": 179662,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "OPO",
+   "paxPerYear": 179472,
+   "sources": 1
+  },
+  {
+   "a": "LIS",
+   "b": "VLC",
+   "paxPerYear": 179410,
+   "sources": 1
+  },
+  {
+   "a": "GDN",
+   "b": "HAM",
+   "paxPerYear": 179408,
+   "sources": 1
+  },
+  {
+   "a": "LUX",
+   "b": "PMI",
+   "paxPerYear": 179089,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "YVR",
+   "paxPerYear": 178810,
+   "sources": 1
+  },
+  {
+   "a": "EVN",
+   "b": "FCO",
+   "paxPerYear": 178787,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "RAK",
+   "paxPerYear": 178764,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "MAN",
+   "paxPerYear": 178614,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "EWR",
+   "paxPerYear": 178237,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "PEK",
+   "paxPerYear": 177690,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "BUD",
+   "paxPerYear": 177671,
+   "sources": 1
+  },
+  {
+   "a": "BRU",
+   "b": "CDG",
+   "paxPerYear": 177423,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "CMN",
+   "paxPerYear": 177413,
+   "sources": 1
+  },
+  {
+   "a": "HRG",
+   "b": "NUE",
+   "paxPerYear": 177285,
+   "sources": 1
+  },
+  {
+   "a": "FMM",
+   "b": "PMI",
+   "paxPerYear": 176794,
+   "sources": 2
+  },
+  {
+   "a": "AGP",
+   "b": "BUD",
+   "paxPerYear": 176579,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "WAW",
+   "paxPerYear": 176476,
+   "sources": 1
+  },
+  {
+   "a": "CTA",
+   "b": "IST",
+   "paxPerYear": 176461,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "IBZ",
+   "paxPerYear": 176449,
+   "sources": 2
+  },
+  {
+   "a": "BGY",
+   "b": "CGN",
+   "paxPerYear": 176427,
+   "sources": 2
+  },
+  {
+   "a": "BSL",
+   "b": "FCO",
+   "paxPerYear": 176376,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "WRO",
+   "paxPerYear": 175695,
+   "sources": 1
+  },
+  {
+   "a": "FLR",
+   "b": "ORY",
+   "paxPerYear": 175250,
+   "sources": 2
+  },
+  {
+   "a": "FCO",
+   "b": "OSL",
+   "paxPerYear": 175026,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "TLV",
+   "paxPerYear": 175025,
+   "sources": 1
+  },
+  {
+   "a": "ORY",
+   "b": "PMO",
+   "paxPerYear": 175021,
+   "sources": 2
+  },
+  {
+   "a": "AGP",
+   "b": "CGN",
+   "paxPerYear": 174987,
+   "sources": 2
+  },
+  {
+   "a": "MAD",
+   "b": "MLA",
+   "paxPerYear": 174968,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "ORD",
+   "paxPerYear": 174866,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "HAN",
+   "paxPerYear": 174696,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "OLB",
+   "paxPerYear": 174575,
+   "sources": 2
+  },
+  {
+   "a": "AGP",
+   "b": "CRL",
+   "paxPerYear": 174547,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "STN",
+   "paxPerYear": 174236,
+   "sources": 1
+  },
+  {
+   "a": "LYS",
+   "b": "YUL",
+   "paxPerYear": 173957,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "HAM",
+   "paxPerYear": 173952,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "YVR",
+   "paxPerYear": 173814,
+   "sources": 1
+  },
+  {
+   "a": "CRL",
+   "b": "PSA",
+   "paxPerYear": 173517,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "SLC",
+   "paxPerYear": 173380,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "SVQ",
+   "paxPerYear": 173202,
+   "sources": 2
+  },
+  {
+   "a": "BGY",
+   "b": "EIN",
+   "paxPerYear": 173167,
+   "sources": 2
+  },
+  {
+   "a": "ICN",
+   "b": "MUC",
+   "paxPerYear": 173016,
+   "sources": 1
+  },
+  {
+   "a": "NTE",
+   "b": "PMI",
+   "paxPerYear": 172908,
+   "sources": 2
+  },
+  {
+   "a": "BUD",
+   "b": "STR",
+   "paxPerYear": 172875,
+   "sources": 1
+  },
+  {
+   "a": "STN",
+   "b": "TRN",
+   "paxPerYear": 172732,
+   "sources": 1
+  },
+  {
+   "a": "BHX",
+   "b": "FUE",
+   "paxPerYear": 172313,
+   "sources": 1
+  },
+  {
+   "a": "BOM",
+   "b": "MUC",
+   "paxPerYear": 172116,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "CRL",
+   "paxPerYear": 172093,
+   "sources": 1
+  },
+  {
+   "a": "CAI",
+   "b": "MUC",
+   "paxPerYear": 172031,
+   "sources": 1
+  },
+  {
+   "a": "DEL",
+   "b": "FCO",
+   "paxPerYear": 171942,
+   "sources": 1
+  },
+  {
+   "a": "CPH",
+   "b": "HAM",
+   "paxPerYear": 171478,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "VLC",
+   "paxPerYear": 171420,
+   "sources": 2
+  },
+  {
+   "a": "ASU",
+   "b": "MAD",
+   "paxPerYear": 171415,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "PPT",
+   "paxPerYear": 171316,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "OLB",
+   "paxPerYear": 171278,
+   "sources": 2
+  },
+  {
+   "a": "DSS",
+   "b": "MAD",
+   "paxPerYear": 171267,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "BRE",
+   "paxPerYear": 171198,
+   "sources": 2
+  },
+  {
+   "a": "BCN",
+   "b": "EIN",
+   "paxPerYear": 171005,
+   "sources": 2
+  },
+  {
+   "a": "KEF",
+   "b": "MXP",
+   "paxPerYear": 170979,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "HAN",
+   "paxPerYear": 170758,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "FUE",
+   "paxPerYear": 170722,
+   "sources": 2
+  },
+  {
+   "a": "CTA",
+   "b": "MUC",
+   "paxPerYear": 170629,
+   "sources": 2
+  },
+  {
+   "a": "STN",
+   "b": "TLS",
+   "paxPerYear": 170266,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "PVG",
+   "paxPerYear": 170162,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "RHO",
+   "paxPerYear": 170135,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "NTE",
+   "paxPerYear": 170116,
+   "sources": 2
+  },
+  {
+   "a": "ALC",
+   "b": "ZRH",
+   "paxPerYear": 169962,
+   "sources": 1
+  },
+  {
+   "a": "ATH",
+   "b": "BLQ",
+   "paxPerYear": 169398,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "LPA",
+   "paxPerYear": 169374,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "IAH",
+   "paxPerYear": 169136,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "TBS",
+   "paxPerYear": 168917,
+   "sources": 1
+  },
+  {
+   "a": "LPA",
+   "b": "MUC",
+   "paxPerYear": 168791,
+   "sources": 2
+  },
+  {
+   "a": "BSL",
+   "b": "NCE",
+   "paxPerYear": 168619,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "EDI",
+   "paxPerYear": 168581,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "IBZ",
+   "paxPerYear": 168547,
+   "sources": 2
+  },
+  {
+   "a": "HAM",
+   "b": "LIS",
+   "paxPerYear": 168346,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "LIS",
+   "paxPerYear": 167343,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "FAO",
+   "paxPerYear": 167304,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "SPU",
+   "paxPerYear": 167258,
+   "sources": 1
+  },
+  {
+   "a": "HEL",
+   "b": "LPA",
+   "paxPerYear": 166732,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "HRG",
+   "paxPerYear": 166504,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "PMO",
+   "paxPerYear": 166132,
+   "sources": 2
+  },
+  {
+   "a": "AGP",
+   "b": "WAW",
+   "paxPerYear": 166120,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "PVG",
+   "paxPerYear": 165766,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "VLC",
+   "paxPerYear": 165648,
+   "sources": 2
+  },
+  {
+   "a": "NUE",
+   "b": "STN",
+   "paxPerYear": 165158,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "LIS",
+   "paxPerYear": 165149,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "KEF",
+   "paxPerYear": 164911,
+   "sources": 1
+  },
+  {
+   "a": "LUX",
+   "b": "NCE",
+   "paxPerYear": 164843,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "TPE",
+   "paxPerYear": 164587,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "OTP",
+   "paxPerYear": 164492,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "RAK",
+   "paxPerYear": 164299,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "YUL",
+   "paxPerYear": 164179,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "PSA",
+   "paxPerYear": 164015,
+   "sources": 2
+  },
+  {
+   "a": "BGY",
+   "b": "OPO",
+   "paxPerYear": 163853,
+   "sources": 1
+  },
+  {
+   "a": "HAM",
+   "b": "HER",
+   "paxPerYear": 163758,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "MXP",
+   "paxPerYear": 163453,
+   "sources": 1
+  },
+  {
+   "a": "CAN",
+   "b": "CDG",
+   "paxPerYear": 163405,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "TRN",
+   "paxPerYear": 163256,
+   "sources": 2
+  },
+  {
+   "a": "ARN",
+   "b": "MAD",
+   "paxPerYear": 162752,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "DXB",
+   "paxPerYear": 162546,
+   "sources": 1
+  },
+  {
+   "a": "BUD",
+   "b": "CTA",
+   "paxPerYear": 162499,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "MLA",
+   "paxPerYear": 162070,
+   "sources": 1
+  },
+  {
+   "a": "HAJ",
+   "b": "VIE",
+   "paxPerYear": 161904,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "VLC",
+   "paxPerYear": 161785,
+   "sources": 2
+  },
+  {
+   "a": "DUS",
+   "b": "OSL",
+   "paxPerYear": 161487,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "GVA",
+   "paxPerYear": 161232,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "PMI",
+   "paxPerYear": 161188,
+   "sources": 2
+  },
+  {
+   "a": "CTA",
+   "b": "VIE",
+   "paxPerYear": 161144,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "PEK",
+   "paxPerYear": 160988,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "YOW",
+   "paxPerYear": 160905,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "OTP",
+   "paxPerYear": 160824,
+   "sources": 1
+  },
+  {
+   "a": "CLT",
+   "b": "FRA",
+   "paxPerYear": 160544,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "MLA",
+   "paxPerYear": 160541,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "TRN",
+   "paxPerYear": 160252,
+   "sources": 2
+  },
+  {
+   "a": "BCN",
+   "b": "TIA",
+   "paxPerYear": 160067,
+   "sources": 1
+  },
+  {
+   "a": "LUX",
+   "b": "MUC",
+   "paxPerYear": 159962,
+   "sources": 1
+  },
+  {
+   "a": "ATL",
+   "b": "MAD",
+   "paxPerYear": 159960,
+   "sources": 1
+  },
+  {
+   "a": "VIE",
+   "b": "VLC",
+   "paxPerYear": 159955,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "IBZ",
+   "paxPerYear": 159923,
+   "sources": 2
+  },
+  {
+   "a": "LHR",
+   "b": "PMI",
+   "paxPerYear": 159482,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "CPH",
+   "paxPerYear": 159482,
+   "sources": 1
+  },
+  {
+   "a": "ALG",
+   "b": "FRA",
+   "paxPerYear": 159309,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "LUX",
+   "paxPerYear": 159258,
+   "sources": 1
+  },
+  {
+   "a": "LUX",
+   "b": "MAD",
+   "paxPerYear": 159110,
+   "sources": 1
+  },
+  {
+   "a": "BRU",
+   "b": "TLS",
+   "paxPerYear": 159086,
+   "sources": 1
+  },
+  {
+   "a": "NTE",
+   "b": "STN",
+   "paxPerYear": 159025,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "LIS",
+   "paxPerYear": 158944,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "PVG",
+   "paxPerYear": 158735,
+   "sources": 1
+  },
+  {
+   "a": "AYT",
+   "b": "BRE",
+   "paxPerYear": 158271,
+   "sources": 1
+  },
+  {
+   "a": "TIA",
+   "b": "TRN",
+   "paxPerYear": 158114,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "TNR",
+   "paxPerYear": 157986,
+   "sources": 1
+  },
+  {
+   "a": "HAM",
+   "b": "LPA",
+   "paxPerYear": 157981,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "CUN",
+   "paxPerYear": 157657,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "HER",
+   "paxPerYear": 157656,
+   "sources": 1
+  },
+  {
+   "a": "DTM",
+   "b": "GDN",
+   "paxPerYear": 157261,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "CAN",
+   "paxPerYear": 156877,
+   "sources": 1
+  },
+  {
+   "a": "LYS",
+   "b": "PMI",
+   "paxPerYear": 156875,
+   "sources": 2
+  },
+  {
+   "a": "CGN",
+   "b": "FCO",
+   "paxPerYear": 156776,
+   "sources": 2
+  },
+  {
+   "a": "BLR",
+   "b": "CDG",
+   "paxPerYear": 156694,
+   "sources": 1
+  },
+  {
+   "a": "BRE",
+   "b": "STN",
+   "paxPerYear": 156682,
+   "sources": 1
+  },
+  {
+   "a": "CMN",
+   "b": "FRA",
+   "paxPerYear": 156474,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "BOD",
+   "paxPerYear": 156384,
+   "sources": 2
+  },
+  {
+   "a": "DUS",
+   "b": "IBZ",
+   "paxPerYear": 155764,
+   "sources": 2
+  },
+  {
+   "a": "BOD",
+   "b": "MAD",
+   "paxPerYear": 155546,
+   "sources": 2
+  },
+  {
+   "a": "STN",
+   "b": "SVQ",
+   "paxPerYear": 155374,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "IBZ",
+   "paxPerYear": 155211,
+   "sources": 2
+  },
+  {
+   "a": "TFS",
+   "b": "WAW",
+   "paxPerYear": 155016,
+   "sources": 1
+  },
+  {
+   "a": "ESB",
+   "b": "FRA",
+   "paxPerYear": 154949,
+   "sources": 1
+  },
+  {
+   "a": "BUD",
+   "b": "TFS",
+   "paxPerYear": 154828,
+   "sources": 1
+  },
+  {
+   "a": "BEG",
+   "b": "BER",
+   "paxPerYear": 154797,
+   "sources": 1
+  },
+  {
+   "a": "BSL",
+   "b": "SKP",
+   "paxPerYear": 154661,
+   "sources": 1
+  },
+  {
+   "a": "HHN",
+   "b": "STN",
+   "paxPerYear": 154645,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "TUN",
+   "paxPerYear": 154560,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "VNO",
+   "paxPerYear": 154454,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "ZAG",
+   "paxPerYear": 154428,
+   "sources": 1
+  },
+  {
+   "a": "IAD",
+   "b": "MAD",
+   "paxPerYear": 154361,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "OSL",
+   "paxPerYear": 154231,
+   "sources": 1
+  },
+  {
+   "a": "KRK",
+   "b": "MXP",
+   "paxPerYear": 154043,
+   "sources": 1
+  },
+  {
+   "a": "IST",
+   "b": "TRN",
+   "paxPerYear": 154012,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "GLA",
+   "paxPerYear": 153997,
+   "sources": 1
+  },
+  {
+   "a": "MLA",
+   "b": "ORY",
+   "paxPerYear": 153794,
+   "sources": 1
+  },
+  {
+   "a": "EWR",
+   "b": "MAD",
+   "paxPerYear": 153083,
+   "sources": 1
+  },
+  {
+   "a": "CMN",
+   "b": "LYS",
+   "paxPerYear": 153038,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "NAP",
+   "paxPerYear": 152689,
+   "sources": 1
+  },
+  {
+   "a": "BRU",
+   "b": "LPA",
+   "paxPerYear": 152582,
+   "sources": 1
+  },
+  {
+   "a": "GVA",
+   "b": "NAP",
+   "paxPerYear": 152254,
+   "sources": 1
+  },
+  {
+   "a": "LTN",
+   "b": "NCE",
+   "paxPerYear": 152089,
+   "sources": 1
+  },
+  {
+   "a": "PMO",
+   "b": "ZRH",
+   "paxPerYear": 152062,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "BGY",
+   "paxPerYear": 151980,
+   "sources": 2
+  },
+  {
+   "a": "LAX",
+   "b": "MAD",
+   "paxPerYear": 151969,
+   "sources": 1
+  },
+  {
+   "a": "LGW",
+   "b": "MRS",
+   "paxPerYear": 151936,
+   "sources": 1
+  },
+  {
+   "a": "DRS",
+   "b": "MUC",
+   "paxPerYear": 151482,
+   "sources": 2
+  },
+  {
+   "a": "LGW",
+   "b": "TRN",
+   "paxPerYear": 151469,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "NTE",
+   "paxPerYear": 151441,
+   "sources": 2
+  },
+  {
+   "a": "BOD",
+   "b": "DUB",
+   "paxPerYear": 151280,
+   "sources": 1
+  },
+  {
+   "a": "LGW",
+   "b": "MUC",
+   "paxPerYear": 151261,
+   "sources": 1
+  },
+  {
+   "a": "MRS",
+   "b": "OPO",
+   "paxPerYear": 151250,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "PHL",
+   "paxPerYear": 151157,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "NCE",
+   "paxPerYear": 151036,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "EWR",
+   "paxPerYear": 150918,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "EWR",
+   "paxPerYear": 150850,
+   "sources": 1
+  },
+  {
+   "a": "LCA",
+   "b": "MUC",
+   "paxPerYear": 150682,
+   "sources": 1
+  },
+  {
+   "a": "BOS",
+   "b": "MAD",
+   "paxPerYear": 150679,
+   "sources": 1
+  },
+  {
+   "a": "ARN",
+   "b": "DUS",
+   "paxPerYear": 150263,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "OTP",
+   "paxPerYear": 149786,
+   "sources": 1
+  },
+  {
+   "a": "AMM",
+   "b": "FRA",
+   "paxPerYear": 149707,
+   "sources": 1
+  },
+  {
+   "a": "BHX",
+   "b": "MUC",
+   "paxPerYear": 149560,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "LOS",
+   "paxPerYear": 149280,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "CGN",
+   "paxPerYear": 149269,
+   "sources": 2
+  },
+  {
+   "a": "AYT",
+   "b": "DRS",
+   "paxPerYear": 149256,
+   "sources": 1
+  },
+  {
+   "a": "BEG",
+   "b": "MUC",
+   "paxPerYear": 149053,
+   "sources": 1
+  },
+  {
+   "a": "CAG",
+   "b": "VCE",
+   "paxPerYear": 148998,
+   "sources": 2
+  },
+  {
+   "a": "MAN",
+   "b": "PSA",
+   "paxPerYear": 148681,
+   "sources": 1
+  },
+  {
+   "a": "FMM",
+   "b": "SOF",
+   "paxPerYear": 148630,
+   "sources": 1
+  },
+  {
+   "a": "BSL",
+   "b": "HAM",
+   "paxPerYear": 148519,
+   "sources": 1
+  },
+  {
+   "a": "KEF",
+   "b": "TFS",
+   "paxPerYear": 148427,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "PMI",
+   "paxPerYear": 148309,
+   "sources": 2
+  },
+  {
+   "a": "ADB",
+   "b": "AMS",
+   "paxPerYear": 147958,
+   "sources": 1
+  },
+  {
+   "a": "ADD",
+   "b": "FCO",
+   "paxPerYear": 147929,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "JED",
+   "paxPerYear": 147869,
+   "sources": 1
+  },
+  {
+   "a": "BRU",
+   "b": "HAM",
+   "paxPerYear": 147707,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "HAM",
+   "paxPerYear": 147326,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "TPA",
+   "paxPerYear": 147236,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "WAW",
+   "paxPerYear": 147202,
+   "sources": 1
+  },
+  {
+   "a": "GRZ",
+   "b": "MUC",
+   "paxPerYear": 147174,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "VNO",
+   "paxPerYear": 146514,
+   "sources": 1
+  },
+  {
+   "a": "BRU",
+   "b": "LYS",
+   "paxPerYear": 146443,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "LCA",
+   "paxPerYear": 146122,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "PDX",
+   "paxPerYear": 146016,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "GLA",
+   "paxPerYear": 145733,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "BLQ",
+   "paxPerYear": 145554,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "PKX",
+   "paxPerYear": 145221,
+   "sources": 1
+  },
+  {
+   "a": "GVA",
+   "b": "ORY",
+   "paxPerYear": 145205,
+   "sources": 1
+  },
+  {
+   "a": "BRU",
+   "b": "VCE",
+   "paxPerYear": 145099,
+   "sources": 1
+  },
+  {
+   "a": "ADD",
+   "b": "MXP",
+   "paxPerYear": 145078,
+   "sources": 1
+  },
+  {
+   "a": "CAG",
+   "b": "TRN",
+   "paxPerYear": 145031,
+   "sources": 2
+  },
+  {
+   "a": "IST",
+   "b": "PMO",
+   "paxPerYear": 144832,
+   "sources": 1
+  },
+  {
+   "a": "LGW",
+   "b": "NTE",
+   "paxPerYear": 144221,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "SKG",
+   "paxPerYear": 144049,
+   "sources": 1
+  },
+  {
+   "a": "PMO",
+   "b": "STN",
+   "paxPerYear": 143895,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "PEK",
+   "paxPerYear": 143774,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "GVA",
+   "paxPerYear": 143682,
+   "sources": 1
+  },
+  {
+   "a": "BGO",
+   "b": "FRA",
+   "paxPerYear": 143558,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "HAV",
+   "paxPerYear": 143072,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "RUH",
+   "paxPerYear": 142974,
+   "sources": 1
+  },
+  {
+   "a": "HAJ",
+   "b": "LPA",
+   "paxPerYear": 142827,
+   "sources": 2
+  },
+  {
+   "a": "MRS",
+   "b": "SAW",
+   "paxPerYear": 142785,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "PHL",
+   "paxPerYear": 142332,
+   "sources": 1
+  },
+  {
+   "a": "ATL",
+   "b": "MUC",
+   "paxPerYear": 142317,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "PHL",
+   "paxPerYear": 141804,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "SSH",
+   "paxPerYear": 141448,
+   "sources": 1
+  },
+  {
+   "a": "BRU",
+   "b": "PMI",
+   "paxPerYear": 140857,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "MRU",
+   "paxPerYear": 140804,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "SOF",
+   "paxPerYear": 140770,
+   "sources": 1
+  },
+  {
+   "a": "ALG",
+   "b": "FCO",
+   "paxPerYear": 140693,
+   "sources": 1
+  },
+  {
+   "a": "FUE",
+   "b": "MUC",
+   "paxPerYear": 140571,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "CMN",
+   "paxPerYear": 140567,
+   "sources": 1
+  },
+  {
+   "a": "HEL",
+   "b": "TFS",
+   "paxPerYear": 140266,
+   "sources": 1
+  },
+  {
+   "a": "ORY",
+   "b": "PUJ",
+   "paxPerYear": 140104,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "FNC",
+   "paxPerYear": 139654,
+   "sources": 1
+  },
+  {
+   "a": "HAJ",
+   "b": "HER",
+   "paxPerYear": 139568,
+   "sources": 1
+  },
+  {
+   "a": "DTM",
+   "b": "TIA",
+   "paxPerYear": 139546,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "KGS",
+   "paxPerYear": 139546,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "GRU",
+   "paxPerYear": 139458,
+   "sources": 1
+  },
+  {
+   "a": "ARN",
+   "b": "BGY",
+   "paxPerYear": 139374,
+   "sources": 1
+  },
+  {
+   "a": "CMN",
+   "b": "MXP",
+   "paxPerYear": 139308,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "VIE",
+   "paxPerYear": 139165,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "IST",
+   "paxPerYear": 139109,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "GDN",
+   "paxPerYear": 139090,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "RIX",
+   "paxPerYear": 138964,
+   "sources": 1
+  },
+  {
+   "a": "FNC",
+   "b": "FRA",
+   "paxPerYear": 138433,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "GDN",
+   "paxPerYear": 138214,
+   "sources": 1
+  },
+  {
+   "a": "HAM",
+   "b": "TFS",
+   "paxPerYear": 138202,
+   "sources": 2
+  },
+  {
+   "a": "FCO",
+   "b": "KRK",
+   "paxPerYear": 137823,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "JFK",
+   "paxPerYear": 137633,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "IST",
+   "paxPerYear": 137537,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "RHO",
+   "paxPerYear": 137447,
+   "sources": 1
+  },
+  {
+   "a": "BHX",
+   "b": "IBZ",
+   "paxPerYear": 137366,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "PHL",
+   "paxPerYear": 137354,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "BSL",
+   "paxPerYear": 137309,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "LJU",
+   "paxPerYear": 137259,
+   "sources": 1
+  },
+  {
+   "a": "DJE",
+   "b": "LYS",
+   "paxPerYear": 137163,
+   "sources": 1
+  },
+  {
+   "a": "STR",
+   "b": "ZRH",
+   "paxPerYear": 136722,
+   "sources": 1
+  },
+  {
+   "a": "GDN",
+   "b": "MUC",
+   "paxPerYear": 136714,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "NTE",
+   "paxPerYear": 136651,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "SAW",
+   "paxPerYear": 136623,
+   "sources": 1
+  },
+  {
+   "a": "HEL",
+   "b": "MAD",
+   "paxPerYear": 136535,
+   "sources": 1
+  },
+  {
+   "a": "ASR",
+   "b": "DUS",
+   "paxPerYear": 136449,
+   "sources": 1
+  },
+  {
+   "a": "ALG",
+   "b": "BCN",
+   "paxPerYear": 136364,
+   "sources": 1
+  },
+  {
+   "a": "NCE",
+   "b": "RAK",
+   "paxPerYear": 136300,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "STN",
+   "paxPerYear": 136252,
+   "sources": 1
+  },
+  {
+   "a": "IBZ",
+   "b": "SVQ",
+   "paxPerYear": 136243,
+   "sources": 2
+  },
+  {
+   "a": "FCO",
+   "b": "OPO",
+   "paxPerYear": 136139,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "PMI",
+   "paxPerYear": 135968,
+   "sources": 2
+  },
+  {
+   "a": "FCO",
+   "b": "SOF",
+   "paxPerYear": 135862,
+   "sources": 1
+  },
+  {
+   "a": "BEG",
+   "b": "FMM",
+   "paxPerYear": 135743,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "WRO",
+   "paxPerYear": 135554,
+   "sources": 1
+  },
+  {
+   "a": "ATH",
+   "b": "VCE",
+   "paxPerYear": 135346,
+   "sources": 1
+  },
+  {
+   "a": "HER",
+   "b": "NUE",
+   "paxPerYear": 135323,
+   "sources": 1
+  },
+  {
+   "a": "TLS",
+   "b": "YUL",
+   "paxPerYear": 135276,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "HEL",
+   "paxPerYear": 135208,
+   "sources": 1
+  },
+  {
+   "a": "LHR",
+   "b": "PSA",
+   "paxPerYear": 135199,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "GDN",
+   "paxPerYear": 135116,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "DPS",
+   "paxPerYear": 135074,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "LAX",
+   "paxPerYear": 134865,
+   "sources": 1
+  },
+  {
+   "a": "BRU",
+   "b": "MRS",
+   "paxPerYear": 134842,
+   "sources": 1
+  },
+  {
+   "a": "MAN",
+   "b": "NAP",
+   "paxPerYear": 134749,
+   "sources": 1
+  },
+  {
+   "a": "FMM",
+   "b": "PRN",
+   "paxPerYear": 134723,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "SFO",
+   "paxPerYear": 134616,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "MUC",
+   "paxPerYear": 134500,
+   "sources": 2
+  },
+  {
+   "a": "BSL",
+   "b": "NAP",
+   "paxPerYear": 134123,
+   "sources": 1
+  },
+  {
+   "a": "NAP",
+   "b": "SSH",
+   "paxPerYear": 134102,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "MAN",
+   "paxPerYear": 134071,
+   "sources": 1
+  },
+  {
+   "a": "LPA",
+   "b": "STR",
+   "paxPerYear": 134065,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "XMN",
+   "paxPerYear": 133809,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "RHO",
+   "paxPerYear": 133775,
+   "sources": 1
+  },
+  {
+   "a": "BEG",
+   "b": "FCO",
+   "paxPerYear": 133627,
+   "sources": 1
+  },
+  {
+   "a": "HAM",
+   "b": "HEL",
+   "paxPerYear": 133488,
+   "sources": 1
+  },
+  {
+   "a": "LUX",
+   "b": "MXP",
+   "paxPerYear": 133407,
+   "sources": 1
+  },
+  {
+   "a": "DEL",
+   "b": "MXP",
+   "paxPerYear": 133361,
+   "sources": 1
+  },
+  {
+   "a": "FUE",
+   "b": "STR",
+   "paxPerYear": 133320,
+   "sources": 2
+  },
+  {
+   "a": "CGN",
+   "b": "HER",
+   "paxPerYear": 133296,
+   "sources": 1
+  },
+  {
+   "a": "GDL",
+   "b": "MAD",
+   "paxPerYear": 133292,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "GDN",
+   "paxPerYear": 133080,
+   "sources": 1
+  },
+  {
+   "a": "NCE",
+   "b": "WAW",
+   "paxPerYear": 132947,
+   "sources": 1
+  },
+  {
+   "a": "HHN",
+   "b": "PMI",
+   "paxPerYear": 132943,
+   "sources": 2
+  },
+  {
+   "a": "BRS",
+   "b": "FUE",
+   "paxPerYear": 132871,
+   "sources": 1
+  },
+  {
+   "a": "NAP",
+   "b": "OLB",
+   "paxPerYear": 132726,
+   "sources": 2
+  },
+  {
+   "a": "FCO",
+   "b": "MEX",
+   "paxPerYear": 132561,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "TIA",
+   "paxPerYear": 132545,
+   "sources": 1
+  },
+  {
+   "a": "FAO",
+   "b": "HAM",
+   "paxPerYear": 132176,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "CAI",
+   "paxPerYear": 132111,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "WAW",
+   "paxPerYear": 132010,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "EZE",
+   "paxPerYear": 131976,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "FCO",
+   "paxPerYear": 131408,
+   "sources": 2
+  },
+  {
+   "a": "CRL",
+   "b": "PMI",
+   "paxPerYear": 131408,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "PTY",
+   "paxPerYear": 131294,
+   "sources": 1
+  },
+  {
+   "a": "BRE",
+   "b": "IST",
+   "paxPerYear": 131266,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "NAP",
+   "paxPerYear": 131022,
+   "sources": 2
+  },
+  {
+   "a": "LPA",
+   "b": "ZRH",
+   "paxPerYear": 130672,
+   "sources": 1
+  },
+  {
+   "a": "BUD",
+   "b": "ORY",
+   "paxPerYear": 130532,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "NBO",
+   "paxPerYear": 130519,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "PHL",
+   "paxPerYear": 130462,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "BLR",
+   "paxPerYear": 130328,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "RIX",
+   "paxPerYear": 130049,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "MLA",
+   "paxPerYear": 130012,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "CAI",
+   "paxPerYear": 129766,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "HAJ",
+   "paxPerYear": 129305,
+   "sources": 2
+  },
+  {
+   "a": "GVA",
+   "b": "TLS",
+   "paxPerYear": 129179,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "LTN",
+   "paxPerYear": 129115,
+   "sources": 1
+  },
+  {
+   "a": "CTA",
+   "b": "KTW",
+   "paxPerYear": 129101,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "SOF",
+   "paxPerYear": 129079,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "MAA",
+   "paxPerYear": 128946,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "LPA",
+   "paxPerYear": 128877,
+   "sources": 2
+  },
+  {
+   "a": "ARN",
+   "b": "HAM",
+   "paxPerYear": 128846,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "FNC",
+   "paxPerYear": 128690,
+   "sources": 1
+  },
+  {
+   "a": "AMM",
+   "b": "CDG",
+   "paxPerYear": 128542,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "SVQ",
+   "paxPerYear": 128275,
+   "sources": 2
+  },
+  {
+   "a": "MXP",
+   "b": "SIN",
+   "paxPerYear": 128032,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "AUA",
+   "paxPerYear": 128023,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "RDU",
+   "paxPerYear": 127893,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "VLC",
+   "paxPerYear": 127413,
+   "sources": 2
+  },
+  {
+   "a": "MAD",
+   "b": "SAL",
+   "paxPerYear": 126948,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "KRK",
+   "paxPerYear": 126917,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "MAN",
+   "paxPerYear": 126791,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "MXP",
+   "paxPerYear": 126770,
+   "sources": 2
+  },
+  {
+   "a": "DTM",
+   "b": "SOF",
+   "paxPerYear": 126716,
+   "sources": 1
+  },
+  {
+   "a": "FUE",
+   "b": "HAJ",
+   "paxPerYear": 126700,
+   "sources": 2
+  },
+  {
+   "a": "BEY",
+   "b": "FRA",
+   "paxPerYear": 126637,
+   "sources": 1
+  },
+  {
+   "a": "FMM",
+   "b": "TIA",
+   "paxPerYear": 126629,
+   "sources": 1
+  },
+  {
+   "a": "NAP",
+   "b": "NCE",
+   "paxPerYear": 126497,
+   "sources": 2
+  },
+  {
+   "a": "MAD",
+   "b": "TRN",
+   "paxPerYear": 126276,
+   "sources": 2
+  },
+  {
+   "a": "KEF",
+   "b": "MUC",
+   "paxPerYear": 126127,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "KIX",
+   "paxPerYear": 125967,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "PSA",
+   "paxPerYear": 125893,
+   "sources": 2
+  },
+  {
+   "a": "LTN",
+   "b": "NAP",
+   "paxPerYear": 125852,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "SVQ",
+   "paxPerYear": 125774,
+   "sources": 2
+  },
+  {
+   "a": "CTA",
+   "b": "FLR",
+   "paxPerYear": 125532,
+   "sources": 2
+  },
+  {
+   "a": "ACE",
+   "b": "BIO",
+   "paxPerYear": 125396,
+   "sources": 2
+  },
+  {
+   "a": "BRS",
+   "b": "IBZ",
+   "paxPerYear": 125390,
+   "sources": 1
+  },
+  {
+   "a": "HAJ",
+   "b": "ZRH",
+   "paxPerYear": 125265,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "TRN",
+   "paxPerYear": 125066,
+   "sources": 2
+  },
+  {
+   "a": "DTM",
+   "b": "SKP",
+   "paxPerYear": 124948,
+   "sources": 1
+  },
+  {
+   "a": "ATH",
+   "b": "BGY",
+   "paxPerYear": 124858,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "BOG",
+   "paxPerYear": 124802,
+   "sources": 1
+  },
+  {
+   "a": "OPO",
+   "b": "VLC",
+   "paxPerYear": 124584,
+   "sources": 1
+  },
+  {
+   "a": "ORY",
+   "b": "PSA",
+   "paxPerYear": 124486,
+   "sources": 2
+  },
+  {
+   "a": "DUS",
+   "b": "HAM",
+   "paxPerYear": 124273,
+   "sources": 2
+  },
+  {
+   "a": "FCO",
+   "b": "SPU",
+   "paxPerYear": 124135,
+   "sources": 1
+  },
+  {
+   "a": "CFU",
+   "b": "DUS",
+   "paxPerYear": 124108,
+   "sources": 1
+  },
+  {
+   "a": "OPO",
+   "b": "TLS",
+   "paxPerYear": 124096,
+   "sources": 1
+  },
+  {
+   "a": "GIG",
+   "b": "MAD",
+   "paxPerYear": 124041,
+   "sources": 1
+  },
+  {
+   "a": "BUD",
+   "b": "DUS",
+   "paxPerYear": 124016,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "VNO",
+   "paxPerYear": 124006,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "SZG",
+   "paxPerYear": 123988,
+   "sources": 1
+  },
+  {
+   "a": "DTM",
+   "b": "STN",
+   "paxPerYear": 123872,
+   "sources": 1
+  },
+  {
+   "a": "TFS",
+   "b": "ZRH",
+   "paxPerYear": 123836,
+   "sources": 1
+  },
+  {
+   "a": "LYS",
+   "b": "VCE",
+   "paxPerYear": 123761,
+   "sources": 2
+  },
+  {
+   "a": "MUC",
+   "b": "YVR",
+   "paxPerYear": 123633,
+   "sources": 1
+  },
+  {
+   "a": "ORY",
+   "b": "TFS",
+   "paxPerYear": 123457,
+   "sources": 2
+  },
+  {
+   "a": "LIN",
+   "b": "MUC",
+   "paxPerYear": 123428,
+   "sources": 2
+  },
+  {
+   "a": "MLA",
+   "b": "NAP",
+   "paxPerYear": 123395,
+   "sources": 1
+  },
+  {
+   "a": "CRL",
+   "b": "VLC",
+   "paxPerYear": 123380,
+   "sources": 1
+  },
+  {
+   "a": "FMM",
+   "b": "STN",
+   "paxPerYear": 123361,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "EDI",
+   "paxPerYear": 123056,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "LYS",
+   "paxPerYear": 122851,
+   "sources": 1
+  },
+  {
+   "a": "CAI",
+   "b": "ORY",
+   "paxPerYear": 122808,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "SPU",
+   "paxPerYear": 122616,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "BOS",
+   "paxPerYear": 122579,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "KTW",
+   "paxPerYear": 122485,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "GOT",
+   "paxPerYear": 122192,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "LIN",
+   "paxPerYear": 122089,
+   "sources": 2
+  },
+  {
+   "a": "FCO",
+   "b": "MAN",
+   "paxPerYear": 122060,
+   "sources": 1
+  },
+  {
+   "a": "BIO",
+   "b": "BRU",
+   "paxPerYear": 122050,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "CTA",
+   "paxPerYear": 121868,
+   "sources": 2
+  },
+  {
+   "a": "BRI",
+   "b": "MLA",
+   "paxPerYear": 121853,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "WRO",
+   "paxPerYear": 121436,
+   "sources": 1
+  },
+  {
+   "a": "OTP",
+   "b": "PSA",
+   "paxPerYear": 121338,
+   "sources": 1
+  },
+  {
+   "a": "LHR",
+   "b": "VLC",
+   "paxPerYear": 121105,
+   "sources": 1
+  },
+  {
+   "a": "AYT",
+   "b": "CDG",
+   "paxPerYear": 121091,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "KWI",
+   "paxPerYear": 120923,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "LAX",
+   "paxPerYear": 120877,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "KGS",
+   "paxPerYear": 120861,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "MLA",
+   "paxPerYear": 120809,
+   "sources": 1
+  },
+  {
+   "a": "ATL",
+   "b": "MXP",
+   "paxPerYear": 120658,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "PSA",
+   "paxPerYear": 120648,
+   "sources": 2
+  },
+  {
+   "a": "EIN",
+   "b": "KTW",
+   "paxPerYear": 120445,
+   "sources": 1
+  },
+  {
+   "a": "LIN",
+   "b": "MLA",
+   "paxPerYear": 120439,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "WRO",
+   "paxPerYear": 120106,
+   "sources": 1
+  },
+  {
+   "a": "CAG",
+   "b": "NAP",
+   "paxPerYear": 120043,
+   "sources": 2
+  },
+  {
+   "a": "EIN",
+   "b": "OPO",
+   "paxPerYear": 120002,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "YYC",
+   "paxPerYear": 119938,
+   "sources": 1
+  },
+  {
+   "a": "FMM",
+   "b": "SKP",
+   "paxPerYear": 119817,
+   "sources": 1
+  },
+  {
+   "a": "OTP",
+   "b": "VLC",
+   "paxPerYear": 119712,
+   "sources": 1
+  },
+  {
+   "a": "GOT",
+   "b": "PMI",
+   "paxPerYear": 119505,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "CTA",
+   "paxPerYear": 119188,
+   "sources": 2
+  },
+  {
+   "a": "ALC",
+   "b": "BGO",
+   "paxPerYear": 119022,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "LAS",
+   "paxPerYear": 118943,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "RUH",
+   "paxPerYear": 118914,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "EIN",
+   "paxPerYear": 118903,
+   "sources": 2
+  },
+  {
+   "a": "BRS",
+   "b": "MAD",
+   "paxPerYear": 118876,
+   "sources": 1
+  },
+  {
+   "a": "BRS",
+   "b": "FCO",
+   "paxPerYear": 118601,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "PRG",
+   "paxPerYear": 118391,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "YUL",
+   "paxPerYear": 118113,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "RMO",
+   "paxPerYear": 118110,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "FUE",
+   "paxPerYear": 118061,
+   "sources": 2
+  },
+  {
+   "a": "CRL",
+   "b": "MAD",
+   "paxPerYear": 118043,
+   "sources": 1
+  },
+  {
+   "a": "CRL",
+   "b": "SVQ",
+   "paxPerYear": 117855,
+   "sources": 1
+  },
+  {
+   "a": "NCE",
+   "b": "OTP",
+   "paxPerYear": 117845,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "PSA",
+   "paxPerYear": 117208,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "GIG",
+   "paxPerYear": 117202,
+   "sources": 1
+  },
+  {
+   "a": "STR",
+   "b": "TFS",
+   "paxPerYear": 117197,
+   "sources": 2
+  },
+  {
+   "a": "BOG",
+   "b": "FRA",
+   "paxPerYear": 117151,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "MRS",
+   "paxPerYear": 117094,
+   "sources": 2
+  },
+  {
+   "a": "GLA",
+   "b": "LPA",
+   "paxPerYear": 116982,
+   "sources": 1
+  },
+  {
+   "a": "PSA",
+   "b": "VLC",
+   "paxPerYear": 116606,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "LAS",
+   "paxPerYear": 116536,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "PMI",
+   "paxPerYear": 116470,
+   "sources": 2
+  },
+  {
+   "a": "ACE",
+   "b": "DUS",
+   "paxPerYear": 115934,
+   "sources": 2
+  },
+  {
+   "a": "BER",
+   "b": "TIA",
+   "paxPerYear": 115872,
+   "sources": 1
+  },
+  {
+   "a": "BSL",
+   "b": "MAD",
+   "paxPerYear": 115817,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "ZRH",
+   "paxPerYear": 115778,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "OLB",
+   "paxPerYear": 115760,
+   "sources": 2
+  },
+  {
+   "a": "MUC",
+   "b": "SAN",
+   "paxPerYear": 115743,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "VLC",
+   "paxPerYear": 115692,
+   "sources": 2
+  },
+  {
+   "a": "NUE",
+   "b": "SAW",
+   "paxPerYear": 115390,
+   "sources": 1
+  },
+  {
+   "a": "HAM",
+   "b": "WAW",
+   "paxPerYear": 115385,
+   "sources": 1
+  },
+  {
+   "a": "NAP",
+   "b": "PRG",
+   "paxPerYear": 115280,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "CLJ",
+   "paxPerYear": 115134,
+   "sources": 1
+  },
+  {
+   "a": "LPA",
+   "b": "VLC",
+   "paxPerYear": 114987,
+   "sources": 2
+  },
+  {
+   "a": "BRS",
+   "b": "ORY",
+   "paxPerYear": 114916,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "VNO",
+   "paxPerYear": 114835,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "PMO",
+   "paxPerYear": 114305,
+   "sources": 2
+  },
+  {
+   "a": "CTA",
+   "b": "FRA",
+   "paxPerYear": 114288,
+   "sources": 2
+  },
+  {
+   "a": "BCN",
+   "b": "IAD",
+   "paxPerYear": 114188,
+   "sources": 1
+  },
+  {
+   "a": "OPO",
+   "b": "SVQ",
+   "paxPerYear": 114173,
+   "sources": 1
+  },
+  {
+   "a": "CRL",
+   "b": "TRN",
+   "paxPerYear": 113908,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "CTA",
+   "paxPerYear": 113692,
+   "sources": 2
+  },
+  {
+   "a": "BRU",
+   "b": "MXP",
+   "paxPerYear": 113676,
+   "sources": 1
+  },
+  {
+   "a": "PMI",
+   "b": "TLS",
+   "paxPerYear": 113294,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "RHO",
+   "paxPerYear": 113051,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "NRT",
+   "paxPerYear": 113039,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "BSL",
+   "paxPerYear": 112995,
+   "sources": 1
+  },
+  {
+   "a": "JTR",
+   "b": "ORY",
+   "paxPerYear": 112990,
+   "sources": 1
+  },
+  {
+   "a": "FAO",
+   "b": "MUC",
+   "paxPerYear": 112931,
+   "sources": 1
+  },
+  {
+   "a": "HAM",
+   "b": "TIA",
+   "paxPerYear": 112784,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "CAI",
+   "paxPerYear": 112686,
+   "sources": 1
+  },
+  {
+   "a": "MLA",
+   "b": "MXP",
+   "paxPerYear": 112606,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "SVQ",
+   "paxPerYear": 112585,
+   "sources": 2
+  },
+  {
+   "a": "EDI",
+   "b": "MXP",
+   "paxPerYear": 112556,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "VNO",
+   "paxPerYear": 112165,
+   "sources": 1
+  },
+  {
+   "a": "DRS",
+   "b": "PMI",
+   "paxPerYear": 111971,
+   "sources": 2
+  },
+  {
+   "a": "FCO",
+   "b": "LUX",
+   "paxPerYear": 111914,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "TUN",
+   "paxPerYear": 111907,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "AMS",
+   "paxPerYear": 111634,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "SGN",
+   "paxPerYear": 111497,
+   "sources": 1
+  },
+  {
+   "a": "KIX",
+   "b": "MUC",
+   "paxPerYear": 111288,
+   "sources": 1
+  },
+  {
+   "a": "CPH",
+   "b": "VCE",
+   "paxPerYear": 111189,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "YEG",
+   "paxPerYear": 111159,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "TFS",
+   "paxPerYear": 111151,
+   "sources": 2
+  },
+  {
+   "a": "KTW",
+   "b": "TFS",
+   "paxPerYear": 111101,
+   "sources": 1
+  },
+  {
+   "a": "EDI",
+   "b": "MUC",
+   "paxPerYear": 110974,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "TRN",
+   "paxPerYear": 110927,
+   "sources": 2
+  },
+  {
+   "a": "BRU",
+   "b": "IBZ",
+   "paxPerYear": 110883,
+   "sources": 1
+  },
+  {
+   "a": "IBZ",
+   "b": "NAP",
+   "paxPerYear": 110787,
+   "sources": 2
+  },
+  {
+   "a": "BER",
+   "b": "CTA",
+   "paxPerYear": 110760,
+   "sources": 2
+  },
+  {
+   "a": "BER",
+   "b": "MXP",
+   "paxPerYear": 110566,
+   "sources": 2
+  },
+  {
+   "a": "ESB",
+   "b": "MUC",
+   "paxPerYear": 110433,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "LGW",
+   "paxPerYear": 110340,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "SVQ",
+   "paxPerYear": 110105,
+   "sources": 2
+  },
+  {
+   "a": "BIO",
+   "b": "IBZ",
+   "paxPerYear": 109834,
+   "sources": 2
+  },
+  {
+   "a": "BCN",
+   "b": "RIX",
+   "paxPerYear": 109773,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "IBZ",
+   "paxPerYear": 109746,
+   "sources": 2
+  },
+  {
+   "a": "MRS",
+   "b": "PMI",
+   "paxPerYear": 109646,
+   "sources": 2
+  },
+  {
+   "a": "FCO",
+   "b": "ZAG",
+   "paxPerYear": 109509,
+   "sources": 1
+  },
+  {
+   "a": "BHX",
+   "b": "DUS",
+   "paxPerYear": 109504,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "TPE",
+   "paxPerYear": 109345,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "SPU",
+   "paxPerYear": 109290,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "MEX",
+   "paxPerYear": 109204,
+   "sources": 1
+  },
+  {
+   "a": "BUD",
+   "b": "VLC",
+   "paxPerYear": 109168,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "SVQ",
+   "paxPerYear": 109020,
+   "sources": 2
+  },
+  {
+   "a": "DUB",
+   "b": "VLC",
+   "paxPerYear": 108845,
+   "sources": 1
+  },
+  {
+   "a": "BAH",
+   "b": "FRA",
+   "paxPerYear": 108386,
+   "sources": 1
+  },
+  {
+   "a": "IBZ",
+   "b": "MUC",
+   "paxPerYear": 108105,
+   "sources": 2
+  },
+  {
+   "a": "MXP",
+   "b": "TPE",
+   "paxPerYear": 108059,
+   "sources": 1
+  },
+  {
+   "a": "MIA",
+   "b": "ORY",
+   "paxPerYear": 108038,
+   "sources": 1
+  },
+  {
+   "a": "JMK",
+   "b": "NAP",
+   "paxPerYear": 108031,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "OPO",
+   "paxPerYear": 107701,
+   "sources": 1
+  },
+  {
+   "a": "ADB",
+   "b": "HAM",
+   "paxPerYear": 107431,
+   "sources": 1
+  },
+  {
+   "a": "CRL",
+   "b": "NAP",
+   "paxPerYear": 107327,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "BSL",
+   "paxPerYear": 107314,
+   "sources": 1
+  },
+  {
+   "a": "CRL",
+   "b": "TLS",
+   "paxPerYear": 107267,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "ORD",
+   "paxPerYear": 107064,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "WAW",
+   "paxPerYear": 107027,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "GDN",
+   "paxPerYear": 106979,
+   "sources": 1
+  },
+  {
+   "a": "ATH",
+   "b": "LYS",
+   "paxPerYear": 106813,
+   "sources": 1
+  },
+  {
+   "a": "CTA",
+   "b": "MAD",
+   "paxPerYear": 106685,
+   "sources": 2
+  },
+  {
+   "a": "HER",
+   "b": "NTE",
+   "paxPerYear": 106527,
+   "sources": 1
+  },
+  {
+   "a": "HAM",
+   "b": "OSL",
+   "paxPerYear": 106319,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "TFS",
+   "paxPerYear": 106045,
+   "sources": 2
+  },
+  {
+   "a": "BER",
+   "b": "RHO",
+   "paxPerYear": 106001,
+   "sources": 1
+  },
+  {
+   "a": "ADB",
+   "b": "HAJ",
+   "paxPerYear": 105969,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "KTW",
+   "paxPerYear": 105961,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "FMM",
+   "paxPerYear": 105949,
+   "sources": 2
+  },
+  {
+   "a": "CTA",
+   "b": "SOF",
+   "paxPerYear": 105864,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "SKP",
+   "paxPerYear": 105653,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "LIN",
+   "paxPerYear": 105507,
+   "sources": 1
+  },
+  {
+   "a": "HER",
+   "b": "LEJ",
+   "paxPerYear": 105457,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "MXP",
+   "paxPerYear": 105133,
+   "sources": 2
+  },
+  {
+   "a": "MXP",
+   "b": "OTP",
+   "paxPerYear": 105030,
+   "sources": 1
+  },
+  {
+   "a": "CTA",
+   "b": "PRG",
+   "paxPerYear": 104941,
+   "sources": 1
+  },
+  {
+   "a": "CLT",
+   "b": "FCO",
+   "paxPerYear": 104941,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "MRS",
+   "paxPerYear": 104890,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "FOR",
+   "paxPerYear": 104772,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "PAD",
+   "paxPerYear": 104659,
+   "sources": 2
+  },
+  {
+   "a": "ARN",
+   "b": "LIN",
+   "paxPerYear": 104483,
+   "sources": 1
+  },
+  {
+   "a": "BIO",
+   "b": "LIS",
+   "paxPerYear": 104130,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "PSA",
+   "paxPerYear": 104076,
+   "sources": 1
+  },
+  {
+   "a": "ORY",
+   "b": "WAW",
+   "paxPerYear": 104047,
+   "sources": 1
+  },
+  {
+   "a": "PMO",
+   "b": "VIE",
+   "paxPerYear": 103991,
+   "sources": 1
+  },
+  {
+   "a": "OPO",
+   "b": "PMI",
+   "paxPerYear": 103833,
+   "sources": 1
+  },
+  {
+   "a": "HKG",
+   "b": "MXP",
+   "paxPerYear": 103671,
+   "sources": 1
+  },
+  {
+   "a": "EDI",
+   "b": "LPA",
+   "paxPerYear": 103665,
+   "sources": 1
+  },
+  {
+   "a": "CPH",
+   "b": "TFS",
+   "paxPerYear": 103598,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "CRL",
+   "paxPerYear": 103522,
+   "sources": 1
+  },
+  {
+   "a": "LAX",
+   "b": "ORY",
+   "paxPerYear": 103428,
+   "sources": 1
+  },
+  {
+   "a": "IST",
+   "b": "TLS",
+   "paxPerYear": 103143,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "KEF",
+   "paxPerYear": 103138,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "DXB",
+   "paxPerYear": 103107,
+   "sources": 1
+  },
+  {
+   "a": "CRL",
+   "b": "TFS",
+   "paxPerYear": 103065,
+   "sources": 1
+  },
+  {
+   "a": "CAN",
+   "b": "FCO",
+   "paxPerYear": 102975,
+   "sources": 1
+  },
+  {
+   "a": "DOH",
+   "b": "NCE",
+   "paxPerYear": 102804,
+   "sources": 1
+  },
+  {
+   "a": "HER",
+   "b": "LYS",
+   "paxPerYear": 102787,
+   "sources": 1
+  },
+  {
+   "a": "JMK",
+   "b": "MXP",
+   "paxPerYear": 102395,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "KUL",
+   "paxPerYear": 102314,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "MBA",
+   "paxPerYear": 102113,
+   "sources": 1
+  },
+  {
+   "a": "JFK",
+   "b": "VCE",
+   "paxPerYear": 101803,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "KTW",
+   "paxPerYear": 101797,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "JED",
+   "paxPerYear": 101763,
+   "sources": 1
+  },
+  {
+   "a": "KRK",
+   "b": "VLC",
+   "paxPerYear": 101631,
+   "sources": 1
+  },
+  {
+   "a": "DBV",
+   "b": "FRA",
+   "paxPerYear": 101627,
+   "sources": 1
+  },
+  {
+   "a": "OLB",
+   "b": "VCE",
+   "paxPerYear": 101596,
+   "sources": 2
+  },
+  {
+   "a": "ALC",
+   "b": "KRK",
+   "paxPerYear": 101381,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "CAG",
+   "paxPerYear": 101380,
+   "sources": 2
+  },
+  {
+   "a": "TLS",
+   "b": "TUN",
+   "paxPerYear": 101344,
+   "sources": 1
+  },
+  {
+   "a": "BSL",
+   "b": "MUC",
+   "paxPerYear": 101317,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "SHJ",
+   "paxPerYear": 101097,
+   "sources": 1
+  },
+  {
+   "a": "IAH",
+   "b": "MUC",
+   "paxPerYear": 100957,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "MLA",
+   "paxPerYear": 100938,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "BRI",
+   "paxPerYear": 100847,
+   "sources": 2
+  },
+  {
+   "a": "GVA",
+   "b": "IBZ",
+   "paxPerYear": 100604,
+   "sources": 1
+  },
+  {
+   "a": "LIS",
+   "b": "PMI",
+   "paxPerYear": 100599,
+   "sources": 1
+  },
+  {
+   "a": "IBZ",
+   "b": "LHR",
+   "paxPerYear": 100452,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "TFS",
+   "paxPerYear": 100384,
+   "sources": 2
+  },
+  {
+   "a": "ATL",
+   "b": "VCE",
+   "paxPerYear": 100319,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "TUN",
+   "paxPerYear": 100302,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "MCT",
+   "paxPerYear": 100302,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "TIA",
+   "paxPerYear": 99860,
+   "sources": 1
+  },
+  {
+   "a": "BUD",
+   "b": "NCE",
+   "paxPerYear": 99844,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "LUX",
+   "paxPerYear": 99838,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "FUE",
+   "paxPerYear": 99504,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "DUS",
+   "paxPerYear": 99448,
+   "sources": 2
+  },
+  {
+   "a": "FMM",
+   "b": "OTP",
+   "paxPerYear": 99441,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "HEL",
+   "paxPerYear": 99441,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "KEF",
+   "paxPerYear": 99278,
+   "sources": 1
+  },
+  {
+   "a": "BEG",
+   "b": "MXP",
+   "paxPerYear": 99135,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "OPO",
+   "paxPerYear": 99047,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "KEF",
+   "paxPerYear": 99045,
+   "sources": 1
+  },
+  {
+   "a": "CRL",
+   "b": "PMO",
+   "paxPerYear": 98982,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "FRA",
+   "paxPerYear": 98925,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "FUE",
+   "paxPerYear": 98870,
+   "sources": 2
+  },
+  {
+   "a": "EVN",
+   "b": "MXP",
+   "paxPerYear": 98866,
+   "sources": 1
+  },
+  {
+   "a": "BRS",
+   "b": "NCE",
+   "paxPerYear": 98640,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "SOF",
+   "paxPerYear": 98552,
+   "sources": 1
+  },
+  {
+   "a": "MAN",
+   "b": "NCE",
+   "paxPerYear": 98544,
+   "sources": 1
+  },
+  {
+   "a": "LTN",
+   "b": "LYS",
+   "paxPerYear": 98247,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "TLL",
+   "paxPerYear": 98194,
+   "sources": 1
+  },
+  {
+   "a": "BEG",
+   "b": "DUS",
+   "paxPerYear": 98169,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "IBZ",
+   "paxPerYear": 98091,
+   "sources": 2
+  },
+  {
+   "a": "BLQ",
+   "b": "CGN",
+   "paxPerYear": 98050,
+   "sources": 2
+  },
+  {
+   "a": "CRL",
+   "b": "CTA",
+   "paxPerYear": 97943,
+   "sources": 1
+  },
+  {
+   "a": "OSL",
+   "b": "TFS",
+   "paxPerYear": 97855,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "CTA",
+   "paxPerYear": 97414,
+   "sources": 2
+  },
+  {
+   "a": "AGP",
+   "b": "CMN",
+   "paxPerYear": 97050,
+   "sources": 1
+  },
+  {
+   "a": "NCE",
+   "b": "TLS",
+   "paxPerYear": 97007,
+   "sources": 2
+  },
+  {
+   "a": "BER",
+   "b": "FUE",
+   "paxPerYear": 96870,
+   "sources": 2
+  },
+  {
+   "a": "EDI",
+   "b": "FUE",
+   "paxPerYear": 96868,
+   "sources": 1
+  },
+  {
+   "a": "SOF",
+   "b": "VLC",
+   "paxPerYear": 96685,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "BRI",
+   "paxPerYear": 96643,
+   "sources": 2
+  },
+  {
+   "a": "CTA",
+   "b": "GVA",
+   "paxPerYear": 96562,
+   "sources": 1
+  },
+  {
+   "a": "EVN",
+   "b": "FRA",
+   "paxPerYear": 96283,
+   "sources": 1
+  },
+  {
+   "a": "SVQ",
+   "b": "VIE",
+   "paxPerYear": 96254,
+   "sources": 1
+  },
+  {
+   "a": "EWR",
+   "b": "NAP",
+   "paxPerYear": 96198,
+   "sources": 1
+  },
+  {
+   "a": "LIS",
+   "b": "NAP",
+   "paxPerYear": 95891,
+   "sources": 1
+  },
+  {
+   "a": "OLB",
+   "b": "ORY",
+   "paxPerYear": 95874,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "PHL",
+   "paxPerYear": 95805,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "FAO",
+   "paxPerYear": 95779,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "NUE",
+   "paxPerYear": 95779,
+   "sources": 2
+  },
+  {
+   "a": "MUC",
+   "b": "TLL",
+   "paxPerYear": 95668,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "PEK",
+   "paxPerYear": 95659,
+   "sources": 1
+  },
+  {
+   "a": "GUA",
+   "b": "MAD",
+   "paxPerYear": 95563,
+   "sources": 1
+  },
+  {
+   "a": "IST",
+   "b": "OLB",
+   "paxPerYear": 95488,
+   "sources": 1
+  },
+  {
+   "a": "NCE",
+   "b": "STN",
+   "paxPerYear": 95323,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "TLL",
+   "paxPerYear": 95099,
+   "sources": 1
+  },
+  {
+   "a": "AGA",
+   "b": "NTE",
+   "paxPerYear": 94963,
+   "sources": 1
+  },
+  {
+   "a": "JMK",
+   "b": "ORY",
+   "paxPerYear": 94933,
+   "sources": 1
+  },
+  {
+   "a": "BAH",
+   "b": "CDG",
+   "paxPerYear": 94922,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "MRS",
+   "paxPerYear": 94771,
+   "sources": 2
+  },
+  {
+   "a": "MRS",
+   "b": "YUL",
+   "paxPerYear": 94716,
+   "sources": 1
+  },
+  {
+   "a": "IBZ",
+   "b": "VIE",
+   "paxPerYear": 94693,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "NCE",
+   "paxPerYear": 94665,
+   "sources": 2
+  },
+  {
+   "a": "HEL",
+   "b": "NCE",
+   "paxPerYear": 94556,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "CRL",
+   "paxPerYear": 94494,
+   "sources": 1
+  },
+  {
+   "a": "BSL",
+   "b": "CDG",
+   "paxPerYear": 94220,
+   "sources": 1
+  },
+  {
+   "a": "CFU",
+   "b": "MUC",
+   "paxPerYear": 94186,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "KTW",
+   "paxPerYear": 94129,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "KRK",
+   "paxPerYear": 94093,
+   "sources": 1
+  },
+  {
+   "a": "OTP",
+   "b": "TFS",
+   "paxPerYear": 94043,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "CMN",
+   "paxPerYear": 93893,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "SKP",
+   "paxPerYear": 93820,
+   "sources": 1
+  },
+  {
+   "a": "LHR",
+   "b": "ORY",
+   "paxPerYear": 93810,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "SPU",
+   "paxPerYear": 93792,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "CDG",
+   "paxPerYear": 93786,
+   "sources": 2
+  },
+  {
+   "a": "GOT",
+   "b": "LPA",
+   "paxPerYear": 93764,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "MLE",
+   "paxPerYear": 93665,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "KGS",
+   "paxPerYear": 93544,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "NTE",
+   "paxPerYear": 93449,
+   "sources": 2
+  },
+  {
+   "a": "CLJ",
+   "b": "MAD",
+   "paxPerYear": 93390,
+   "sources": 1
+  },
+  {
+   "a": "PRG",
+   "b": "TFS",
+   "paxPerYear": 93388,
+   "sources": 1
+  },
+  {
+   "a": "ATH",
+   "b": "NCE",
+   "paxPerYear": 93317,
+   "sources": 1
+  },
+  {
+   "a": "FUE",
+   "b": "WAW",
+   "paxPerYear": 93223,
+   "sources": 1
+  },
+  {
+   "a": "DBV",
+   "b": "FCO",
+   "paxPerYear": 93124,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "SVQ",
+   "paxPerYear": 93104,
+   "sources": 1
+  },
+  {
+   "a": "DTM",
+   "b": "SAW",
+   "paxPerYear": 93025,
+   "sources": 1
+  },
+  {
+   "a": "ORY",
+   "b": "RHO",
+   "paxPerYear": 92937,
+   "sources": 1
+  },
+  {
+   "a": "CPH",
+   "b": "PSA",
+   "paxPerYear": 92832,
+   "sources": 1
+  },
+  {
+   "a": "HAM",
+   "b": "LGW",
+   "paxPerYear": 92828,
+   "sources": 1
+  },
+  {
+   "a": "FMM",
+   "b": "PMO",
+   "paxPerYear": 92744,
+   "sources": 2
+  },
+  {
+   "a": "IBZ",
+   "b": "ZRH",
+   "paxPerYear": 92519,
+   "sources": 1
+  },
+  {
+   "a": "ESB",
+   "b": "STR",
+   "paxPerYear": 92498,
+   "sources": 1
+  },
+  {
+   "a": "AUS",
+   "b": "FRA",
+   "paxPerYear": 92474,
+   "sources": 1
+  },
+  {
+   "a": "FLR",
+   "b": "VIE",
+   "paxPerYear": 92471,
+   "sources": 1
+  },
+  {
+   "a": "DBV",
+   "b": "MAD",
+   "paxPerYear": 92386,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "LUX",
+   "paxPerYear": 91995,
+   "sources": 1
+  },
+  {
+   "a": "LGW",
+   "b": "LIN",
+   "paxPerYear": 91988,
+   "sources": 1
+  },
+  {
+   "a": "MAN",
+   "b": "ORY",
+   "paxPerYear": 91979,
+   "sources": 1
+  },
+  {
+   "a": "HAM",
+   "b": "MAN",
+   "paxPerYear": 91712,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "YYZ",
+   "paxPerYear": 91640,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "OTP",
+   "paxPerYear": 91592,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "CGK",
+   "paxPerYear": 91570,
+   "sources": 1
+  },
+  {
+   "a": "BKK",
+   "b": "MXP",
+   "paxPerYear": 91382,
+   "sources": 1
+  },
+  {
+   "a": "JED",
+   "b": "MAD",
+   "paxPerYear": 91351,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "CLJ",
+   "paxPerYear": 91300,
+   "sources": 1
+  },
+  {
+   "a": "BRU",
+   "b": "SVQ",
+   "paxPerYear": 91127,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "ZRH",
+   "paxPerYear": 91030,
+   "sources": 1
+  },
+  {
+   "a": "CMN",
+   "b": "FCO",
+   "paxPerYear": 90892,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "LPA",
+   "paxPerYear": 90885,
+   "sources": 2
+  },
+  {
+   "a": "KRK",
+   "b": "MAD",
+   "paxPerYear": 90800,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "OTP",
+   "paxPerYear": 90623,
+   "sources": 1
+  },
+  {
+   "a": "MUC",
+   "b": "SVQ",
+   "paxPerYear": 90617,
+   "sources": 2
+  },
+  {
+   "a": "ADB",
+   "b": "CDG",
+   "paxPerYear": 90555,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "KWI",
+   "paxPerYear": 90532,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "KRK",
+   "paxPerYear": 90468,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "YUL",
+   "paxPerYear": 90438,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "CUN",
+   "paxPerYear": 90386,
+   "sources": 1
+  },
+  {
+   "a": "BLR",
+   "b": "MUC",
+   "paxPerYear": 90162,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "EVN",
+   "paxPerYear": 90068,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "MRS",
+   "paxPerYear": 89984,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "MCT",
+   "paxPerYear": 89971,
+   "sources": 1
+  },
+  {
+   "a": "ICN",
+   "b": "MXP",
+   "paxPerYear": 89936,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "EBL",
+   "paxPerYear": 89768,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "RMO",
+   "paxPerYear": 89719,
+   "sources": 1
+  },
+  {
+   "a": "COR",
+   "b": "MAD",
+   "paxPerYear": 89659,
+   "sources": 1
+  },
+  {
+   "a": "MCT",
+   "b": "MXP",
+   "paxPerYear": 89613,
+   "sources": 1
+  },
+  {
+   "a": "MRS",
+   "b": "VIE",
+   "paxPerYear": 89564,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "TIA",
+   "paxPerYear": 89504,
+   "sources": 1
+  },
+  {
+   "a": "LPA",
+   "b": "LTN",
+   "paxPerYear": 89477,
+   "sources": 1
+  },
+  {
+   "a": "HAJ",
+   "b": "TFS",
+   "paxPerYear": 89287,
+   "sources": 2
+  },
+  {
+   "a": "CAG",
+   "b": "LGW",
+   "paxPerYear": 89259,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "LPA",
+   "paxPerYear": 89247,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "VNO",
+   "paxPerYear": 89138,
+   "sources": 1
+  },
+  {
+   "a": "FUE",
+   "b": "LTN",
+   "paxPerYear": 89134,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "LOS",
+   "paxPerYear": 89128,
+   "sources": 1
+  },
+  {
+   "a": "DBV",
+   "b": "MUC",
+   "paxPerYear": 88999,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "STR",
+   "paxPerYear": 88932,
+   "sources": 2
+  },
+  {
+   "a": "ATH",
+   "b": "HAM",
+   "paxPerYear": 88929,
+   "sources": 1
+  },
+  {
+   "a": "ATH",
+   "b": "EIN",
+   "paxPerYear": 88847,
+   "sources": 1
+  },
+  {
+   "a": "JFK",
+   "b": "NCE",
+   "paxPerYear": 88823,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "FUE",
+   "paxPerYear": 88532,
+   "sources": 2
+  },
+  {
+   "a": "NAP",
+   "b": "SOF",
+   "paxPerYear": 88524,
+   "sources": 1
+  },
+  {
+   "a": "VCE",
+   "b": "WAW",
+   "paxPerYear": 88518,
+   "sources": 1
+  },
+  {
+   "a": "NUE",
+   "b": "SKG",
+   "paxPerYear": 88458,
+   "sources": 1
+  },
+  {
+   "a": "BUD",
+   "b": "PMI",
+   "paxPerYear": 88348,
+   "sources": 1
+  },
+  {
+   "a": "NTE",
+   "b": "TFS",
+   "paxPerYear": 88288,
+   "sources": 2
+  },
+  {
+   "a": "AGP",
+   "b": "LUX",
+   "paxPerYear": 88218,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "CVG",
+   "paxPerYear": 88216,
+   "sources": 1
+  },
+  {
+   "a": "RAK",
+   "b": "VLC",
+   "paxPerYear": 88203,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "WAW",
+   "paxPerYear": 88201,
+   "sources": 1
+  },
+  {
+   "a": "LGW",
+   "b": "OLB",
+   "paxPerYear": 88053,
+   "sources": 1
+  },
+  {
+   "a": "BUD",
+   "b": "DTM",
+   "paxPerYear": 87800,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "WRO",
+   "paxPerYear": 87750,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "SOF",
+   "paxPerYear": 87647,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "LUX",
+   "paxPerYear": 87545,
+   "sources": 1
+  },
+  {
+   "a": "BEG",
+   "b": "BSL",
+   "paxPerYear": 87420,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "SOF",
+   "paxPerYear": 87419,
+   "sources": 1
+  },
+  {
+   "a": "BRS",
+   "b": "VCE",
+   "paxPerYear": 87418,
+   "sources": 1
+  },
+  {
+   "a": "LEJ",
+   "b": "LPA",
+   "paxPerYear": 87362,
+   "sources": 2
+  },
+  {
+   "a": "DUS",
+   "b": "VLC",
+   "paxPerYear": 87068,
+   "sources": 2
+  },
+  {
+   "a": "LPA",
+   "b": "VIE",
+   "paxPerYear": 87023,
+   "sources": 1
+  },
+  {
+   "a": "CTA",
+   "b": "LTN",
+   "paxPerYear": 87023,
+   "sources": 1
+  },
+  {
+   "a": "NCE",
+   "b": "VCE",
+   "paxPerYear": 87009,
+   "sources": 2
+  },
+  {
+   "a": "BOD",
+   "b": "FRA",
+   "paxPerYear": 86647,
+   "sources": 2
+  },
+  {
+   "a": "CGN",
+   "b": "ESB",
+   "paxPerYear": 86493,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "SCL",
+   "paxPerYear": 86476,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "SKP",
+   "paxPerYear": 86036,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "OPO",
+   "paxPerYear": 85932,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "MAD",
+   "paxPerYear": 85883,
+   "sources": 2
+  },
+  {
+   "a": "CMN",
+   "b": "MRS",
+   "paxPerYear": 85864,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "AGP",
+   "paxPerYear": 85829,
+   "sources": 2
+  },
+  {
+   "a": "VLC",
+   "b": "WAW",
+   "paxPerYear": 85748,
+   "sources": 1
+  },
+  {
+   "a": "HAM",
+   "b": "MXP",
+   "paxPerYear": 85695,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "VIE",
+   "paxPerYear": 85590,
+   "sources": 1
+  },
+  {
+   "a": "FAO",
+   "b": "MAD",
+   "paxPerYear": 85440,
+   "sources": 1
+  },
+  {
+   "a": "CAG",
+   "b": "CTA",
+   "paxPerYear": 85301,
+   "sources": 2
+  },
+  {
+   "a": "BGY",
+   "b": "SKG",
+   "paxPerYear": 85186,
+   "sources": 1
+  },
+  {
+   "a": "FUE",
+   "b": "KTW",
+   "paxPerYear": 85091,
+   "sources": 1
+  },
+  {
+   "a": "HKG",
+   "b": "MAD",
+   "paxPerYear": 85026,
+   "sources": 1
+  },
+  {
+   "a": "PMI",
+   "b": "SZG",
+   "paxPerYear": 84948,
+   "sources": 1
+  },
+  {
+   "a": "DOH",
+   "b": "VCE",
+   "paxPerYear": 84905,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "CAI",
+   "paxPerYear": 84825,
+   "sources": 1
+  },
+  {
+   "a": "DJE",
+   "b": "NTE",
+   "paxPerYear": 84516,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "OLB",
+   "paxPerYear": 84495,
+   "sources": 2
+  },
+  {
+   "a": "EIN",
+   "b": "HER",
+   "paxPerYear": 84416,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "PSA",
+   "paxPerYear": 84380,
+   "sources": 2
+  },
+  {
+   "a": "HAM",
+   "b": "SZG",
+   "paxPerYear": 84374,
+   "sources": 1
+  },
+  {
+   "a": "CTA",
+   "b": "DUS",
+   "paxPerYear": 84267,
+   "sources": 2
+  },
+  {
+   "a": "CTA",
+   "b": "KRK",
+   "paxPerYear": 84245,
+   "sources": 1
+  },
+  {
+   "a": "LIN",
+   "b": "STR",
+   "paxPerYear": 84156,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "MSP",
+   "paxPerYear": 84020,
+   "sources": 1
+  },
+  {
+   "a": "GVA",
+   "b": "VLC",
+   "paxPerYear": 83978,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "MUC",
+   "paxPerYear": 83876,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "NRT",
+   "paxPerYear": 83719,
+   "sources": 1
+  },
+  {
+   "a": "CTA",
+   "b": "ORY",
+   "paxPerYear": 83579,
+   "sources": 2
+  },
+  {
+   "a": "RHO",
+   "b": "STR",
+   "paxPerYear": 83510,
+   "sources": 1
+  },
+  {
+   "a": "EDI",
+   "b": "NAP",
+   "paxPerYear": 83496,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "RAK",
+   "paxPerYear": 83445,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "SOF",
+   "paxPerYear": 83374,
+   "sources": 1
+  },
+  {
+   "a": "MRS",
+   "b": "PMO",
+   "paxPerYear": 83332,
+   "sources": 2
+  },
+  {
+   "a": "DTM",
+   "b": "PRN",
+   "paxPerYear": 83186,
+   "sources": 1
+  },
+  {
+   "a": "RAK",
+   "b": "SVQ",
+   "paxPerYear": 83141,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "TLS",
+   "paxPerYear": 83092,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "UIO",
+   "paxPerYear": 83045,
+   "sources": 1
+  },
+  {
+   "a": "LYS",
+   "b": "NCE",
+   "paxPerYear": 82969,
+   "sources": 2
+  },
+  {
+   "a": "ATH",
+   "b": "MRS",
+   "paxPerYear": 82879,
+   "sources": 1
+  },
+  {
+   "a": "NCE",
+   "b": "YUL",
+   "paxPerYear": 82779,
+   "sources": 1
+  },
+  {
+   "a": "CAG",
+   "b": "STN",
+   "paxPerYear": 82766,
+   "sources": 1
+  },
+  {
+   "a": "MRS",
+   "b": "SVQ",
+   "paxPerYear": 82724,
+   "sources": 2
+  },
+  {
+   "a": "MXP",
+   "b": "PRN",
+   "paxPerYear": 82598,
+   "sources": 1
+  },
+  {
+   "a": "LGW",
+   "b": "TLS",
+   "paxPerYear": 82566,
+   "sources": 1
+  },
+  {
+   "a": "FUE",
+   "b": "ORY",
+   "paxPerYear": 82421,
+   "sources": 2
+  },
+  {
+   "a": "FAO",
+   "b": "LYS",
+   "paxPerYear": 82273,
+   "sources": 1
+  },
+  {
+   "a": "LIS",
+   "b": "STR",
+   "paxPerYear": 82204,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "PMO",
+   "paxPerYear": 82171,
+   "sources": 2
+  },
+  {
+   "a": "BOD",
+   "b": "FCO",
+   "paxPerYear": 82137,
+   "sources": 2
+  },
+  {
+   "a": "HER",
+   "b": "MXP",
+   "paxPerYear": 82132,
+   "sources": 1
+  },
+  {
+   "a": "NCE",
+   "b": "OPO",
+   "paxPerYear": 82119,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "IKA",
+   "paxPerYear": 82117,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "STR",
+   "paxPerYear": 81993,
+   "sources": 2
+  },
+  {
+   "a": "LPA",
+   "b": "PMI",
+   "paxPerYear": 81918,
+   "sources": 2
+  },
+  {
+   "a": "BSL",
+   "b": "OLB",
+   "paxPerYear": 81895,
+   "sources": 1
+  },
+  {
+   "a": "KGS",
+   "b": "MUC",
+   "paxPerYear": 81891,
+   "sources": 1
+  },
+  {
+   "a": "EDI",
+   "b": "VCE",
+   "paxPerYear": 81776,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "RIX",
+   "paxPerYear": 81464,
+   "sources": 1
+  },
+  {
+   "a": "MLA",
+   "b": "MRS",
+   "paxPerYear": 81383,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "SIN",
+   "paxPerYear": 81337,
+   "sources": 1
+  },
+  {
+   "a": "CLJ",
+   "b": "DTM",
+   "paxPerYear": 81329,
+   "sources": 1
+  },
+  {
+   "a": "BSL",
+   "b": "CTA",
+   "paxPerYear": 81185,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "YUL",
+   "paxPerYear": 81089,
+   "sources": 1
+  },
+  {
+   "a": "BIO",
+   "b": "OPO",
+   "paxPerYear": 81032,
+   "sources": 1
+  },
+  {
+   "a": "RMO",
+   "b": "VCE",
+   "paxPerYear": 80939,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "ORY",
+   "paxPerYear": 80913,
+   "sources": 2
+  },
+  {
+   "a": "AGP",
+   "b": "RIX",
+   "paxPerYear": 80892,
+   "sources": 1
+  },
+  {
+   "a": "ICN",
+   "b": "MAD",
+   "paxPerYear": 80831,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "BRS",
+   "paxPerYear": 80585,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "VNO",
+   "paxPerYear": 80545,
+   "sources": 1
+  },
+  {
+   "a": "CLO",
+   "b": "MAD",
+   "paxPerYear": 80504,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "KRK",
+   "paxPerYear": 80493,
+   "sources": 1
+  },
+  {
+   "a": "BEG",
+   "b": "EIN",
+   "paxPerYear": 80475,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "PSA",
+   "paxPerYear": 80446,
+   "sources": 2
+  },
+  {
+   "a": "BLQ",
+   "b": "WRO",
+   "paxPerYear": 80444,
+   "sources": 1
+  },
+  {
+   "a": "FUE",
+   "b": "MXP",
+   "paxPerYear": 80297,
+   "sources": 2
+  },
+  {
+   "a": "BGO",
+   "b": "LPA",
+   "paxPerYear": 80219,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "VLC",
+   "paxPerYear": 80195,
+   "sources": 2
+  },
+  {
+   "a": "FNC",
+   "b": "MUC",
+   "paxPerYear": 80052,
+   "sources": 1
+  },
+  {
+   "a": "CMN",
+   "b": "TLS",
+   "paxPerYear": 80011,
+   "sources": 1
+  },
+  {
+   "a": "VLC",
+   "b": "WRO",
+   "paxPerYear": 80010,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "IBZ",
+   "paxPerYear": 80004,
+   "sources": 2
+  },
+  {
+   "a": "MXP",
+   "b": "SVQ",
+   "paxPerYear": 79943,
+   "sources": 2
+  },
+  {
+   "a": "CTA",
+   "b": "STN",
+   "paxPerYear": 79936,
+   "sources": 1
+  },
+  {
+   "a": "CAN",
+   "b": "FRA",
+   "paxPerYear": 79881,
+   "sources": 1
+  },
+  {
+   "a": "KTW",
+   "b": "PMI",
+   "paxPerYear": 79871,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "BER",
+   "paxPerYear": 79852,
+   "sources": 2
+  },
+  {
+   "a": "FNC",
+   "b": "ORY",
+   "paxPerYear": 79798,
+   "sources": 1
+  },
+  {
+   "a": "FUE",
+   "b": "SVQ",
+   "paxPerYear": 79742,
+   "sources": 2
+  },
+  {
+   "a": "DTW",
+   "b": "FCO",
+   "paxPerYear": 79727,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "ORY",
+   "paxPerYear": 79713,
+   "sources": 2
+  },
+  {
+   "a": "CMN",
+   "b": "NTE",
+   "paxPerYear": 79693,
+   "sources": 1
+  },
+  {
+   "a": "CUN",
+   "b": "ORY",
+   "paxPerYear": 79658,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "YHZ",
+   "paxPerYear": 79587,
+   "sources": 1
+  },
+  {
+   "a": "EWR",
+   "b": "VCE",
+   "paxPerYear": 79511,
+   "sources": 1
+  },
+  {
+   "a": "GVA",
+   "b": "OLB",
+   "paxPerYear": 79450,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "SJO",
+   "paxPerYear": 79220,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "SVQ",
+   "paxPerYear": 79217,
+   "sources": 2
+  },
+  {
+   "a": "BIO",
+   "b": "IST",
+   "paxPerYear": 79182,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "RIX",
+   "paxPerYear": 79077,
+   "sources": 1
+  },
+  {
+   "a": "MIA",
+   "b": "MUC",
+   "paxPerYear": 79034,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "SOF",
+   "paxPerYear": 78979,
+   "sources": 1
+  },
+  {
+   "a": "BGO",
+   "b": "CDG",
+   "paxPerYear": 78955,
+   "sources": 1
+  },
+  {
+   "a": "NTE",
+   "b": "TUN",
+   "paxPerYear": 78939,
+   "sources": 1
+  },
+  {
+   "a": "OLB",
+   "b": "TRN",
+   "paxPerYear": 78789,
+   "sources": 2
+  },
+  {
+   "a": "HAJ",
+   "b": "RHO",
+   "paxPerYear": 78572,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "PMO",
+   "paxPerYear": 78557,
+   "sources": 2
+  },
+  {
+   "a": "CDG",
+   "b": "SPU",
+   "paxPerYear": 78539,
+   "sources": 1
+  },
+  {
+   "a": "CTA",
+   "b": "STR",
+   "paxPerYear": 78381,
+   "sources": 2
+  },
+  {
+   "a": "BER",
+   "b": "LTN",
+   "paxPerYear": 78270,
+   "sources": 1
+  },
+  {
+   "a": "ATH",
+   "b": "STR",
+   "paxPerYear": 78243,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "EBB",
+   "paxPerYear": 78178,
+   "sources": 1
+  },
+  {
+   "a": "MAN",
+   "b": "VLC",
+   "paxPerYear": 78145,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "HAM",
+   "paxPerYear": 78140,
+   "sources": 2
+  },
+  {
+   "a": "MRU",
+   "b": "ORY",
+   "paxPerYear": 78122,
+   "sources": 1
+  },
+  {
+   "a": "PHL",
+   "b": "VCE",
+   "paxPerYear": 78024,
+   "sources": 1
+  },
+  {
+   "a": "HAM",
+   "b": "OTP",
+   "paxPerYear": 78018,
+   "sources": 1
+  },
+  {
+   "a": "CFU",
+   "b": "FRA",
+   "paxPerYear": 77990,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "IBZ",
+   "paxPerYear": 77968,
+   "sources": 1
+  },
+  {
+   "a": "SPU",
+   "b": "STR",
+   "paxPerYear": 77958,
+   "sources": 1
+  },
+  {
+   "a": "AMS",
+   "b": "SOF",
+   "paxPerYear": 77939,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "FMM",
+   "paxPerYear": 77852,
+   "sources": 2
+  },
+  {
+   "a": "MAD",
+   "b": "TUN",
+   "paxPerYear": 77834,
+   "sources": 1
+  },
+  {
+   "a": "FAO",
+   "b": "STR",
+   "paxPerYear": 77794,
+   "sources": 1
+  },
+  {
+   "a": "AYT",
+   "b": "DTM",
+   "paxPerYear": 77479,
+   "sources": 1
+  },
+  {
+   "a": "CFU",
+   "b": "MXP",
+   "paxPerYear": 77407,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "PMI",
+   "paxPerYear": 77399,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "ZNZ",
+   "paxPerYear": 77394,
+   "sources": 1
+  },
+  {
+   "a": "BIO",
+   "b": "DUB",
+   "paxPerYear": 77363,
+   "sources": 1
+  },
+  {
+   "a": "LYS",
+   "b": "NAP",
+   "paxPerYear": 77363,
+   "sources": 2
+  },
+  {
+   "a": "NUE",
+   "b": "RHO",
+   "paxPerYear": 77339,
+   "sources": 1
+  },
+  {
+   "a": "NUE",
+   "b": "TFS",
+   "paxPerYear": 77284,
+   "sources": 2
+  },
+  {
+   "a": "LJU",
+   "b": "MUC",
+   "paxPerYear": 76907,
+   "sources": 1
+  },
+  {
+   "a": "DUS",
+   "b": "OLB",
+   "paxPerYear": 76722,
+   "sources": 2
+  },
+  {
+   "a": "PRG",
+   "b": "PSA",
+   "paxPerYear": 76686,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "STN",
+   "paxPerYear": 76649,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "FMM",
+   "paxPerYear": 76523,
+   "sources": 2
+  },
+  {
+   "a": "CAG",
+   "b": "CRL",
+   "paxPerYear": 76385,
+   "sources": 1
+  },
+  {
+   "a": "NTE",
+   "b": "SVQ",
+   "paxPerYear": 76303,
+   "sources": 2
+  },
+  {
+   "a": "CGN",
+   "b": "OPO",
+   "paxPerYear": 76235,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "LYS",
+   "paxPerYear": 76141,
+   "sources": 2
+  },
+  {
+   "a": "CAG",
+   "b": "PMO",
+   "paxPerYear": 76094,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "KIX",
+   "paxPerYear": 76050,
+   "sources": 1
+  },
+  {
+   "a": "GVA",
+   "b": "SVQ",
+   "paxPerYear": 75923,
+   "sources": 1
+  },
+  {
+   "a": "BLQ",
+   "b": "TFS",
+   "paxPerYear": 75866,
+   "sources": 2
+  },
+  {
+   "a": "BLQ",
+   "b": "RMO",
+   "paxPerYear": 75729,
+   "sources": 1
+  },
+  {
+   "a": "ARN",
+   "b": "TFS",
+   "paxPerYear": 75698,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "OLB",
+   "paxPerYear": 75663,
+   "sources": 2
+  },
+  {
+   "a": "MRS",
+   "b": "VLC",
+   "paxPerYear": 75661,
+   "sources": 2
+  },
+  {
+   "a": "BGY",
+   "b": "ZAG",
+   "paxPerYear": 75642,
+   "sources": 1
+  },
+  {
+   "a": "BIO",
+   "b": "MXP",
+   "paxPerYear": 75610,
+   "sources": 2
+  },
+  {
+   "a": "BEY",
+   "b": "DUS",
+   "paxPerYear": 75601,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "NTE",
+   "paxPerYear": 75554,
+   "sources": 2
+  },
+  {
+   "a": "AMS",
+   "b": "MCO",
+   "paxPerYear": 75499,
+   "sources": 1
+  },
+  {
+   "a": "BEG",
+   "b": "DTM",
+   "paxPerYear": 75491,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "RAK",
+   "paxPerYear": 75432,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "TLS",
+   "paxPerYear": 75330,
+   "sources": 2
+  },
+  {
+   "a": "CGN",
+   "b": "VCE",
+   "paxPerYear": 75283,
+   "sources": 2
+  },
+  {
+   "a": "KEF",
+   "b": "MAD",
+   "paxPerYear": 75271,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "SSA",
+   "paxPerYear": 75245,
+   "sources": 1
+  },
+  {
+   "a": "NCE",
+   "b": "PHL",
+   "paxPerYear": 75128,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "WAW",
+   "paxPerYear": 75015,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "MUC",
+   "paxPerYear": 74098,
+   "sources": 1
+  },
+  {
+   "a": "IBZ",
+   "b": "LIS",
+   "paxPerYear": 74067,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "PRG",
+   "paxPerYear": 73830,
+   "sources": 1
+  },
+  {
+   "a": "FUE",
+   "b": "LEJ",
+   "paxPerYear": 73712,
+   "sources": 2
+  },
+  {
+   "a": "BUD",
+   "b": "PSA",
+   "paxPerYear": 73673,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "PRG",
+   "paxPerYear": 72817,
+   "sources": 1
+  },
+  {
+   "a": "ALG",
+   "b": "BOD",
+   "paxPerYear": 72779,
+   "sources": 1
+  },
+  {
+   "a": "GLA",
+   "b": "IBZ",
+   "paxPerYear": 72758,
+   "sources": 1
+  },
+  {
+   "a": "BSL",
+   "b": "TIA",
+   "paxPerYear": 72555,
+   "sources": 1
+  },
+  {
+   "a": "FLR",
+   "b": "LIS",
+   "paxPerYear": 72275,
+   "sources": 1
+  },
+  {
+   "a": "ATH",
+   "b": "BOD",
+   "paxPerYear": 72168,
+   "sources": 1
+  },
+  {
+   "a": "LEJ",
+   "b": "TFS",
+   "paxPerYear": 72135,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "MXP",
+   "paxPerYear": 71967,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "PMO",
+   "paxPerYear": 71585,
+   "sources": 2
+  },
+  {
+   "a": "ALG",
+   "b": "TLS",
+   "paxPerYear": 70798,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "HAJ",
+   "paxPerYear": 70198,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "TIA",
+   "paxPerYear": 70083,
+   "sources": 1
+  },
+  {
+   "a": "FAO",
+   "b": "NTE",
+   "paxPerYear": 70077,
+   "sources": 1
+  },
+  {
+   "a": "CTA",
+   "b": "HHN",
+   "paxPerYear": 70017,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "TLS",
+   "paxPerYear": 69867,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "CMN",
+   "paxPerYear": 69658,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "TFS",
+   "paxPerYear": 69268,
+   "sources": 1
+  },
+  {
+   "a": "BRS",
+   "b": "TLS",
+   "paxPerYear": 69118,
+   "sources": 1
+  },
+  {
+   "a": "CLJ",
+   "b": "EIN",
+   "paxPerYear": 69069,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "OLB",
+   "paxPerYear": 69018,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "PMO",
+   "paxPerYear": 68672,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "BOD",
+   "paxPerYear": 68412,
+   "sources": 1
+  },
+  {
+   "a": "CAG",
+   "b": "KRK",
+   "paxPerYear": 68254,
+   "sources": 1
+  },
+  {
+   "a": "FMM",
+   "b": "SKG",
+   "paxPerYear": 67936,
+   "sources": 1
+  },
+  {
+   "a": "BIO",
+   "b": "DUS",
+   "paxPerYear": 67854,
+   "sources": 1
+  },
+  {
+   "a": "SVQ",
+   "b": "TLS",
+   "paxPerYear": 67808,
+   "sources": 2
+  },
+  {
+   "a": "BRI",
+   "b": "CAG",
+   "paxPerYear": 67480,
+   "sources": 2
+  },
+  {
+   "a": "AGP",
+   "b": "STR",
+   "paxPerYear": 67303,
+   "sources": 1
+  },
+  {
+   "a": "KRK",
+   "b": "PSA",
+   "paxPerYear": 67248,
+   "sources": 1
+  },
+  {
+   "a": "KGS",
+   "b": "STR",
+   "paxPerYear": 67111,
+   "sources": 1
+  },
+  {
+   "a": "CAG",
+   "b": "MLA",
+   "paxPerYear": 66872,
+   "sources": 1
+  },
+  {
+   "a": "MXP",
+   "b": "NTE",
+   "paxPerYear": 66517,
+   "sources": 1
+  },
+  {
+   "a": "DTM",
+   "b": "FCO",
+   "paxPerYear": 66174,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "RHO",
+   "paxPerYear": 66173,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "SKG",
+   "paxPerYear": 66162,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "NUE",
+   "paxPerYear": 65632,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "IST",
+   "paxPerYear": 65413,
+   "sources": 1
+  },
+  {
+   "a": "IBZ",
+   "b": "STR",
+   "paxPerYear": 65285,
+   "sources": 2
+  },
+  {
+   "a": "NAP",
+   "b": "STR",
+   "paxPerYear": 65253,
+   "sources": 1
+  },
+  {
+   "a": "SVQ",
+   "b": "TFS",
+   "paxPerYear": 64957,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "OLB",
+   "paxPerYear": 64850,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "MAN",
+   "paxPerYear": 64440,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "BRU",
+   "paxPerYear": 64297,
+   "sources": 1
+  },
+  {
+   "a": "MAN",
+   "b": "SVQ",
+   "paxPerYear": 64232,
+   "sources": 1
+  },
+  {
+   "a": "FMM",
+   "b": "OPO",
+   "paxPerYear": 64185,
+   "sources": 1
+  },
+  {
+   "a": "LEJ",
+   "b": "STN",
+   "paxPerYear": 63931,
+   "sources": 1
+  },
+  {
+   "a": "ATH",
+   "b": "NTE",
+   "paxPerYear": 62727,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "SAW",
+   "paxPerYear": 62328,
+   "sources": 1
+  },
+  {
+   "a": "HAM",
+   "b": "IBZ",
+   "paxPerYear": 62129,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "ZRH",
+   "paxPerYear": 61869,
+   "sources": 1
+  },
+  {
+   "a": "ADB",
+   "b": "NUE",
+   "paxPerYear": 61838,
+   "sources": 1
+  },
+  {
+   "a": "CTA",
+   "b": "FMM",
+   "paxPerYear": 61749,
+   "sources": 1
+  },
+  {
+   "a": "OPO",
+   "b": "PSA",
+   "paxPerYear": 61589,
+   "sources": 1
+  },
+  {
+   "a": "OTP",
+   "b": "TRN",
+   "paxPerYear": 61546,
+   "sources": 1
+  },
+  {
+   "a": "BSL",
+   "b": "IBZ",
+   "paxPerYear": 61403,
+   "sources": 1
+  },
+  {
+   "a": "HHN",
+   "b": "TIA",
+   "paxPerYear": 61318,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "SPU",
+   "paxPerYear": 60876,
+   "sources": 1
+  },
+  {
+   "a": "DRS",
+   "b": "ZRH",
+   "paxPerYear": 60481,
+   "sources": 1
+  },
+  {
+   "a": "TRN",
+   "b": "VLC",
+   "paxPerYear": 60432,
+   "sources": 1
+  },
+  {
+   "a": "PSA",
+   "b": "RAK",
+   "paxPerYear": 60346,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "VCE",
+   "paxPerYear": 60313,
+   "sources": 1
+  },
+  {
+   "a": "DTM",
+   "b": "SKG",
+   "paxPerYear": 60219,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "HAM",
+   "paxPerYear": 60191,
+   "sources": 1
+  },
+  {
+   "a": "LYS",
+   "b": "PMO",
+   "paxPerYear": 60069,
+   "sources": 1
+  },
+  {
+   "a": "CLJ",
+   "b": "FMM",
+   "paxPerYear": 59978,
+   "sources": 1
+  },
+  {
+   "a": "FMM",
+   "b": "MLA",
+   "paxPerYear": 59959,
+   "sources": 1
+  },
+  {
+   "a": "BEG",
+   "b": "STR",
+   "paxPerYear": 59895,
+   "sources": 1
+  },
+  {
+   "a": "NUE",
+   "b": "OTP",
+   "paxPerYear": 59382,
+   "sources": 1
+  },
+  {
+   "a": "NUE",
+   "b": "PMO",
+   "paxPerYear": 59318,
+   "sources": 2
+  },
+  {
+   "a": "CGN",
+   "b": "EDI",
+   "paxPerYear": 59196,
+   "sources": 1
+  },
+  {
+   "a": "BIO",
+   "b": "MAN",
+   "paxPerYear": 58512,
+   "sources": 1
+  },
+  {
+   "a": "CPH",
+   "b": "FLR",
+   "paxPerYear": 58482,
+   "sources": 1
+  },
+  {
+   "a": "NUE",
+   "b": "TIA",
+   "paxPerYear": 58469,
+   "sources": 1
+  },
+  {
+   "a": "IST",
+   "b": "NTE",
+   "paxPerYear": 58277,
+   "sources": 1
+  },
+  {
+   "a": "BRS",
+   "b": "PSA",
+   "paxPerYear": 58077,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "TFS",
+   "paxPerYear": 57869,
+   "sources": 1
+  },
+  {
+   "a": "BUD",
+   "b": "NUE",
+   "paxPerYear": 57472,
+   "sources": 1
+  },
+  {
+   "a": "FLR",
+   "b": "LHR",
+   "paxPerYear": 57464,
+   "sources": 1
+  },
+  {
+   "a": "EDI",
+   "b": "SVQ",
+   "paxPerYear": 57253,
+   "sources": 1
+  },
+  {
+   "a": "MLA",
+   "b": "PSA",
+   "paxPerYear": 57252,
+   "sources": 1
+  },
+  {
+   "a": "LGW",
+   "b": "PMO",
+   "paxPerYear": 57233,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "KGS",
+   "paxPerYear": 57173,
+   "sources": 1
+  },
+  {
+   "a": "LEJ",
+   "b": "VIE",
+   "paxPerYear": 57006,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "NUE",
+   "paxPerYear": 56786,
+   "sources": 1
+  },
+  {
+   "a": "BSL",
+   "b": "TLS",
+   "paxPerYear": 56760,
+   "sources": 1
+  },
+  {
+   "a": "CPH",
+   "b": "STR",
+   "paxPerYear": 56588,
+   "sources": 1
+  },
+  {
+   "a": "LEJ",
+   "b": "RHO",
+   "paxPerYear": 56583,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "IBZ",
+   "paxPerYear": 56563,
+   "sources": 2
+  },
+  {
+   "a": "BGY",
+   "b": "BOD",
+   "paxPerYear": 56544,
+   "sources": 1
+  },
+  {
+   "a": "FLR",
+   "b": "PMO",
+   "paxPerYear": 56455,
+   "sources": 2
+  },
+  {
+   "a": "ARN",
+   "b": "CGN",
+   "paxPerYear": 56332,
+   "sources": 1
+  },
+  {
+   "a": "CFU",
+   "b": "STR",
+   "paxPerYear": 56254,
+   "sources": 1
+  },
+  {
+   "a": "PSA",
+   "b": "SVQ",
+   "paxPerYear": 56253,
+   "sources": 2
+  },
+  {
+   "a": "NTE",
+   "b": "VLC",
+   "paxPerYear": 56214,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "HHN",
+   "paxPerYear": 55812,
+   "sources": 1
+  },
+  {
+   "a": "ALG",
+   "b": "NTE",
+   "paxPerYear": 55613,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "HHN",
+   "paxPerYear": 55594,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "HHN",
+   "paxPerYear": 55491,
+   "sources": 1
+  },
+  {
+   "a": "ATH",
+   "b": "CGN",
+   "paxPerYear": 55214,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "WRO",
+   "paxPerYear": 55175,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "MLA",
+   "paxPerYear": 54974,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "MXP",
+   "paxPerYear": 54836,
+   "sources": 1
+  },
+  {
+   "a": "KRK",
+   "b": "PMO",
+   "paxPerYear": 54778,
+   "sources": 1
+  },
+  {
+   "a": "NTE",
+   "b": "YUL",
+   "paxPerYear": 54763,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "CDG",
+   "paxPerYear": 54675,
+   "sources": 1
+  },
+  {
+   "a": "BER",
+   "b": "BRI",
+   "paxPerYear": 54403,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "RAK",
+   "paxPerYear": 54278,
+   "sources": 1
+  },
+  {
+   "a": "CAG",
+   "b": "VIE",
+   "paxPerYear": 54214,
+   "sources": 1
+  },
+  {
+   "a": "IST",
+   "b": "LEJ",
+   "paxPerYear": 54162,
+   "sources": 1
+  },
+  {
+   "a": "HAJ",
+   "b": "KGS",
+   "paxPerYear": 54002,
+   "sources": 1
+  },
+  {
+   "a": "HHN",
+   "b": "SKP",
+   "paxPerYear": 53912,
+   "sources": 1
+  },
+  {
+   "a": "ARN",
+   "b": "PSA",
+   "paxPerYear": 53884,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "EIN",
+   "paxPerYear": 53664,
+   "sources": 2
+  },
+  {
+   "a": "EIN",
+   "b": "NCE",
+   "paxPerYear": 53662,
+   "sources": 1
+  },
+  {
+   "a": "DOH",
+   "b": "TLS",
+   "paxPerYear": 53422,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "MXP",
+   "paxPerYear": 53293,
+   "sources": 1
+  },
+  {
+   "a": "IBZ",
+   "b": "LTN",
+   "paxPerYear": 52886,
+   "sources": 1
+  },
+  {
+   "a": "CAG",
+   "b": "MAD",
+   "paxPerYear": 52737,
+   "sources": 1
+  },
+  {
+   "a": "IBZ",
+   "b": "OPO",
+   "paxPerYear": 52613,
+   "sources": 1
+  },
+  {
+   "a": "BSL",
+   "b": "FUE",
+   "paxPerYear": 52577,
+   "sources": 1
+  },
+  {
+   "a": "BUD",
+   "b": "SVQ",
+   "paxPerYear": 52462,
+   "sources": 1
+  },
+  {
+   "a": "STR",
+   "b": "ZAG",
+   "paxPerYear": 52307,
+   "sources": 1
+  },
+  {
+   "a": "BUD",
+   "b": "PMO",
+   "paxPerYear": 52274,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "VAR",
+   "paxPerYear": 52178,
+   "sources": 1
+  },
+  {
+   "a": "MLA",
+   "b": "TLS",
+   "paxPerYear": 52173,
+   "sources": 1
+  },
+  {
+   "a": "PMO",
+   "b": "WRO",
+   "paxPerYear": 52119,
+   "sources": 1
+  },
+  {
+   "a": "DTM",
+   "b": "KRK",
+   "paxPerYear": 52114,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "DUB",
+   "paxPerYear": 52089,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "EIN",
+   "paxPerYear": 51817,
+   "sources": 1
+  },
+  {
+   "a": "PMO",
+   "b": "VLC",
+   "paxPerYear": 51702,
+   "sources": 1
+  },
+  {
+   "a": "STR",
+   "b": "WAW",
+   "paxPerYear": 51688,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "RHO",
+   "paxPerYear": 51672,
+   "sources": 1
+  },
+  {
+   "a": "ASR",
+   "b": "STR",
+   "paxPerYear": 51576,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "HAM",
+   "paxPerYear": 51575,
+   "sources": 1
+  },
+  {
+   "a": "KRK",
+   "b": "SVQ",
+   "paxPerYear": 51549,
+   "sources": 1
+  },
+  {
+   "a": "CRL",
+   "b": "IBZ",
+   "paxPerYear": 51494,
+   "sources": 1
+  },
+  {
+   "a": "OPO",
+   "b": "STR",
+   "paxPerYear": 51183,
+   "sources": 1
+  },
+  {
+   "a": "EDI",
+   "b": "PSA",
+   "paxPerYear": 51033,
+   "sources": 1
+  },
+  {
+   "a": "EDI",
+   "b": "IBZ",
+   "paxPerYear": 50853,
+   "sources": 1
+  },
+  {
+   "a": "FMM",
+   "b": "VAR",
+   "paxPerYear": 50739,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "BRS",
+   "paxPerYear": 50612,
+   "sources": 1
+  },
+  {
+   "a": "SVQ",
+   "b": "WAW",
+   "paxPerYear": 50393,
+   "sources": 1
+  },
+  {
+   "a": "FUE",
+   "b": "ZRH",
+   "paxPerYear": 50346,
+   "sources": 1
+  },
+  {
+   "a": "CFU",
+   "b": "CGN",
+   "paxPerYear": 50228,
+   "sources": 1
+  },
+  {
+   "a": "LPA",
+   "b": "NUE",
+   "paxPerYear": 49664,
+   "sources": 1
+  },
+  {
+   "a": "IBZ",
+   "b": "PSA",
+   "paxPerYear": 49596,
+   "sources": 2
+  },
+  {
+   "a": "NTE",
+   "b": "PRG",
+   "paxPerYear": 49524,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "TLS",
+   "paxPerYear": 49455,
+   "sources": 1
+  },
+  {
+   "a": "BJV",
+   "b": "CGN",
+   "paxPerYear": 49312,
+   "sources": 1
+  },
+  {
+   "a": "BGY",
+   "b": "HHN",
+   "paxPerYear": 49171,
+   "sources": 1
+  },
+  {
+   "a": "NUE",
+   "b": "PRN",
+   "paxPerYear": 49135,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "SVQ",
+   "paxPerYear": 49094,
+   "sources": 2
+  },
+  {
+   "a": "FRA",
+   "b": "NTE",
+   "paxPerYear": 48957,
+   "sources": 1
+  },
+  {
+   "a": "DTM",
+   "b": "MUC",
+   "paxPerYear": 48915,
+   "sources": 1
+  },
+  {
+   "a": "CTA",
+   "b": "EIN",
+   "paxPerYear": 48811,
+   "sources": 1
+  },
+  {
+   "a": "HHN",
+   "b": "SOF",
+   "paxPerYear": 48754,
+   "sources": 1
+  },
+  {
+   "a": "HHN",
+   "b": "RAK",
+   "paxPerYear": 48688,
+   "sources": 1
+  },
+  {
+   "a": "NUE",
+   "b": "SKP",
+   "paxPerYear": 48685,
+   "sources": 1
+  },
+  {
+   "a": "OLB",
+   "b": "STR",
+   "paxPerYear": 48559,
+   "sources": 2
+  },
+  {
+   "a": "NTE",
+   "b": "VCE",
+   "paxPerYear": 48346,
+   "sources": 1
+  },
+  {
+   "a": "BSL",
+   "b": "PMO",
+   "paxPerYear": 48136,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "BGY",
+   "paxPerYear": 47956,
+   "sources": 1
+  },
+  {
+   "a": "FCO",
+   "b": "HHN",
+   "paxPerYear": 47783,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "LYS",
+   "paxPerYear": 47724,
+   "sources": 1
+  },
+  {
+   "a": "CAG",
+   "b": "IST",
+   "paxPerYear": 47510,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "PMO",
+   "paxPerYear": 47254,
+   "sources": 1
+  },
+  {
+   "a": "FUE",
+   "b": "GLA",
+   "paxPerYear": 46853,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "VLC",
+   "paxPerYear": 46840,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "BER",
+   "paxPerYear": 46740,
+   "sources": 1
+  },
+  {
+   "a": "HHN",
+   "b": "OPO",
+   "paxPerYear": 46496,
+   "sources": 1
+  },
+  {
+   "a": "FRA",
+   "b": "PMO",
+   "paxPerYear": 46267,
+   "sources": 1
+  },
+  {
+   "a": "BIO",
+   "b": "ZRH",
+   "paxPerYear": 46058,
+   "sources": 1
+  },
+  {
+   "a": "LTN",
+   "b": "PSA",
+   "paxPerYear": 45910,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "CDG",
+   "paxPerYear": 45894,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "BOD",
+   "paxPerYear": 45887,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "FMM",
+   "paxPerYear": 45840,
+   "sources": 1
+  },
+  {
+   "a": "MLA",
+   "b": "TRN",
+   "paxPerYear": 45812,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "NCE",
+   "paxPerYear": 45796,
+   "sources": 1
+  },
+  {
+   "a": "PSA",
+   "b": "WRO",
+   "paxPerYear": 45725,
+   "sources": 1
+  },
+  {
+   "a": "FAO",
+   "b": "HAJ",
+   "paxPerYear": 45707,
+   "sources": 1
+  },
+  {
+   "a": "DIY",
+   "b": "HAJ",
+   "paxPerYear": 45623,
+   "sources": 1
+  },
+  {
+   "a": "FMM",
+   "b": "VLC",
+   "paxPerYear": 45519,
+   "sources": 1
+  },
+  {
+   "a": "FUE",
+   "b": "VIE",
+   "paxPerYear": 45452,
+   "sources": 1
+  },
+  {
+   "a": "NUE",
+   "b": "VNO",
+   "paxPerYear": 45285,
+   "sources": 1
+  },
+  {
+   "a": "ATL",
+   "b": "STR",
+   "paxPerYear": 45146,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "YUL",
+   "paxPerYear": 45107,
+   "sources": 1
+  },
+  {
+   "a": "STR",
+   "b": "VLC",
+   "paxPerYear": 45034,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "ZAG",
+   "paxPerYear": 45024,
+   "sources": 1
+  },
+  {
+   "a": "BIO",
+   "b": "FUE",
+   "paxPerYear": 44977,
+   "sources": 2
+  },
+  {
+   "a": "CGN",
+   "b": "SKP",
+   "paxPerYear": 44950,
+   "sources": 1
+  },
+  {
+   "a": "BRU",
+   "b": "FLR",
+   "paxPerYear": 44943,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "VLC",
+   "paxPerYear": 44691,
+   "sources": 1
+  },
+  {
+   "a": "BUD",
+   "b": "CGN",
+   "paxPerYear": 44678,
+   "sources": 1
+  },
+  {
+   "a": "FUE",
+   "b": "PRG",
+   "paxPerYear": 44654,
+   "sources": 1
+  },
+  {
+   "a": "HHN",
+   "b": "PMO",
+   "paxPerYear": 44564,
+   "sources": 2
+  },
+  {
+   "a": "ALC",
+   "b": "BRE",
+   "paxPerYear": 44363,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "SVQ",
+   "paxPerYear": 44132,
+   "sources": 2
+  },
+  {
+   "a": "BIO",
+   "b": "VIE",
+   "paxPerYear": 44125,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "PMO",
+   "paxPerYear": 43909,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "INN",
+   "paxPerYear": 43876,
+   "sources": 1
+  },
+  {
+   "a": "NUE",
+   "b": "SOF",
+   "paxPerYear": 43713,
+   "sources": 1
+  },
+  {
+   "a": "CAG",
+   "b": "SVQ",
+   "paxPerYear": 43456,
+   "sources": 2
+  },
+  {
+   "a": "DUB",
+   "b": "TRN",
+   "paxPerYear": 43439,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "CRL",
+   "paxPerYear": 43373,
+   "sources": 1
+  },
+  {
+   "a": "ATH",
+   "b": "BIO",
+   "paxPerYear": 43297,
+   "sources": 1
+  },
+  {
+   "a": "BIO",
+   "b": "FCO",
+   "paxPerYear": 43207,
+   "sources": 1
+  },
+  {
+   "a": "FMM",
+   "b": "KRK",
+   "paxPerYear": 43060,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "HER",
+   "paxPerYear": 43020,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "TUN",
+   "paxPerYear": 42975,
+   "sources": 1
+  },
+  {
+   "a": "NAP",
+   "b": "NTE",
+   "paxPerYear": 42974,
+   "sources": 1
+  },
+  {
+   "a": "LHR",
+   "b": "PMO",
+   "paxPerYear": 42880,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "VIE",
+   "paxPerYear": 42847,
+   "sources": 1
+  },
+  {
+   "a": "OTP",
+   "b": "STR",
+   "paxPerYear": 42772,
+   "sources": 1
+  },
+  {
+   "a": "CAG",
+   "b": "NUE",
+   "paxPerYear": 42726,
+   "sources": 2
+  },
+  {
+   "a": "MLA",
+   "b": "SVQ",
+   "paxPerYear": 42679,
+   "sources": 1
+  },
+  {
+   "a": "FAO",
+   "b": "FMM",
+   "paxPerYear": 42298,
+   "sources": 1
+  },
+  {
+   "a": "ASR",
+   "b": "CGN",
+   "paxPerYear": 42220,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "NTE",
+   "paxPerYear": 42061,
+   "sources": 1
+  },
+  {
+   "a": "DRS",
+   "b": "DUS",
+   "paxPerYear": 42045,
+   "sources": 1
+  },
+  {
+   "a": "SVQ",
+   "b": "ZRH",
+   "paxPerYear": 42013,
+   "sources": 1
+  },
+  {
+   "a": "CAG",
+   "b": "MUC",
+   "paxPerYear": 41931,
+   "sources": 1
+  },
+  {
+   "a": "DTM",
+   "b": "VNO",
+   "paxPerYear": 41907,
+   "sources": 1
+  },
+  {
+   "a": "BIO",
+   "b": "RAK",
+   "paxPerYear": 41893,
+   "sources": 1
+  },
+  {
+   "a": "NAP",
+   "b": "SVQ",
+   "paxPerYear": 41856,
+   "sources": 1
+  },
+  {
+   "a": "PRG",
+   "b": "SVQ",
+   "paxPerYear": 41802,
+   "sources": 1
+  },
+  {
+   "a": "EIN",
+   "b": "KGS",
+   "paxPerYear": 41770,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "NUE",
+   "paxPerYear": 41474,
+   "sources": 1
+  },
+  {
+   "a": "FNC",
+   "b": "STR",
+   "paxPerYear": 41355,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "PSA",
+   "paxPerYear": 41219,
+   "sources": 1
+  },
+  {
+   "a": "BIO",
+   "b": "FLR",
+   "paxPerYear": 41171,
+   "sources": 2
+  },
+  {
+   "a": "AGP",
+   "b": "DTM",
+   "paxPerYear": 41071,
+   "sources": 1
+  },
+  {
+   "a": "BIO",
+   "b": "HAM",
+   "paxPerYear": 40953,
+   "sources": 1
+  },
+  {
+   "a": "ARN",
+   "b": "STR",
+   "paxPerYear": 40579,
+   "sources": 1
+  },
+  {
+   "a": "HAJ",
+   "b": "PRN",
+   "paxPerYear": 40467,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "PFO",
+   "paxPerYear": 40450,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "PSA",
+   "paxPerYear": 40218,
+   "sources": 1
+  },
+  {
+   "a": "CTA",
+   "b": "SVQ",
+   "paxPerYear": 40206,
+   "sources": 1
+  },
+  {
+   "a": "ACE",
+   "b": "LUX",
+   "paxPerYear": 40093,
+   "sources": 1
+  },
+  {
+   "a": "BCN",
+   "b": "HHN",
+   "paxPerYear": 39727,
+   "sources": 1
+  },
+  {
+   "a": "OLB",
+   "b": "ZRH",
+   "paxPerYear": 39716,
+   "sources": 1
+  },
+  {
+   "a": "DTM",
+   "b": "EVN",
+   "paxPerYear": 39334,
+   "sources": 1
+  },
+  {
+   "a": "DTM",
+   "b": "VAR",
+   "paxPerYear": 39137,
+   "sources": 1
+  },
+  {
+   "a": "FMM",
+   "b": "TFS",
+   "paxPerYear": 39091,
+   "sources": 1
+  },
+  {
+   "a": "CGN",
+   "b": "OLB",
+   "paxPerYear": 38876,
+   "sources": 1
+  },
+  {
+   "a": "TRN",
+   "b": "VNO",
+   "paxPerYear": 38193,
+   "sources": 1
+  },
+  {
+   "a": "CLJ",
+   "b": "NUE",
+   "paxPerYear": 38172,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "BRE",
+   "paxPerYear": 38134,
+   "sources": 1
+  },
+  {
+   "a": "RAK",
+   "b": "TRN",
+   "paxPerYear": 38096,
+   "sources": 1
+  },
+  {
+   "a": "OLB",
+   "b": "VIE",
+   "paxPerYear": 38027,
+   "sources": 1
+  },
+  {
+   "a": "NUE",
+   "b": "VLC",
+   "paxPerYear": 38018,
+   "sources": 1
+  },
+  {
+   "a": "SVQ",
+   "b": "TRN",
+   "paxPerYear": 37136,
+   "sources": 1
+  },
+  {
+   "a": "KGS",
+   "b": "NUE",
+   "paxPerYear": 37098,
+   "sources": 1
+  },
+  {
+   "a": "FDH",
+   "b": "SKP",
+   "paxPerYear": 37084,
+   "sources": 1
+  },
+  {
+   "a": "FMM",
+   "b": "RIX",
+   "paxPerYear": 36997,
+   "sources": 1
+  },
+  {
+   "a": "HHN",
+   "b": "ZAG",
+   "paxPerYear": 36665,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "PAD",
+   "paxPerYear": 36606,
+   "sources": 1
+  },
+  {
+   "a": "OPO",
+   "b": "TRN",
+   "paxPerYear": 36264,
+   "sources": 1
+  },
+  {
+   "a": "FAO",
+   "b": "HHN",
+   "paxPerYear": 36254,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "HHN",
+   "paxPerYear": 35955,
+   "sources": 1
+  },
+  {
+   "a": "CLJ",
+   "b": "HHN",
+   "paxPerYear": 35691,
+   "sources": 1
+  },
+  {
+   "a": "FMM",
+   "b": "PFO",
+   "paxPerYear": 35575,
+   "sources": 1
+  },
+  {
+   "a": "CFU",
+   "b": "LEJ",
+   "paxPerYear": 35565,
+   "sources": 1
+  },
+  {
+   "a": "BRE",
+   "b": "SKP",
+   "paxPerYear": 35544,
+   "sources": 1
+  },
+  {
+   "a": "NUE",
+   "b": "SVQ",
+   "paxPerYear": 35318,
+   "sources": 1
+  },
+  {
+   "a": "FDH",
+   "b": "PMI",
+   "paxPerYear": 35240,
+   "sources": 1
+  },
+  {
+   "a": "BRI",
+   "b": "NUE",
+   "paxPerYear": 35068,
+   "sources": 1
+  },
+  {
+   "a": "HHN",
+   "b": "SVQ",
+   "paxPerYear": 34741,
+   "sources": 1
+  },
+  {
+   "a": "LEJ",
+   "b": "MUC",
+   "paxPerYear": 34511,
+   "sources": 1
+  },
+  {
+   "a": "CMN",
+   "b": "TRN",
+   "paxPerYear": 34499,
+   "sources": 1
+  },
+  {
+   "a": "KGS",
+   "b": "LEJ",
+   "paxPerYear": 34144,
+   "sources": 1
+  },
+  {
+   "a": "OLB",
+   "b": "STN",
+   "paxPerYear": 33591,
+   "sources": 1
+  },
+  {
+   "a": "CPH",
+   "b": "TRN",
+   "paxPerYear": 33591,
+   "sources": 1
+  },
+  {
+   "a": "BRE",
+   "b": "ZRH",
+   "paxPerYear": 33266,
+   "sources": 1
+  },
+  {
+   "a": "HHN",
+   "b": "SKG",
+   "paxPerYear": 33090,
+   "sources": 1
+  },
+  {
+   "a": "FUE",
+   "b": "NUE",
+   "paxPerYear": 32492,
+   "sources": 1
+  },
+  {
+   "a": "HAM",
+   "b": "OLB",
+   "paxPerYear": 32146,
+   "sources": 1
+  },
+  {
+   "a": "BSL",
+   "b": "STN",
+   "paxPerYear": 32104,
+   "sources": 1
+  },
+  {
+   "a": "MAD",
+   "b": "OLB",
+   "paxPerYear": 31625,
+   "sources": 1
+  },
+  {
+   "a": "ALG",
+   "b": "BSL",
+   "paxPerYear": 31402,
+   "sources": 1
+  },
+  {
+   "a": "LHR",
+   "b": "OLB",
+   "paxPerYear": 31287,
+   "sources": 1
+  },
+  {
+   "a": "ADB",
+   "b": "DTM",
+   "paxPerYear": 31245,
+   "sources": 1
+  },
+  {
+   "a": "DTM",
+   "b": "OPO",
+   "paxPerYear": 30957,
+   "sources": 1
+  },
+  {
+   "a": "LEJ",
+   "b": "VAR",
+   "paxPerYear": 30876,
+   "sources": 1
+  },
+  {
+   "a": "FAO",
+   "b": "NUE",
+   "paxPerYear": 30827,
+   "sources": 1
+  },
+  {
+   "a": "HHN",
+   "b": "RMO",
+   "paxPerYear": 30387,
+   "sources": 1
+  },
+  {
+   "a": "ADB",
+   "b": "BRE",
+   "paxPerYear": 30084,
+   "sources": 1
+  },
+  {
+   "a": "HER",
+   "b": "PAD",
+   "paxPerYear": 30050,
+   "sources": 1
+  },
+  {
+   "a": "DRS",
+   "b": "HRG",
+   "paxPerYear": 30016,
+   "sources": 1
+  },
+  {
+   "a": "CAG",
+   "b": "FLR",
+   "paxPerYear": 29842,
+   "sources": 1
+  },
+  {
+   "a": "AYT",
+   "b": "FDH",
+   "paxPerYear": 29310,
+   "sources": 1
+  },
+  {
+   "a": "BRE",
+   "b": "STR",
+   "paxPerYear": 28958,
+   "sources": 1
+  },
+  {
+   "a": "NCE",
+   "b": "OLB",
+   "paxPerYear": 28545,
+   "sources": 1
+  },
+  {
+   "a": "HRG",
+   "b": "PAD",
+   "paxPerYear": 28520,
+   "sources": 1
+  },
+  {
+   "a": "HHN",
+   "b": "VNO",
+   "paxPerYear": 28432,
+   "sources": 1
+  },
+  {
+   "a": "BRE",
+   "b": "HER",
+   "paxPerYear": 27903,
+   "sources": 1
+  },
+  {
+   "a": "CAG",
+   "b": "HHN",
+   "paxPerYear": 27660,
+   "sources": 1
+  },
+  {
+   "a": "CDG",
+   "b": "OLB",
+   "paxPerYear": 27542,
+   "sources": 1
+  },
+  {
+   "a": "FLR",
+   "b": "NTE",
+   "paxPerYear": 27472,
+   "sources": 1
+  },
+  {
+   "a": "NTE",
+   "b": "OLB",
+   "paxPerYear": 27460,
+   "sources": 1
+  },
+  {
+   "a": "CPH",
+   "b": "OLB",
+   "paxPerYear": 26926,
+   "sources": 1
+  },
+  {
+   "a": "LYS",
+   "b": "OLB",
+   "paxPerYear": 26007,
+   "sources": 1
+  },
+  {
+   "a": "DTM",
+   "b": "SPU",
+   "paxPerYear": 25078,
+   "sources": 1
+  },
+  {
+   "a": "NAP",
+   "b": "NUE",
+   "paxPerYear": 24516,
+   "sources": 1
+  },
+  {
+   "a": "CFU",
+   "b": "NUE",
+   "paxPerYear": 24503,
+   "sources": 1
+  },
+  {
+   "a": "FMM",
+   "b": "LPA",
+   "paxPerYear": 24164,
+   "sources": 1
+  },
+  {
+   "a": "FLR",
+   "b": "OLB",
+   "paxPerYear": 23899,
+   "sources": 2
+  },
+  {
+   "a": "FDH",
+   "b": "HER",
+   "paxPerYear": 23868,
+   "sources": 1
+  },
+  {
+   "a": "FLR",
+   "b": "PRG",
+   "paxPerYear": 23157,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "TRN",
+   "paxPerYear": 22810,
+   "sources": 1
+  },
+  {
+   "a": "ALC",
+   "b": "TRN",
+   "paxPerYear": 22758,
+   "sources": 1
+  },
+  {
+   "a": "KRK",
+   "b": "TRN",
+   "paxPerYear": 22743,
+   "sources": 1
+  },
+  {
+   "a": "DUB",
+   "b": "OLB",
+   "paxPerYear": 22670,
+   "sources": 1
+  },
+  {
+   "a": "FMM",
+   "b": "RHO",
+   "paxPerYear": 22626,
+   "sources": 1
+  },
+  {
+   "a": "BOJ",
+   "b": "LEJ",
+   "paxPerYear": 22468,
+   "sources": 1
+  },
+  {
+   "a": "NUE",
+   "b": "OPO",
+   "paxPerYear": 22453,
+   "sources": 1
+  },
+  {
+   "a": "FMM",
+   "b": "ZAG",
+   "paxPerYear": 22124,
+   "sources": 1
+  },
+  {
+   "a": "DRS",
+   "b": "HER",
+   "paxPerYear": 22094,
+   "sources": 1
+  },
+  {
+   "a": "FLR",
+   "b": "HAM",
+   "paxPerYear": 22072,
+   "sources": 1
+  },
+  {
+   "a": "BOD",
+   "b": "FLR",
+   "paxPerYear": 21899,
+   "sources": 1
+  },
+  {
+   "a": "HHN",
+   "b": "VLC",
+   "paxPerYear": 21348,
+   "sources": 1
+  },
+  {
+   "a": "BRE",
+   "b": "FUE",
+   "paxPerYear": 21288,
+   "sources": 1
+  },
+  {
+   "a": "AGP",
+   "b": "PAD",
+   "paxPerYear": 21130,
+   "sources": 1
+  },
+  {
+   "a": "ARN",
+   "b": "TRN",
+   "paxPerYear": 21061,
+   "sources": 1
+  },
+  {
+   "a": "FDH",
+   "b": "FRA",
+   "paxPerYear": 21037,
+   "sources": 1
+  },
+  {
+   "a": "BRE",
+   "b": "VIE",
+   "paxPerYear": 20628,
+   "sources": 1
+  },
+  {
+   "a": "PRG",
+   "b": "TRN",
+   "paxPerYear": 20599,
+   "sources": 1
+  },
+  {
+   "a": "FMM",
+   "b": "PSA",
+   "paxPerYear": 20559,
+   "sources": 1
+  },
+  {
+   "a": "BRS",
+   "b": "OLB",
+   "paxPerYear": 20491,
+   "sources": 1
+  },
+  {
+   "a": "HHN",
+   "b": "IBZ",
+   "paxPerYear": 20403,
+   "sources": 1
+  },
+  {
+   "a": "LEJ",
+   "b": "OTP",
+   "paxPerYear": 20341,
+   "sources": 1
+  },
+  {
+   "a": "FNC",
+   "b": "LEJ",
+   "paxPerYear": 20169,
+   "sources": 1
+  },
+  {
+   "a": "FMM",
+   "b": "NAP",
+   "paxPerYear": 20071,
+   "sources": 1
+  },
+  {
+   "a": "FDH",
+   "b": "RHO",
+   "paxPerYear": 12614,
+   "sources": 1
+  }
+ ]
+}

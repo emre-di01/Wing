@@ -1,0 +1,82 @@
+:root {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #0f172a;
+  background: #f8fafc;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; height: 100%; }
+
+.app { position: relative; height: 100%; }
+.map { width: 100%; height: 100%; }
+
+.panel {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  bottom: 12px;
+  width: 360px;
+  overflow-y: auto;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(15, 23, 42, 0.15);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+}
+.panel > * { flex-shrink: 0; }
+
+.panel h1 { margin: 0; font-size: 22px; letter-spacing: -0.02em; }
+.panel h2 { margin: 10px 0 0; font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; color: #475569; }
+.sub { margin: 2px 0 0; color: #64748b; }
+.hint { margin: 0; font-size: 12px; color: #64748b; }
+
+label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #475569; flex: 1; min-width: 0; }
+select { font: inherit; font-size: 14px; padding: 6px 8px; border: 1px solid #cbd5e1; border-radius: 6px; background: #fff; color: #0f172a; width: 100%; }
+
+.field-row { display: flex; gap: 6px; align-items: flex-end; }
+.swap { font-size: 16px; padding: 5px 8px; border: 1px solid #cbd5e1; border-radius: 6px; background: #fff; cursor: pointer; }
+
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 4px 0 0; }
+.stats div { background: #f1f5f9; border-radius: 8px; padding: 8px 10px; }
+.stats dt { font-size: 11px; color: #64748b; }
+.stats dd { margin: 2px 0 0; font-size: 17px; font-weight: 600; font-variant-numeric: tabular-nums; }
+
+.season-chart { display: flex; align-items: flex-end; gap: 3px; height: 70px; }
+.season-chart .bar { flex: 1; background: #cbd5e1; border: 0; border-radius: 2px 2px 0 0; cursor: pointer; padding: 0; }
+.season-chart .bar.active { background: #2563eb; }
+.season-axis { display: flex; gap: 3px; font-size: 10px; color: #94a3b8; }
+.season-axis span { flex: 1; text-align: center; }
+
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th { text-align: left; font-weight: 500; color: #64748b; font-size: 11px; border-bottom: 1px solid #e2e8f0; padding: 4px 2px; }
+td { padding: 4px 2px; border-bottom: 1px solid #f1f5f9; }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+tr.disabled td { color: #cbd5e1; }
+
+@media (max-width: 640px) {
+  .panel { top: auto; left: 0; right: 0; bottom: 0; width: auto; max-height: 55%; border-radius: 12px 12px 0 0; }
+}
+
+/* Flugplan, Preis und Ergebnis */
+input[type='range'] { width: 100%; accent-color: #2563eb; }
+.slider-label { display: flex; justify-content: space-between; }
+.slider-label b { color: #0f172a; font-variant-numeric: tabular-nums; }
+.warn { margin: 0; padding: 8px 10px; background: #fef3c7; color: #92400e; border-radius: 8px; font-size: 13px; }
+
+.profit { display: flex; justify-content: space-between; align-items: baseline; padding: 10px 12px; border-radius: 8px; background: #dcfce7; color: #166534; }
+.profit strong { font-size: 20px; font-variant-numeric: tabular-nums; }
+.profit.loss { background: #fee2e2; color: #991b1b; }
+
+table.pnl td { position: relative; padding: 5px 2px; }
+table.pnl small { display: block; font-size: 11px; color: #64748b; }
+table.pnl .bar { display: block; height: 3px; margin-top: 3px; background: #cbd5e1; border-radius: 2px; }
+table.pnl tr.sum td { font-weight: 600; border-top: 1px solid #e2e8f0; }
+
+tr.pick { cursor: pointer; }
+tr.pick:hover td { background: #f1f5f9; }
+tr.selected td { background: #dbeafe; font-weight: 600; }
+td.neg { color: #b91c1c; }

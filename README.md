@@ -1,0 +1,72 @@
+# Wing – Airline-Simulation
+
+Singleplayer-Browserspiel: eine Airline vom ersten Flugzeug zum weltweiten Netz aufbauen, mit einer Wirtschaft nach echten Airline-Logiken. Grundlage ist das Game Design Document „Airline-Simulation – Game Design Document“.
+
+## Stand: erster Prototyp
+
+- Weltkarte (MapLibre GL JS, Kacheln von OpenFreeMap) mit 396 Flughäfen weltweit und Großkreisrouten
+- Nachfrage nach dem Gravitationsmodell aus dem GDD:
+  `D_ij = k · (P_i·W_i)^α · (P_j·W_j)^α / d_ij^β · S_ij(t)`, dazu Länderfaktoren (Diaspora, z. B. DE–TR)
+- Saisonprofile (Standard, Sommer- und Winterziele) je Monat
+- Luftverkehrs-Anteil nach Distanz: unter 150 km keine Nachfrage (Bahn, Auto, Nachbarflughäfen derselben Stadt), bis 700 km linear ansteigend. Ausnahme Inselstrecken (z. B. Barcelona–Palma): dort immer voller Anteil, Inselgruppen in `src/config/demand.json`
+- 10 Flugzeugtypen mit Prüfung von Reichweite und Pistenlänge
+- **Routen-GuV pro Woche:** Flugzeug, Umläufe pro Woche und Ticketpreis wählen; Ergebnis mit Auslastung, Break-even-Auslastung, RASK und CASK, Kosten nach den Arten aus dem GDD (Treibstoff, Flughafengebühren, Flugsicherung, Crew, Wartung, Passagierservice, Leasing, Versicherung und Overhead) und ein Flugzeugvergleich
+- Responsiv für PC und Handy
+
+## Starten
+
+Voraussetzung: Node.js (über nvm installiert).
+
+```bash
+npm install
+npm run dev      # Entwicklungsserver auf http://localhost:5173
+npm test         # Unit-Tests der Engine (Vitest)
+npm run build    # Produktions-Build nach dist/
+```
+
+## Aufbau
+
+| Ordner | Inhalt |
+| --- | --- |
+| `src/engine/` | Simulation in reinem TypeScript, ohne React: Geo-Rechnung, Nachfrage, Flugzeuge |
+| `src/data/` | Flughäfen (erzeugt), BIP pro Kopf je Land und Flugzeugtypen als JSON |
+| `data-src/airportSelection.csv` | Von Hand gepflegte Flughafen-Auswahl: IATA-Code, deutscher Name, Einwohner im Einzugsgebiet, Saison |
+| `scripts/build-airports.mjs` | Erzeugt `src/data/airports.json` aus OurAirports und der Auswahl |
+| `src/config/` | Stellschrauben: `demand.json` (k, α, β, Saisonprofile, Länderfaktoren, Inselgruppen) und `costs.json` (Kerosinpreis, Gebühren, Crew, Wartung, Leasing, Preismodell) |
+| `src/ui/` | React-Komponenten (Weltkarte) |
+
+Alle Zahlen liegen in `src/data/` und `src/config/`, nicht im Code.
+
+## Kosten und Preis
+
+Die Kostenarten folgen dem GDD (`src/engine/costs.ts`, Sätze in `src/config/costs.json`). Alle Beträge sind grobe Startwerte (Stand 13.12.2026), keine Marktdaten. Zwei Platzhalter ersetzen Teile, die erst später kommen:
+
+- **Preiseffekt:** Referenzpreis nach Distanz; bei diesem Preis entspricht die Nachfrage dem Gravitationsmodell, darüber oder darunter skaliert sie mit (Preis / Referenzpreis)^(−1,3). Ersatz für das Logit-Modell der Alpha-Phase.
+- **Marktanteil des Spielers:** 20 % der Marktnachfrage, gewichtet mit der Frequenz (Umläufe / (Umläufe + 2)). Ersatz für die KI-Konkurrenz der Alpha-Phase.
+
+Flughafen-Größenklassen kommen vorerst aus den Einwohnern im Einzugsgebiet, weil es keine Passagierzahlen je Flughafen gibt. Die Zahl der benötigten Flugzeuge folgt aus Umläufen, Blockzeit, Bodenzeit und maximal 11 Blockstunden pro Tag; Leasing, Versicherung und Overhead fallen je Flugzeug an.
+
+## Nachfrage-Kalibrierung
+
+Die Parameter in `src/config/demand.json` sind an echten Passagierzahlen von [Eurostat](https://ec.europa.eu/eurostat) (Datensätze `avia_par_de/fr/es/it/nl`, 2024) angepasst. Die abgeleitete Referenzliste liegt in `data-src/referenceRoutes.json` (Erzeugung: `scripts/build-reference-routes.mjs`, Download-Befehl im Skriptkopf). Typische Abweichung des Modells etwa Faktor 1,7. `src/engine/calibration.test.ts` hält das fest; mit `DEBUG_CALIBRATION=/pfad/datei.txt npx vitest run src/engine/calibration` schreibt es die Top 25 der Strecken in eine Datei.
+
+Wichtig: Eurostat kennt nur tatsächlich beflogene Strecken. Der Fit zeigt deshalb eher einen Mindest-Markt, und er zieht α und β nach unten (die Marktgröße erklärt die beflogenen Strecken schwach).
+
+## Flughafendaten aktualisieren
+
+Koordinaten und Pistenlängen kommen von [OurAirports](https://ourairports.com/data/) (Public Domain). Die CSV-Dateien liegen nicht im Projekt; zum Neuerzeugen herunterladen und das Skript aufrufen:
+
+```bash
+curl -LO https://davidmegginson.github.io/ourairports-data/airports.csv
+curl -LO https://davidmegginson.github.io/ourairports-data/runways.csv
+node scripts/build-airports.mjs airports.csv runways.csv
+```
+
+OurAirports hat keine Passagierzahlen. Die Auswahl in `data-src/airportSelection.csv` ist deshalb von Hand nach ungefährer Größe getroffen. Einwohner im Einzugsgebiet und BIP pro Kopf (`src/data/countries.json`) sind Näherungswerte. Bei Städten mit mehreren Flughäfen ist die Einwohnerzahl auf die Flughäfen aufgeteilt. Das Skript bricht ab, wenn ein Code fehlt, keinen Linienverkehr hat oder ein Land in `countries.json` fehlt.
+
+## Offene Punkte
+
+- Einwohner und BIP pro Kopf aus GeoNames und Weltbank-Daten übernehmen statt Näherungswerte
+- Nachfrage weiter kalibrieren: bisher nur an Eurostat-Strecken ab und in Europa (2024) angepasst, ohne US-Inland und Asien (US BTS T-100 lässt sich nur über ein Web-Formular laden). Bekannte Schwächen: Inselstrecken fallen trotz Ausnahme noch etwa Faktor 1,6 zu niedrig aus (Barcelona–Palma ca. 1.500 statt 6.400 Passagiere pro Tag); Drehkreuz-Strecken (Umsteiger) zu niedrig; Indien-Strecken zu niedrig
+- Kostensätze gegen echte Airline-Zahlen prüfen (CASK-Vergleiche nach Flugzeugtyp und Streckenlänge); Flughafengebühren je Flughafen statt nach Größenklasse
+- Nächste MVP-Bausteine: Spielstand mit Kasse und mehreren Strecken, Flugzeuge kaufen oder leasen, Zeitablauf (Wochenzyklus)
