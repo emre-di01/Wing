@@ -1,0 +1,31 @@
+{
+  "_hinweis": "Grobe Startwerte (Stand 14.12.2026), keine Marktdaten. Beträge in Euro. Die Szenarien folgen dem Design-Dokument: Startup mit wenig Kapital, Mittelgroß mit hohem Kapital und Kreditrahmen, Frei mit selbst gewähltem Kapital.",
+  "start": {
+    "date": "2027-01-04",
+    "scenarios": {
+      "startup": { "label": "Startup", "cash": 5000000, "creditLimit": 0, "description": "Wenig Kapital: reicht für eine kleine Basis und das Leasing von 1–2 kleinen Flugzeugen." },
+      "mittel": { "label": "Mittelgroß", "cash": 100000000, "creditLimit": 100000000, "description": "Hohes Startkapital und ein Kreditrahmen." },
+      "frei": { "label": "Frei (Sandbox)", "cash": 50000000, "creditLimit": 0, "description": "Startkapital selbst festlegen." }
+    }
+  },
+  "bases": {
+    "openingEurByClass": [150000, 300000, 600000, 1200000, 2500000, 4000000],
+    "monthlyEurByClass": [20000, 40000, 80000, 160000, 320000, 500000],
+    "_hinweis": "Eröffnung einmalig, laufende Kosten monatlich, je nach Flughafen-Größenklasse (Ersatz, bis es Ausbaustufen, Slots und Hangars gibt)."
+  },
+  "fleet": {
+    "purchasePriceFractionOfList": 0.5,
+    "depreciationYears": 20,
+    "residualFraction": 0.2,
+    "resaleFractionOfBookValue": 0.9,
+    "leaseDepositMonths": 2,
+    "minLeaseWeeks": 26,
+    "_hinweis": "Kaufpreis = Anteil am Listenpreis (Marktpreis liegt unter Liste). Lineare Abschreibung bis zum Restwert. Beim Leasing wird eine Kaution von leaseDepositMonths Monatsraten hinterlegt; bei Rückgabe vor minLeaseWeeks verfällt sie."
+  },
+  "finance": {
+    "creditInterestPerYear": 0.09,
+    "emergencyLoanPenaltyFraction": 0.25,
+    "weeksPerMonth": 4.345,
+    "_hinweis": "Zinsen fallen nur auf einen negativen Kontostand an (Kreditrahmen). Bei Zahlungsunfähigkeit: Spielende (Insolvenz an) oder Notkredit mit Strafe (Insolvenz aus)."
+  }
+}

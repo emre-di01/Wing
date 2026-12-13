@@ -91,3 +91,20 @@ export interface CostConfig {
   }
   playerMarket: { share: number; frequencyHalfSaturationRotationsPerWeek: number }
 }
+
+export interface GameConfig {
+  start: {
+    date: string
+    scenarios: Record<string, { label: string; cash: number; creditLimit: number; description: string }>
+  }
+  bases: { openingEurByClass: number[]; monthlyEurByClass: number[] }
+  fleet: {
+    purchasePriceFractionOfList: number
+    depreciationYears: number
+    residualFraction: number
+    resaleFractionOfBookValue: number
+    leaseDepositMonths: number
+    minLeaseWeeks: number
+  }
+  finance: { creditInterestPerYear: number; emergencyLoanPenaltyFraction: number; weeksPerMonth: number }
+}

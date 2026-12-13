@@ -12,14 +12,34 @@ const STYLE_URL = 'https://tiles.openfreemap.org/styles/positron'
 // Deshalb wird der Worker-Code unverändert eingebunden und als Blob-URL übergeben.
 maplibregl.setWorkerUrl(URL.createObjectURL(new Blob([workerSource], { type: 'text/javascript' })))
 
+/** Eigenes Streckennetz des Spielers: Strecken als Linien, Basen als grüne Punkte. */
+export interface Network {
+  routes: [Airport, Airport][]
+  bases: string[]
+}
+
 interface Props {
   airports: Airport[]
   origin: Airport
   destination: Airport
+  network?: Network
   onAirportClick: (iata: string) => void
 }
 
-function airportsGeoJson(airports: Airport[], origin: Airport, destination: Airport) {
+const NO_NETWORK: Network = { routes: [], bases: [] }
+
+function networkGeoJson(network: Network) {
+  return {
+    type: 'FeatureCollection' as const,
+    features: network.routes.map(([a, b]) => ({
+      type: 'Feature' as const,
+      properties: {},
+      geometry: { type: 'LineString' as const, coordinates: greatCirclePoints(a, b) },
+    })),
+  }
+}
+
+function airportsGeoJson(airports: Airport[], origin: Airport, destination: Airport, network: Network) {
   return {
     type: 'FeatureCollection' as const,
     features: airports.map((a) => ({
@@ -27,7 +47,14 @@ function airportsGeoJson(airports: Airport[], origin: Airport, destination: Airp
       properties: {
         iata: a.iata,
         name: a.name,
-        role: a.iata === origin.iata ? 'origin' : a.iata === destination.iata ? 'destination' : 'none',
+        role:
+          a.iata === origin.iata
+            ? 'origin'
+            : a.iata === destination.iata
+              ? 'destination'
+              : network.bases.includes(a.iata)
+                ? 'base'
+                : 'none',
         size: Math.sqrt(a.population),
       },
       geometry: { type: 'Point' as const, coordinates: [a.lon, a.lat] },
@@ -57,15 +84,15 @@ function fitRoute(m: maplibregl.Map, origin: Airport, destination: Airport) {
   m.fitBounds(bounds, { padding, maxZoom: 5, duration: 800 })
 }
 
-export function WorldMap({ airports, origin, destination, onAirportClick }: Props) {
+export function WorldMap({ airports, origin, destination, network = NO_NETWORK, onAirportClick }: Props) {
   const container = useRef<HTMLDivElement>(null)
   const map = useRef<maplibregl.Map | null>(null)
   const loaded = useRef(false)
   const clickRef = useRef(onAirportClick)
-  const latest = useRef({ airports, origin, destination })
+  const latest = useRef({ airports, origin, destination, network })
   useEffect(() => {
     clickRef.current = onAirportClick
-    latest.current = { airports, origin, destination }
+    latest.current = { airports, origin, destination, network }
   })
 
   useEffect(() => {
@@ -80,7 +107,14 @@ export function WorldMap({ airports, origin, destination, onAirportClick }: Prop
     map.current = m
 
     m.on('load', () => {
-      const { airports, origin, destination } = latest.current
+      const { airports, origin, destination, network } = latest.current
+      m.addSource('network', { type: 'geojson', data: networkGeoJson(network) })
+      m.addLayer({
+        id: 'network',
+        type: 'line',
+        source: 'network',
+        paint: { 'line-color': '#16a34a', 'line-width': 2.5, 'line-opacity': 0.85 },
+      })
       m.addSource('route', { type: 'geojson', data: routeGeoJson(origin, destination) })
       m.addLayer({
         id: 'route',
@@ -88,7 +122,7 @@ export function WorldMap({ airports, origin, destination, onAirportClick }: Prop
         source: 'route',
         paint: { 'line-color': '#2563eb', 'line-width': 3, 'line-dasharray': [2, 1] },
       })
-      m.addSource('airports', { type: 'geojson', data: airportsGeoJson(airports, origin, destination) })
+      m.addSource('airports', { type: 'geojson', data: airportsGeoJson(airports, origin, destination, network) })
       m.addLayer({
         id: 'airports',
         type: 'circle',
@@ -99,6 +133,7 @@ export function WorldMap({ airports, origin, destination, onAirportClick }: Prop
             'match', ['get', 'role'],
             'origin', '#2563eb',
             'destination', '#dc2626',
+            'base', '#16a34a',
             '#475569',
           ],
           'circle-stroke-color': '#ffffff',
@@ -135,15 +170,23 @@ export function WorldMap({ airports, origin, destination, onAirportClick }: Prop
     // Karte nur einmal anlegen; Updates laufen über den zweiten Effekt.
   }, [])
 
+  // Planungsstrecke: Daten setzen und die Karte darauf ausrichten
   useEffect(() => {
     const m = map.current
     if (!m || !loaded.current) return
     ;(m.getSource('route') as GeoJSONSource | undefined)?.setData(routeGeoJson(origin, destination))
-    ;(m.getSource('airports') as GeoJSONSource | undefined)?.setData(
-      airportsGeoJson(airports, origin, destination),
-    )
     fitRoute(m, origin, destination)
-  }, [airports, origin, destination])
+  }, [origin, destination])
+
+  // Eigenes Netz und Flughäfen: nur Daten setzen. Die Ansicht bleibt, wo der Spieler sie hingeschoben hat.
+  useEffect(() => {
+    const m = map.current
+    if (!m || !loaded.current) return
+    ;(m.getSource('network') as GeoJSONSource | undefined)?.setData(networkGeoJson(network))
+    ;(m.getSource('airports') as GeoJSONSource | undefined)?.setData(
+      airportsGeoJson(airports, origin, destination, network),
+    )
+  }, [airports, origin, destination, network])
 
   return <div ref={container} className="map" />
 }
